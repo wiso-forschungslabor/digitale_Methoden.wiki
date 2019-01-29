@@ -7,6 +7,8 @@
 | Programmiersprache | Java
 | Lizenz | LGPL 
 | Sprache | Deutsch
-| Verfügbare Methoden | #methods
-| Links | #links
+| Links | [Description](http://lcm.informatik.uni-leipzig.de/generic.html)
 |===
+
+---
+Methoden: #method-list
