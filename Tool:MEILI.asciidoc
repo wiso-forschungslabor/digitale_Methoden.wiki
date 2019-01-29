@@ -5,6 +5,7 @@
 | Aktuelle Version | 1.0.0 ?!
 | Letzte Änderung | Ende 2017
 | Programmiersprache | JavaScript, Objective-C, Java, PLpgSQL
+| Betriebssystem | Ubuntu, Android, iOS
 | Lizenz | GPL3
 | Sprache | #language
 | Links | https://github.com/Badger-MEILI[Git-Repo]
