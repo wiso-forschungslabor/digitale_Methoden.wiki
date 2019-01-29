@@ -1,0 +1,12 @@
+.Basisdaten 
+|===
+| Name | Leipzig Corpus Miner
+| Entwickler | Gregor Wiedeman, Andreas Niekler
+| Aktuelle Version | #version 
+| Letzte Änderung | #lastrelease
+| Programmiersprache | Java
+| Lizenz | LGPL 
+| Sprache | Deutsch
+| Verfügbare Methoden | #methods
+| Links | #links
+|===
