@@ -7,7 +7,7 @@
 | Programmiersprache | Java
 | Lizenz | LGPL 
 | Sprache | Deutsch
-| Links | [Description](http://lcm.informatik.uni-leipzig.de/generic.html)
+| Links | http://lcm.informatik.uni-leipzig.de/generic.html[Description]
 |===
 
 ---
