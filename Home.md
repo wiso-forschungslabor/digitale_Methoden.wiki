@@ -9,7 +9,7 @@
     * [web-crawling]()
     * [using devices, sensors]()    
   * [data mining](Data-Mining)
-    * [text mining (auf Text bezogene Strukturanalysen)](Text Mining)
+    * [text mining (auf Text bezogene Strukturanalysen)](Text-Mining)
       * [search (fulltext/metadata)]()
       * [Frequenzanalysen bestimmter Sprachstrukturen]()
       * [forecasting/ nowcasting]()
