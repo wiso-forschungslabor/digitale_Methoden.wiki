@@ -11,4 +11,4 @@
 |===
 
 ---
-Methoden: #method-list
+Methoden: link:Kookurenzanalyse.md[Kookurenzanalyse]
