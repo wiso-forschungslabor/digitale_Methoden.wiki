@@ -5,6 +5,7 @@
 | Aktuelle Version | #version 
 | Letzte Änderung | #lastrelease
 | Programmiersprache | Java
+| Betriebssystem | VM-deployed
 | Lizenz | LGPL 
 | Sprache | Deutsch
 | Links | http://lcm.informatik.uni-leipzig.de/generic.html[Description]
