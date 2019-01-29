@@ -10,4 +10,5 @@
 | Links | #links
 |===
 
+---
 Methoden: #method-list
