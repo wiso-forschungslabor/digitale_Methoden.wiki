@@ -27,7 +27,7 @@
       * [(geo-)spatial analysis]()
   * [digital research designs/ online surveys]()
     * [Egological momentary assessments (EMA)]()
-      * [Experience Sampling Method]() (-> mobile devices (van Berkel, Ferreira, & Kostakos, 2018))
+    * [Experience Sampling Method]() (-> mobile devices (van Berkel, Ferreira, & Kostakos, 2018))
     * [wiki surveys]()
     * [gamification]()
   * [visualization]()
