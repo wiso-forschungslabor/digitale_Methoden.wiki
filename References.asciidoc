@@ -1,0 +1,23 @@
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+[NOTE]
+====
+Reference list in .bib format!
+====
+[%hardbreaks]
+
+@book{Lemke.2016,
+ year = {2016},
+ title = {Text Mining in den Sozialwissenschaften: Grundlagen und Anwendungen zwischen qualitativer und quantitativer Diskursanalyse},
+ url = {http://search.ebscohost.com/login.aspx?direct=true&scope=site&db=nlebk&AN=1087948},
+ address = {Wiesbaden},
+ publisher = {{Springer VS}},
+ isbn = {9783658072230},
+ editor = {Lemke, Matthias and Wiedemann, Gregor},
+ doi = {10.1007/978-3-658-07224-7}
+}
