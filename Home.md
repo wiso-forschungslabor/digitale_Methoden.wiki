@@ -10,9 +10,9 @@
   * [data mining]()
     * [text mining/ Textanalyse]
       * [search (fulltext/metadata)]()
-      * [„counting things“ (Salganik, 2018, pp. 41–45) / frequency analysis / Frequenzanalyse wichtiger Terme]()
+      * [Frequenzanalysen bestimmter Sprachstrukturen]()
       * [forecasting/ nowcasting]()
-      * [co-occurence analysis/Kookkurrenzanalyse (Lemke & Wiedemann, 2016) 
+      * [co-occurence analysis/Kookkurrenzanalyse]()
       * [interface methods]()
       * [Clusteranalysen]()
       * [(aggregated) sentiment analysis]()
