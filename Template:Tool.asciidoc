@@ -4,9 +4,10 @@
 | Entwickler | #developer
 | Aktuelle Version | #version 
 | Letzte Änderung | #lastrelease
-| Programmiersprache | #prog-language
+| Programmiersprache | #prog-language-list
 | Lizenz | #license
 | Sprache | #language
-| Verwendete Methoden | #methods
 | Links | #links
 |===
+
+Methoden: #method-list
