@@ -1,8 +1,0 @@
-  * [Digitale Methoden]()
-    * []()
-    * [Data Mining]()
-      * [Kookurenzanalyse]()
-    * [Umfragendesign]()
-      * [Wiki surveys]()
-    * [Wissenschaftskommunikation]()
-  * [Roadmap](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
