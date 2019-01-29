@@ -1,6 +1,9 @@
 Methodenname: 
-Beschreibung (kurz):
+
+Beschreibung (kurz): 
+
 Anwendungsskizze: 
-Weiterführende Literatur:
+
+Weiterführende Literatur: 
 
 Klassifikation: #methodeneinordnung | Verfügbare Tools: #tools
