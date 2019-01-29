@@ -8,7 +8,7 @@
     * [parsing, dokumentierte API-Schnittstelle]()
     * [web-crawling]()
     * [using devices, sensors]()    
-  * [data mining]()
+  * [data mining](Data-Mining)
     * [text mining/ auf Text bezogene Strukturanalysen]()
       * [search (fulltext/metadata)]()
       * [Frequenzanalysen bestimmter Sprachstrukturen]()
