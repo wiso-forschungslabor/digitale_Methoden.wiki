@@ -8,4 +8,5 @@
 | Lizenz | #license
 | Sprache | #language
 | Verwendete Methoden | #methods
+| Links | #links
 |===
