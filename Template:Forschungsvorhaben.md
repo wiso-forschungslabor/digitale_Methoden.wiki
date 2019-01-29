@@ -1,1 +1,5 @@
-TODO
+Forschende:
+Fragestellung:
+Tools:
+Zusammenfassung:
+
