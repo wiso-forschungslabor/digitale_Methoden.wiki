@@ -18,6 +18,7 @@
       * [Clusteranalysen]()
       * [(aggregated) sentiment analysis]()
       * [topic-modelling, Latent Dirichelet Allocation (LDA)]()
+      * [Structural Topic Model](Structural-Topic-Model)
       * [named-entity-extraction/recognition]()
       * [automated (thematic, narrative or methapor) analysis]()
       * [dictionary-extraction /analysis]()
