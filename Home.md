@@ -13,9 +13,9 @@
       * [search (fulltext/metadata)]()
       * [Frequenzanalysen bestimmter Sprachstrukturen](Frequenzanalysen)
       * [forecasting/nowcasting]()
-      * [co-occurence analysis/Kookkurrenzanalyse](Kookkurrenzanalyse)
       * [interface methods]()
       * topic models
+        * [co-occurence analysis/Kookkurrenzanalyse](Kookkurrenzanalyse)
         * [conventional](Topic-Models)
         * [Latent Dirichelet Allocation (LDA)](Latent-Dirichelet-Allocation-(LDA))
         * [Structural Topic Model](Structural-Topic-Model)
