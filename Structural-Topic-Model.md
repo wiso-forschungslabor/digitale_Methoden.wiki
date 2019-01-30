@@ -1,1 +1,0 @@
-TODO: https://cran.r-project.org/web/packages/stm/vignettes/stmVignette.pdf

@@ -1,0 +1,4 @@
+TODO: https://cran.r-project.org/web/packages/stm/vignettes/stmVignette.pdf
+
+---
+Cat: _digitale methode_,_data mining_ Tools: Tags:
