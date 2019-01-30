@@ -16,8 +16,8 @@
       * [co-occurence analysis/Kookkurrenzanalyse](Kookkurrenzanalyse)
       * [interface methods]()
       * topic models
-        * [conventional]()
-        * [Latent Dirichelet Allocation (LDA)](Latent Dirichelet Allocation (LDA))
+        * [conventional](Topic-Models)
+        * [Latent Dirichelet Allocation (LDA)](Latent-Dirichelet-Allocation-(LDA))
         * [Structural Topic Model](Structural-Topic-Model)
       * [Clusteranalysen]()
       * [(aggregated) sentiment analysis]()
