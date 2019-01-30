@@ -8,7 +8,7 @@
 | Betriebssystem | #os
 | Lizenz | #license
 | Sprache | en
-| Links | link:https://gking.harvard.edu/readme(readme)
+| Links | link:https://gking.harvard.edu/readme[readme]
 |===
 
 ---
