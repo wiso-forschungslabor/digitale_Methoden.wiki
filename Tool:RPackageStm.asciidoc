@@ -12,5 +12,4 @@
 |===
 
 ---
-Methoden: #method-list
-
+Methoden: link:../Structural-Topic-Model[Structural Topic Model]
