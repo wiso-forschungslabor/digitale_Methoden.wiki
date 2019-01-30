@@ -1,0 +1,15 @@
+.Basisdaten 
+|===
+| Name | Text Mining Package
+| Entwickler | Ingo Feinerer, Kurt Hornik
+| Aktuelle Version | 0.7-6
+| Letzte Änderung | #lastrelease
+| Programmiersprache | R
+| Betriebssystem | Any
+| Lizenz | GPL-3
+| Sprache | en
+| Links | link:https://cran.r-project.org/web/packages/tm/vignettes/tm.pdf[Doku], link:https://cran.r-project.org/web/packages/tm/index.html[Project-Page]
+|===
+
+---
+Methoden: #method-list
