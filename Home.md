@@ -28,6 +28,7 @@
       * [supervised learning]()
     * [meta-data]()
       * [(geo-)spatial analysis]()
+      * [text classification]()
   * [digital research designs/ online surveys]()
     * [Egological momentary assessments (EMA)]()
     * [Experience Sampling Method]() (-> mobile devices (van Berkel, Ferreira, & Kostakos, 2018))
