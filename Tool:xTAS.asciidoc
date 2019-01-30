@@ -8,7 +8,7 @@
 | Betriebssystem | #os
 | Lizenz | #license
 | Sprache | #language
-| Links | link:http://xtas.net/[Dokumantation]
+| Links | link:http://xtas.net/[Dokumentation]
 |===
 
 ---
