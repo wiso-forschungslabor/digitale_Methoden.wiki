@@ -21,3 +21,19 @@ Reference list in .bib format!
  editor = {Lemke, Matthias and Wiedemann, Gregor},
  doi = {10.1007/978-3-658-07224-7}
 }
+
+% This file was created with Citavi 6.2.0.12
+
+@article{Maier.2018,
+ author = {Maier, Daniel and Waldherr, A. and Miltner, P. and Wiedemann, G. and Niekler, A. and Keinert, A. and Pfetsch, B. and Heyer, G. and Reber, U. and H{\"a}ussler, T. and Schmid-Petri, H. and Adam, S.},
+ year = {2018},
+ title = {Applying LDA Topic Modeling in Communication Research: Toward a Valid and Reliable Methodology},
+ pages = {93--118},
+ volume = {12},
+ number = {2-3},
+ issn = {1931-2458},
+ journal = {Communication Methods and Measures},
+ doi = {10.1080/19312458.2018.1430754}
+}
+
+
