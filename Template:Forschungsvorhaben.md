@@ -1,5 +1,9 @@
-Forschende:
-Fragestellung:
-Tools:
-Zusammenfassung:
+Forschende: 
+
+Fragestellung: 
+
+Verwendete Tools: 
+
+Zusammenfassung: 
+
 
