@@ -39,6 +39,7 @@
     * [app-based]()
     * [audio-based (e.g. podcasts)]()
   * [mass collaboration]()
+    * [collaborative document editing]()
     * [human computation]()
     * [open call projects]()
     * [distributed data collection]()
