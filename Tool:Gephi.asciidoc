@@ -1,6 +1,6 @@
 .Basisdaten 
 |===
-| Name | https://github.com/gephi/gephi/
+| Name | Gephi - The Open Graph Viz Platform
 | Entwickler | #developer
 | Aktuelle Version | #version 
 | Letzte Änderung | #lastrelease
