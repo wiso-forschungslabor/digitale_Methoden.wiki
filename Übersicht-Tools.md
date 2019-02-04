@@ -13,6 +13,8 @@ Integrierte Forschungsumgebungen/Plattformen für sozialwissenschaftliche Forsch
   * [MaxQDA](Tool_MaxQDA)
   * [NVivo](Tool_NVivo)
   * [ORA Pro](Tool_ORA-Pro)
+  * [RPackageRQDA](Tool_RPackageRQDA)
+  * [TAMS](Tool_TAMS)
 
 Automatisierte Inhaltsanalyse/Text Mining:
 * [PythonPackagepandas](Tool_PythonPackagepandas)
