@@ -7,7 +7,7 @@ Integrierte Forschungsumgebungen:
 * [AmCAT](Tool|AmCAT)
 * [LCM](Tool|LCM)
 * [iLCM](Tool|iLCM)
-* [COSMOS](ToolCOSMOS)
+* [COSMOS](Tool|COSMOS)
 
 Automatisierte Inhaltsanalyse:
 * [Readme](Tool|Readme)
