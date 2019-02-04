@@ -15,6 +15,7 @@ Integrierte Forschungsumgebungen/Plattformen für sozialwissenschaftliche Forsch
   * [ORA Pro](Tool_ORA-Pro)
 
 Automatisierte Inhaltsanalyse/Text Mining:
+* [Stanford CoreNLP](Stanford_CoreNLP)
 * [PythonPackagepandas](Tool_PythonPackagepandas)
 * [RPackageStm](Tool_RPackageStm)
 * [RPackagetm](Tool_RPackagetm)
