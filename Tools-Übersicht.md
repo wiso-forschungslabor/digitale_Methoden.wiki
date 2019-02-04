@@ -6,3 +6,6 @@ Tracking mit Nutzereinverständnis:
 Integrierte Forschungsumgebungen:
 * [LCM](../Tool|LCM)
 * [iLCM](../Tool|iLCM)
+
+Kollaboratives Schreiben:
+* [FidusWriter](../Tool|FidusWriter)
