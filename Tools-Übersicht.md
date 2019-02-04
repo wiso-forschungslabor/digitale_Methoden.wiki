@@ -8,6 +8,7 @@ Integrierte Forschungsumgebungen:
 * [LCM](Tool|LCM)
 * [iLCM](Tool|iLCM)
 * [COSMOS](Tool|COSMOS)
+* [xTAS](Tool|xTAS)
 
 Automatisierte Inhaltsanalyse/Text Mining:
 * [RPackageStm](Tool|RPackageStm)
