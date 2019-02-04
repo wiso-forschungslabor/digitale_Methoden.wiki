@@ -10,7 +10,8 @@
 | Lizenz | #license
 | Sprache | #language
 | Links | #links
+| Features | #feature-list
 |===
 
 ---
-Methoden: #method-list
+Methoden: #method-list Kategorien:
