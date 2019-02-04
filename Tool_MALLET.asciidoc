@@ -10,7 +10,7 @@
 | Betriebssystem | #os
 | Lizenz | #license
 | Sprache | #language
-| Links | link:http://mallet.cs.umass.edu/[website]
+| Links | link:http://mallet.cs.umass.edu/[website], link:https://github.com/mimno/Mallet[repository, features]
 | Features | #feature-list
 |===
 
