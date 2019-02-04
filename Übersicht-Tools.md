@@ -41,5 +41,8 @@ Netzwerkanalysen
 * [NodeXL](Tool_NodeXL)
 * [ORA Pro](Tool_ORA-Pro)
 
+Suchengine (frameworks):
+* [LuceneSolr](Tool_LuceneSolr)
+
 Weiteres:
 * [WikiWho (Wikipedia Autorschaft)](Tool|WikiWho)
