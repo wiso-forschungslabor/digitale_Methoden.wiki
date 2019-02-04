@@ -19,6 +19,8 @@ Automatisierte Inhaltsanalyse/Text Mining:
 * [RPackageStm](Tool_RPackageStm)
 * [RPackagetm](Tool_RPackagetm)
 * [Readme](Tool_Readme)
+* Topic-Modelling
+  * [MALLET](Tool_MALLET)
 * [xTAS](Tool_xTAS)
 
 Visualisierungs-Frameworks:
