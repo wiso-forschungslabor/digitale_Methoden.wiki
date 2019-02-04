@@ -29,6 +29,7 @@ Forschungsdaten-Speicherung:
 
 Netzwerkanalysen
 * [NodeXL](Tool|NodeXL)
+* [ORA Pro](Tool|ORA-Pro)
 
 Weiteres:
 * [WikiWho (Wikipedia Autorschaft)](Tool|WikiWho)
