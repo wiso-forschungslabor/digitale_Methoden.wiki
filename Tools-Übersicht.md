@@ -22,3 +22,6 @@ Kollaboratives Schreiben:
 
 Forschungsdaten-Speicherung:
 * [DataVerse](Tool|DataVerse)
+
+Weiteres:
+* [WikiWho (Wikipedia Autorschaft)](Tool|WikiWho)
