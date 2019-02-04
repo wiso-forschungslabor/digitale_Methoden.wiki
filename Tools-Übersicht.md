@@ -24,5 +24,8 @@ Kollaboratives Schreiben:
 Forschungsdaten-Speicherung:
 * [DataVerse](Tool|DataVerse)
 
+Ökonometrie Forschungsumgebungen/ Statisik-Programme:
+* [gretl](Tool|gretl)
+
 Weiteres:
 * [WikiWho (Wikipedia Autorschaft)](Tool|WikiWho)
