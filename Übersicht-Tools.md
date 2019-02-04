@@ -3,12 +3,11 @@ Tracking mit Nutzereinverständnis (Frameworks):
 * [MEILI](Tool_MEILI)
 * [PassiveDataKit](Tool_PassiveDataKit)
 
-Integrierte Forschungsumgebungen für sozialwissenschaftliche Forschung:
+Integrierte Forschungsumgebungen/Plattformen für sozialwissenschaftliche Forschung:
 * [AmCAT](Tool_AmCAT)
+* [COSMOS](Tool_COSMOS)
 * [LCM](Tool_LCM)
 * [iLCM](Tool_iLCM)
-* [COSMOS](Tool_COSMOS)
-
 * Mixed-Methoden und qualitative Analyse
   * [ATLAS.ti](Tool_ATLAS.ti)
   * [MaxQDA](Tool_MaxQDA)
