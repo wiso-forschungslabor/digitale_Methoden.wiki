@@ -4,12 +4,13 @@ Tracking mit Nutzereinverständnis:
 * [PassiveDataKit](Tool|PassiveDataKit)
 
 Integrierte Forschungsumgebungen:
+* [AmCAT](Tool|AmCAT)
 * [LCM](Tool|LCM)
 * [iLCM](Tool|iLCM)
+* [COSMOS](ToolCOSMOS)
 
 Automatisierte Inhaltsanalyse:
 * [Readme](Tool|Readme)
-
 
 Kollaboratives Schreiben:
 * [FidusWriter](Tool|FidusWriter)
