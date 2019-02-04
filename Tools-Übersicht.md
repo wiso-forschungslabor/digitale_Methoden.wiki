@@ -9,8 +9,16 @@ Integrierte Forschungsumgebungen:
 * [iLCM](Tool|iLCM)
 * [COSMOS](Tool|COSMOS)
 
-Automatisierte Inhaltsanalyse:
+Automatisierte Inhaltsanalyse/Text Mining:
+* [RPackageStm](Tool|RPackageStm)
+* [RPackagetm](Tool|RPackagetm)
 * [Readme](Tool|Readme)
+
+Visualisierungs-Frameworks:
+* [Gephi](Tool|Gephi)
 
 Kollaboratives Schreiben:
 * [FidusWriter](Tool|FidusWriter)
+
+Forschungsdaten-Speicherung:
+* [DataVerse](Tool|DataVerse)
