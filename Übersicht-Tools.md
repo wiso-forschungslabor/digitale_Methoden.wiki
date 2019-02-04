@@ -8,7 +8,7 @@ Integrierte Forschungsumgebungen/Plattformen für sozialwissenschaftliche Forsch
 * [COSMOS](Tool_COSMOS)
 * [LCM](Tool_LCM)
 * [iLCM](Tool_iLCM)
-* Mixed-Methoden und qualitative Analyse
+* Mixed-Methoden und qualitative Analyse (QDA)
   * [ATLAS.ti](Tool_ATLAS.ti)
   * [MaxQDA](Tool_MaxQDA)
   * [NVivo](Tool_NVivo)
