@@ -1,6 +1,7 @@
 .Basisdaten 
 |===
 | Name | #softwarename
+| Short-description | #descr-short
 | Entwickler | #developer
 | Aktuelle Version | #version 
 | Letzte Änderung | #lastrelease
