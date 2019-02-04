@@ -27,5 +27,8 @@ Forschungsdaten-Speicherung:
 Ökonometrie Forschungsumgebungen/ Statisik-Programme:
 * [gretl](Tool|gretl)
 
+Netzwerkanalysen
+* [NodeXL](Tool|NodeXL)
+
 Weiteres:
 * [WikiWho (Wikipedia Autorschaft)](Tool|WikiWho)
