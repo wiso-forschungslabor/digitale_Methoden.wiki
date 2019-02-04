@@ -8,10 +8,11 @@ Integrierte Forschungsumgebungen für sozialwissenschaftliche Forschung:
 * [LCM](Tool_LCM)
 * [iLCM](Tool_iLCM)
 * [COSMOS](Tool_COSMOS)
-* [NVivo](Tool_NVivo)
+
 * Mixed-Methoden und qualitative Analyse
   * [ATLAS.ti](Tool_ATLAS.ti)
   * [MaxQDA](Tool_MaxQDA)
+  * [NVivo](Tool_NVivo)
   * [ORA Pro](Tool_ORA-Pro)
 
 Automatisierte Inhaltsanalyse/Text Mining:
