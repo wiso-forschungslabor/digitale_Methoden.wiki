@@ -1,35 +1,40 @@
 Tracking mit Nutzereinverständnis (Frameworks):
-* [Aware](Tool|Aware)
-* [MEILI](Tool|MEILI)
-* [PassiveDataKit](Tool|PassiveDataKit)
+* [Aware](Tool_Aware)
+* [MEILI](Tool_MEILI)
+* [PassiveDataKit](Tool_PassiveDataKit)
 
 Integrierte Forschungsumgebungen für sozialwissenschaftliche Forschung:
-* [AmCAT](Tool|AmCAT)
-* [LCM](Tool|LCM)
-* [iLCM](Tool|iLCM)
-* [COSMOS](Tool|COSMOS)
+* [AmCAT](Tool_AmCAT)
+* [LCM](Tool_LCM)
+* [iLCM](Tool_iLCM)
+* [COSMOS](Tool_COSMOS)
+* [NVivo](Tool_NVivo)
+* Mixed-Methoden und qualitative Analyse
+  * [ATLAS.ti](Tool_ATLAS.ti)
+  * [MaxQDA](Tool_MaxQDA)
+  * [ORA Pro](Tool_ORA-Pro)
 
 Automatisierte Inhaltsanalyse/Text Mining:
-* [RPackageStm](Tool|RPackageStm)
-* [RPackagetm](Tool|RPackagetm)
-* [Readme](Tool|Readme)
-* [xTAS](Tool|xTAS)
+* [RPackageStm](Tool_RPackageStm)
+* [RPackagetm](Tool_RPackagetm)
+* [Readme](Tool_Readme)
+* [xTAS](Tool_xTAS)
 
 Visualisierungs-Frameworks:
 * [Gephi](Tool|Gephi)
 
 Kollaboratives Schreiben:
-* [FidusWriter](Tool|FidusWriter)
+* [FidusWriter](Tool_FidusWriter)
 
 Forschungsdaten-Speicherung:
-* [DataVerse](Tool|DataVerse)
+* [DataVerse](Tool_DataVerse)
 
 Ökonometrie Forschungsumgebungen/ Statisik-Programme:
-* [gretl](Tool|gretl)
+* [gretl](Tool_gretl)
 
 Netzwerkanalysen
-* [NodeXL](Tool|NodeXL)
-* [ORA Pro](Tool|ORA-Pro)
+* [NodeXL](Tool_NodeXL)
+* [ORA Pro](Tool_ORA-Pro)
 
 Weiteres:
 * [WikiWho (Wikipedia Autorschaft)](Tool|WikiWho)
