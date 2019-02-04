@@ -3,17 +3,17 @@ Tracking mit Nutzereinverständnis:
 * [MEILI](Tool|MEILI)
 * [PassiveDataKit](Tool|PassiveDataKit)
 
-Integrierte Forschungsumgebungen:
+Integrierte Forschungsumgebungen für sozialwissenschaftliche Forschung:
 * [AmCAT](Tool|AmCAT)
 * [LCM](Tool|LCM)
 * [iLCM](Tool|iLCM)
 * [COSMOS](Tool|COSMOS)
-* [xTAS](Tool|xTAS)
 
 Automatisierte Inhaltsanalyse/Text Mining:
 * [RPackageStm](Tool|RPackageStm)
 * [RPackagetm](Tool|RPackagetm)
 * [Readme](Tool|Readme)
+* [xTAS](Tool|xTAS)
 
 Visualisierungs-Frameworks:
 * [Gephi](Tool|Gephi)
