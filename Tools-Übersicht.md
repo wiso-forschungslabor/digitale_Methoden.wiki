@@ -7,5 +7,9 @@ Integrierte Forschungsumgebungen:
 * [LCM](Tool|LCM)
 * [iLCM](Tool|iLCM)
 
+Automatisierte Inhaltsanalyse:
+* [Readme](Tool|Readme)
+
+
 Kollaboratives Schreiben:
 * [FidusWriter](Tool|FidusWriter)
