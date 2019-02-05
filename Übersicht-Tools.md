@@ -39,6 +39,9 @@ Forschungsdaten-Speicherung:
 * [gretl](Tool_gretl)
 * [MLwiN](Tool_MLwiN)
 
+Nowcasting
+* [RPackageNowcasting](Tool_RPackageNowcasting)
+
 Netzwerkanalysen
 * [NodeXL](Tool_NodeXL)
 * [ORA Pro](Tool_ORA-Pro)
