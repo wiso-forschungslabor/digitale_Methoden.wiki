@@ -26,6 +26,7 @@
       * [dictionary-extraction /analysis]()
       * [detection of relevant parts for close reading]()
       * [supervised learning]()
+      * [temporal analysis of text corpora]()
     * [meta-data]()
       * [(geo-)spatial analysis]()
       * [text classification]()
