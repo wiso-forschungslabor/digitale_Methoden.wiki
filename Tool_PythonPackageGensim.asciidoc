@@ -1,7 +1,7 @@
 .Basisdaten 
 |===
 | Name | Gensim
-| Short-description | #descr-short
+| Short-description | Gensim is a Python library for topic modelling, document indexing and similarity retrieval with large corpora. Target audience is the natural language processing (NLP) and information retrieval (IR) community.
 | Entwickler | #developer
 | Aktuelle Version | #version 
 | Letzte Änderung | #lastrelease
