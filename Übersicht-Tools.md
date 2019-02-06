@@ -8,8 +8,9 @@ Integrierte Forschungsumgebungen/Plattformen für sozialwissenschaftliche Forsch
 * [COSMOS](Tool_COSMOS)
 * [LCM](Tool_LCM)
 * [iLCM](Tool_iLCM)
-* Mixed-Methoden und qualitative Analyse (QDA) - [Organisation und Strukturierung von Dokumenten]
+* Mixed-Methoden und (computergestützte qualitative Datennalyse (CAQDAS) - [Organisation, Strukturierung und Annotation von Mediensammlungen]
   * [ATLAS.ti](Tool_ATLAS.ti)
+  * [f4analyse](Tool_f4analyse)
   * [MaxQDA](Tool_MaxQDA)
   * [NVivo](Tool_NVivo)
   * [ORA Pro](Tool_ORA-Pro)
