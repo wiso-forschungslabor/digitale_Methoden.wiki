@@ -8,9 +8,9 @@
 | Programmiersprache | #prog-language-list
 | Abhängigkeiten/Frameworks | #framework-list
 | Betriebssystem | #os
-| Lizenz | #license
+| Lizenz | Proprietär
 | Sprache | #language
-| Links | #links
+| Links | link:https://www.quirkos.com/[website]
 | Features | #feature-list
 |===
 
