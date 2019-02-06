@@ -20,6 +20,7 @@ Integrierte Forschungsumgebungen/Plattformen für sozialwissenschaftliche Forsch
   * [TAMS](Tool_TAMS)
 
 Automatisierte Inhaltsanalyse/Text Mining:
+* [Apache OpenNLP](Tool_Apache-OpenNLP)
 * [PythonPackagepandas](Tool_PythonPackagepandas)
 * [RapidMiner](Tool_RapidMiner)
 * [RPackageStm](Tool_RPackageStm)
