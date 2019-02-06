@@ -21,6 +21,7 @@ Integrierte Forschungsumgebungen/Plattformen für sozialwissenschaftliche Forsch
 
 Automatisierte Inhaltsanalyse/Text Mining:
 * [Apache OpenNLP](Tool_Apache-OpenNLP)
+* [Gate](Tool_Gate)
 * [PythonPackagepandas](Tool_PythonPackagepandas)
 * [RapidMiner](Tool_RapidMiner)
 * [RPackageStm](Tool_RPackageStm)
