@@ -11,6 +11,7 @@ Integrierte Forschungsumgebungen/Plattformen für sozialwissenschaftliche Forsch
 * Mixed-Methoden und (computergestützte qualitative Datennalyse (CAQDAS) - [Organisation, Strukturierung und Annotation von Mediensammlungen]
   * [ATLAS.ti](Tool_ATLAS.ti)
   * [f4analyse](Tool_f4analyse)
+  * [LexiMancer](Tool_LexiMancer)
   * [MaxQDA](Tool_MaxQDA)
   * [NVivo](Tool_NVivo)
   * [ORA Pro](Tool_ORA-Pro)
