@@ -20,12 +20,12 @@ Integrierte Forschungsumgebungen/Plattformen für sozialwissenschaftliche Forsch
 
 Automatisierte Inhaltsanalyse/Text Mining:
 * [PythonPackagepandas](Tool_PythonPackagepandas)
+* [RapidMiner](Tool_RapidMiner)
 * [RPackageStm](Tool_RPackageStm)
 * [RPackagetm](Tool_RPackagetm)
 * Sentiment analysis
   * [Lexicoder](Tool_Lexicoder)
   * [OpinionFinder](Tool_OpinionFinder)
-  * [RapidMiner sentiment analysis](Tool_RapidMiner-sentiment-analysis)
   * [Readme](Tool_Readme)
 * [Stanford CoreNLP](Stanford_CoreNLP)
 * Topic-Modelling
