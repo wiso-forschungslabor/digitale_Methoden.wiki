@@ -10,7 +10,7 @@
 | Betriebssystem | #os
 | Lizenz | Proprietär
 | Sprache | #language
-| Links | link:https://www.audiotranskription.de/english/f4analyse-functions[website]
+| Links | link:http://www.lexicoder.com/index.html[website]
 | Features | #feature-list
 |===
 
