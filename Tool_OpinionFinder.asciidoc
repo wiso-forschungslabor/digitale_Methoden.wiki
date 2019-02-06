@@ -1,0 +1,18 @@
+.Basisdaten 
+|===
+| Name | OpinionFinder
+| Short-description | OpinionFinder is a system that processes documents and automatically identifies subjective sentences as well as various aspects of subjectivity within sentences, including agents who are sources of opinion, direct subjective expressions and speech events, and sentiment expressions. OpinionFinder was developed by researchers at the University of Pittsburgh, Cornell University, and the University of Utah. In addition to OpinionFinder, we are also releasing the automatic annotations produced by running OpinionFinder on a subset of the Penn Treebank.
+| Entwickler | #developer
+| Aktuelle Version | #version 
+| Letzte Änderung | #lastrelease
+| Programmiersprache | Java
+| Abhängigkeiten/Frameworks | #framework-list
+| Betriebssystem | #os
+| Lizenz | ?
+| Sprache | #language
+| Links | link:https://mpqa.cs.pitt.edu/opinionfinder/[website]
+| Features | #feature-list
+|===
+
+---
+Methoden: #method-list Kategorien:
