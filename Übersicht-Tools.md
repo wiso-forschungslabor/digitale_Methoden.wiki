@@ -13,6 +13,7 @@ Integrierte Forschungsumgebungen/Plattformen für sozialwissenschaftliche Forsch
   * [MaxQDA](Tool_MaxQDA)
   * [NVivo](Tool_NVivo)
   * [ORA Pro](Tool_ORA-Pro)
+  * [Quirkos](Tool_Quirkos)
   * [RPackageRQDA](Tool_RPackageRQDA)
   * [TAMS](Tool_TAMS)
 
