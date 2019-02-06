@@ -22,7 +22,11 @@ Automatisierte Inhaltsanalyse/Text Mining:
 * [PythonPackagepandas](Tool_PythonPackagepandas)
 * [RPackageStm](Tool_RPackageStm)
 * [RPackagetm](Tool_RPackagetm)
-* [Readme](Tool_Readme)
+* Sentiment analysis
+  * [Lexicoder](Tool_Lexicoder)
+  * [OpinionFinder](Tool_OpinionFinder)
+  * [RapidMiner sentiment analysis](Tool_RapidMiner-sentiment-analysis)
+  * [Readme](Tool_Readme)
 * [Stanford CoreNLP](Stanford_CoreNLP)
 * Topic-Modelling
   * [MALLET](Tool_MALLET)
