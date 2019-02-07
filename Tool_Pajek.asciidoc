@@ -7,7 +7,7 @@
 | Letzte Änderung | #lastrelease
 | Programmiersprache | #prog-language-list
 | Abhängigkeiten/Frameworks | #framework-list
-| Betriebssystem | #os
+| Betriebssystem | Windows
 | Lizenz | Free
 | Sprache | #language
 | Links | link:http://mrvar.fdv.uni-lj.si/pajek/[website]
