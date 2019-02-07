@@ -25,6 +25,7 @@ Automatisierte Inhaltsanalyse/Text Mining:
 * [GATE (Framework)](Tool_GATE)
 * [PythonPackageGensim](Tool_PythonPackageGensim)
 * [PythonPackagepandas](Tool_PythonPackagepandas)
+* [PythonPackagespaCy](Tool_PythonPackagespaCy)
 * [RapidMiner](Tool_RapidMiner)
 * [RPackageStm](Tool_RPackageStm)
 * [RPackagetm](Tool_RPackagetm)
