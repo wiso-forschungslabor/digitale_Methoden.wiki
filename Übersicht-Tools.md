@@ -14,6 +14,7 @@ Integrierte Forschungsumgebungen/Plattformen für sozialwissenschaftliche Forsch
   * [LexiMancer](Tool_LexiMancer)
   * [MaxQDA](Tool_MaxQDA)
   * [NVivo](Tool_NVivo)
+  * [QDAMiner](Tool_QDAMiner)
   * [ORA Pro](Tool_ORA-Pro)
   * [Quirkos](Tool_Quirkos)
   * [RPackageRQDA](Tool_RPackageRQDA)
