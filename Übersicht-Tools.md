@@ -51,6 +51,8 @@ Forschungsdaten-Speicherung:
 Ökonometrie Forschungsumgebungen/ Statisik-Programme:
 * [gretl](Tool_gretl)
 * [MLwiN](Tool_MLwiN)
+* SPSS
+* STATA
 
 Nowcasting
 * [RPackageNowcasting](Tool_RPackageNowcasting)
