@@ -6,8 +6,7 @@ Tracking mit Nutzereinverständnis (Frameworks):
 Integrierte Forschungsumgebungen/Plattformen für sozialwissenschaftliche Forschung:
 * [AmCAT](Tool_AmCAT)
 * [COSMOS](Tool_COSMOS)
-* [LCM](Tool_LCM)
-* [iLCM](Tool_iLCM)
+* [LCM](Tool_LCM) und [iLCM](Tool_iLCM)
 * Mixed-Methoden und (computergestützte qualitative Datennalyse (CAQDAS) - [Organisation, Strukturierung und Annotation von Mediensammlungen]
   * [ATLAS.ti](Tool_ATLAS.ti)
   * [f4analyse](Tool_f4analyse)
