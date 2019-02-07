@@ -23,12 +23,13 @@ Integrierte Forschungsumgebungen/Plattformen für sozialwissenschaftliche Forsch
 Automatisierte Inhaltsanalyse/Text Mining:
 * [Apache OpenNLP](Tool_Apache-OpenNLP)
 * [GATE (Framework)](Tool_GATE)
-* [PythonPackageGensim](Tool_PythonPackageGensim)
-* [PythonPackagepandas](Tool_PythonPackagepandas)
-* [PythonPackagespaCy](Tool_PythonPackagespaCy)
+* [PythonPackage-NLTK](Tool_PythonPackageNLTK)
+* [PythonPackage-Gensim](Tool_PythonPackageGensim)
+* [PythonPackage-pandas](Tool_PythonPackagepandas)
+* [PythonPackage-spaCy](Tool_PythonPackagespaCy)
 * [RapidMiner](Tool_RapidMiner)
-* [RPackageStm](Tool_RPackageStm)
-* [RPackagetm](Tool_RPackagetm)
+* [RPackage-Stm](Tool_RPackageStm)
+* [RPackage-tm](Tool_RPackagetm)
 * Sentiment analysis
   * [Lexicoder](Tool_Lexicoder)
   * [OpinionFinder](Tool_OpinionFinder)
