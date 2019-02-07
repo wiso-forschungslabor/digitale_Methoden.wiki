@@ -55,6 +55,7 @@ Netzwerkanalysen (social network analysis)
 * [AutoMap](Tool_AutoMap)
 * [NodeXL](Tool_NodeXL)
 * [ORA Pro](Tool_ORA-Pro)
+* [Pajek](Tool_Pajek)
 * [UCINET](Tool_UCINET)
 
 Suchengine (frameworks):
