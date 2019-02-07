@@ -42,8 +42,11 @@ Automatisierte Inhaltsanalyse/Text Mining:
 Visualisierungs-Frameworks:
 * [Gephi](Tool|Gephi)
 
-Kollaboratives Schreiben:
-* [FidusWriter](Tool_FidusWriter)
+Kollaborativ:
+  * Annotieren:
+    * [WebAnno](Tool_WebAnno)
+  * Schreiben:
+    * [FidusWriter](Tool_FidusWriter)
 
 Forschungsdaten-Speicherung:
 * [DataVerse](Tool_DataVerse)
