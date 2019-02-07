@@ -23,6 +23,7 @@ Integrierte Forschungsumgebungen/Plattformen für sozialwissenschaftliche Forsch
 Automatisierte Inhaltsanalyse/Text Mining:
 * [Apache OpenNLP](Tool_Apache-OpenNLP)
 * [GATE (Framework)](Tool_GATE)
+* [PythonPackageGensim](Tool_PythonPackageGensim)
 * [PythonPackagepandas](Tool_PythonPackagepandas)
 * [RapidMiner](Tool_RapidMiner)
 * [RPackageStm](Tool_RPackageStm)
@@ -34,7 +35,9 @@ Automatisierte Inhaltsanalyse/Text Mining:
 * [Stanford CoreNLP](Stanford_CoreNLP)
 * Topic-Modelling
   * [MALLET](Tool_MALLET)
+  * [TOME](Tool_TOME)
 * [xTAS](Tool_xTAS)
+
 
 Visualisierungs-Frameworks:
 * [Gephi](Tool|Gephi)
