@@ -1,3 +1,4 @@
+DEPRECATED
 
 * [digitale Methoden](digitale-Methoden)
   * [(automated) data extraction](Data-Extraction)
