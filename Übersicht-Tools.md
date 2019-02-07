@@ -16,7 +16,7 @@ Integrierte Forschungsumgebungen/Plattformen für sozialwissenschaftliche Forsch
   * [QDAMiner](Tool_QDAMiner)
   * [ORA Pro](Tool_ORA-Pro)
   * [Quirkos](Tool_Quirkos)
-  * [RPackageRQDA](Tool_RPackageRQDA)
+  * [RPackage-RQDA](Tool_RPackageRQDA)
   * [TAMS](Tool_TAMS)
 
 Automatisierte Inhaltsanalyse/Text Mining:
