@@ -3,6 +3,9 @@ Tracking mit Nutzereinverständnis (Frameworks):
 * [MEILI](Tool_MEILI)
 * [PassiveDataKit](Tool_PassiveDataKit)
 
+Scraping:
+* [RSelenium](RPackage_RSelenium)
+
 Integrierte Forschungsumgebungen/Plattformen für sozialwissenschaftliche Forschung:
 * [AmCAT](Tool_AmCAT)
 * [COSMOS](Tool_COSMOS)
@@ -38,7 +41,6 @@ Automatisierte Inhaltsanalyse/Text Mining:
   * [MALLET](Tool_MALLET)
   * [TOME](Tool_TOME)
 * [xTAS](Tool_xTAS)
-
 
 Visualisierungs-Frameworks:
 * [Gephi](Tool|Gephi)
