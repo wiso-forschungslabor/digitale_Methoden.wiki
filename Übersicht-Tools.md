@@ -62,6 +62,7 @@ Netzwerkanalysen (social network analysis)
 * [NodeXL](Tool_NodeXL)
 * [ORA Pro](Tool_ORA-Pro)
 * [Pajek](Tool_Pajek)
+* [NetworkX](Tool_PythonPackageNetworkX)
 * [UCINET](Tool_UCINET)
 
 Suchengine (frameworks):
