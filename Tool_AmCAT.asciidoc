@@ -9,7 +9,7 @@
 | Betriebssystem | #os
 | Lizenz | #license
 | Sprache | #language
-| Links | link:http://vanatteveldt.com/amcat/[Entwicklerseite]
+| Links | link:http://vanatteveldt.com/amcat/[Entwicklerseite], link:https://github.com/amcat/amcat[repository]
 |===
 
 ---
