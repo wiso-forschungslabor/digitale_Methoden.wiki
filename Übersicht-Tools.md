@@ -51,9 +51,11 @@ Forschungsdaten-Speicherung:
 Nowcasting
 * [RPackageNowcasting](Tool_RPackageNowcasting)
 
-Netzwerkanalysen
+Netzwerkanalysen (social network analysis)
+* [AutoMap](Tool_AutoMap)
 * [NodeXL](Tool_NodeXL)
 * [ORA Pro](Tool_ORA-Pro)
+* [UCINET](Tool_UCINET)
 
 Suchengine (frameworks):
 * [LuceneSolr](Tool_LuceneSolr)
