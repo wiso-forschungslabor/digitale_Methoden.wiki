@@ -1,4 +1,3 @@
-= Übersicht "digitale Methoden"
 :toc:
 :toclevels: 5
 :sectnums:
