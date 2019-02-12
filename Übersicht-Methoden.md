@@ -1,4 +1,4 @@
-DEPRECATED
+_Hinweis: Diese Liste ist lediglich vorläufig und wird in Kürze aktualisiert._
 
 * [digitale Methoden](digitale-Methoden)
   * [(automated) data extraction](Data-Extraction)
