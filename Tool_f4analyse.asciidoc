@@ -1,18 +1,12 @@
-.Basisdaten 
+.Basisdaten
 |===
 | Name | f4analyse
-| Short-description | #descr-short
 | Entwickler | #developer
-| Aktuelle Version | #version 
-| Letzte Änderung | #lastrelease
+| Aktuelle Version | #version
+| Letzte ÄÄnderung | #lastrelease
 | Programmiersprache | #prog-language-list
-| Abhängigkeiten/Frameworks | #framework-list
 | Betriebssystem | #os
-| Lizenz | Proprietär
+| Lizenz | #license
 | Sprache | #language
-| Links | link:https://www.audiotranskription.de/english/f4analyse-functions[website]
-| Features | #feature-list
+| Links | link:http://vanatteveldt.com/amcat/[Entwicklerseite]
 |===
-
----
-Methoden: #method-list Kategorien:

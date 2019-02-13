@@ -1,16 +1,12 @@
-.Basisdaten 
+.Basisdaten
 |===
-| Name | link:#[Amsterdam Content Analysis Toolkit (AmCAT)]
-| Description | The Amsterdam Content Analysis Toolkit (AmCAT) is an open source infrastructure that makes it easy to do large-scale automatic and manual content analysis (text analysis) for the social sciences and humanities.
+| Name | AmCAT
 | Entwickler | #developer
-| Aktuelle Version | #version 
-| Letzte Änderung | #lastrelease
+| Aktuelle Version | #version
+| Letzte ÄÄnderung | #lastrelease
 | Programmiersprache | #prog-language-list
 | Betriebssystem | #os
 | Lizenz | #license
 | Sprache | #language
-| Links | link:http://vanatteveldt.com/amcat/[Entwicklerseite], link:https://github.com/amcat/amcat[repository]
+| Links | link:http://vanatteveldt.com/amcat/[Entwicklerseite]
 |===
-
----
-Methoden: #method-list

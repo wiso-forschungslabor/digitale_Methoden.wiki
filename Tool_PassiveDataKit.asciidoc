@@ -1,15 +1,12 @@
-.Basisdaten 
+.Basisdaten
 |===
 | Name | Passive Data Kit
-| Entwickler | Chris Karr
-| Aktuelle Version | #version 
-| Letzte Änderung | #lastrelease
-| Programmiersprache | Python, Java
-| Betriebssystem | OsX, 
-| Lizenz | Apache-2.0
-| Sprache | en
-| Links | link:https://passivedatakit.org/[Passive Data Kit]
+| Entwickler | #developer
+| Aktuelle Version | #version
+| Letzte ÄÄnderung | #lastrelease
+| Programmiersprache | #prog-language-list
+| Betriebssystem | #os
+| Lizenz | #license
+| Sprache | #language
+| Links | link:http://vanatteveldt.com/amcat/[Entwicklerseite]
 |===
-
----
-Methoden: #method-list

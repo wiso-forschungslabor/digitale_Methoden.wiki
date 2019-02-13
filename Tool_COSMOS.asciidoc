@@ -1,15 +1,12 @@
-.Basisdaten 
+.Basisdaten
 |===
 | Name | COSMOS
 | Entwickler | #developer
-| Aktuelle Version | 1.5
-| Letzte Änderung | 2019
-| Programmiersprache | Java
-| Betriebssystem | Windows,Mac OS X and Linux Ubuntu
+| Aktuelle Version | #version
+| Letzte ÄÄnderung | #lastrelease
+| Programmiersprache | #prog-language-list
+| Betriebssystem | #os
 | Lizenz | #license
 | Sprache | #language
-| Links | link:http://socialdatalab.net/COSMOS[Contact]
+| Links | link:http://vanatteveldt.com/amcat/[Entwicklerseite]
 |===
-
----
-Methoden: #method-list

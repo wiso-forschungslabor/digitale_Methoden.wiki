@@ -1,15 +1,12 @@
-.Basisdaten 
+.Basisdaten
 |===
 | Name | Readme
 | Entwickler | #developer
-| Aktuelle Version | #version 
-| Letzte Änderung | #lastrelease
-| Programmiersprache | R
+| Aktuelle Version | #version
+| Letzte ÄÄnderung | #lastrelease
+| Programmiersprache | #prog-language-list
 | Betriebssystem | #os
 | Lizenz | #license
-| Sprache | en
-| Links | link:https://gking.harvard.edu/readme[readme]
+| Sprache | #language
+| Links | link:http://vanatteveldt.com/amcat/[Entwicklerseite]
 |===
-
----
-Methoden: #method-list

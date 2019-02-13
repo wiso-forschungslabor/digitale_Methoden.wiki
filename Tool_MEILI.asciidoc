@@ -1,15 +1,12 @@
-.Basisdaten 
+.Basisdaten
 |===
 | Name | MEILI
-| Entwickler | Adrian C. Prelipcean
-| Aktuelle Version | 1.0.0 ?!
-| Letzte Änderung | Ende 2017
-| Programmiersprache | JavaScript, Objective-C, Java, PLpgSQL
-| Betriebssystem | Ubuntu, Android, iOS
-| Lizenz | GPL3
+| Entwickler | #developer
+| Aktuelle Version | #version
+| Letzte ÄÄnderung | #lastrelease
+| Programmiersprache | #prog-language-list
+| Betriebssystem | #os
+| Lizenz | #license
 | Sprache | #language
-| Links | https://github.com/Badger-MEILI[Git-Repo]
+| Links | link:http://vanatteveldt.com/amcat/[Entwicklerseite]
 |===
-
----
-Methoden: #method-list

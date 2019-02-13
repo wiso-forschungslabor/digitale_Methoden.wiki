@@ -1,15 +1,12 @@
-.Basisdaten 
+.Basisdaten
 |===
-| Name | the eXtensible Text Analysis Suite
+| Name | xtas
 | Entwickler | #developer
-| Aktuelle Version | #version 
-| Letzte Änderung | #lastrelease
+| Aktuelle Version | #version
+| Letzte ÄÄnderung | #lastrelease
 | Programmiersprache | #prog-language-list
 | Betriebssystem | #os
 | Lizenz | #license
 | Sprache | #language
-| Links | link:http://xtas.net/[Dokumentation]
+| Links | link:http://vanatteveldt.com/amcat/[Entwicklerseite]
 |===
-
----
-Methoden: #method-list

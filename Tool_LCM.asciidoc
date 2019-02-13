@@ -1,15 +1,12 @@
-.Basisdaten 
+.Basisdaten
 |===
-| Name | Leipzig Corpus Miner
-| Entwickler | Gregor Wiedeman, Andreas Niekler
-| Aktuelle Version | #version 
-| Letzte Änderung | #lastrelease
-| Programmiersprache | Java
-| Betriebssystem | VM-deployed
-| Lizenz | LGPL 
-| Sprache | Deutsch
-| Links | http://lcm.informatik.uni-leipzig.de/generic.html[Description]
+| Name | LCM
+| Entwickler | #developer
+| Aktuelle Version | #version
+| Letzte ÄÄnderung | #lastrelease
+| Programmiersprache | #prog-language-list
+| Betriebssystem | #os
+| Lizenz | #license
+| Sprache | #language
+| Links | link:http://vanatteveldt.com/amcat/[Entwicklerseite]
 |===
-
----
-Methoden: link:Kookurenzanalyse.md[Kookurenzanalyse]
