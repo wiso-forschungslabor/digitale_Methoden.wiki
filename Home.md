@@ -2,4 +2,4 @@ Dies ist das Wiki zum Projekt [digitale Methoden des WiSo-Forschungslabors](http
 
 [Hier](Übersicht-Methoden) findet sich eine Liste von Methoden aus dem Kontext der Datenverarbeitung sowie anderer auf digitalen Verfahren beruhender Möglichkeiten, welche für die Wirtschafts- und Sozialforschung relevant sind.
 
-Eine kontinuierlich gepflegte Liste von relevanter Software findet sich [hier](Übersicht-Tools).
+Eine kontinuierlich gepflegte Liste in der Marktanalyse berücksichtigter Software findet sich [hier](Übersicht-Tools).
