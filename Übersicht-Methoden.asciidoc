@@ -16,12 +16,16 @@ Text(/Daten) aus Websiten extrahieren.
 
 ===== statisch
 Von statischen HTML-Websiten.
+
 ===== dynamisch
-Durch HTML5/Javascript ausgelieferte dynamische Inhalte (=> erforderliche Nutzerinteraktion)
+Durch HTML5/Javascript ausgelieferte dynamische Inhalte (=> erforderliche Nutzerinteraktion).
+
 === parsing (dokumentierte API)
 Durch Schnittstellen bereitgestellte Daten.
+
 === device/software-driven (tracking)
-Sammlung sowie Übermittlung durch eigene Hardware/Software (bereitgestelltes Gerät, Betriebssystem, Programm, App) 
+Sammlung sowie Übermittlung durch eigene Hardware/Software (bereitgestelltes Gerät, Betriebssystem, Programm, App).
+
 === web-crawling
 Erstellung einer Sammlung von Websiten ausgehend einer Auswahl von Links und der Verfolgung darin enthaltender Verlinkungen.
  (Ignatow & Mihalcea, 2017, pp. 37–39)
