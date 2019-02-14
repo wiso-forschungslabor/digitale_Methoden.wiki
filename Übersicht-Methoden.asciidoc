@@ -72,7 +72,9 @@ Definition
 "Subjectivity and sentiment analysis focuses on the automatic identification of private states, such as opinions, emotions, sentiments, evaluations, beliefs, and speculations in natural language. While subjectivity classification labels text as either subjective or objective, sentiment classification adds an additional level of granularity, by further classifying subjective text as either positive, negative, or neutral." (Ignatow & Mihalcea, 2017, pp. 148–155)
 
 ==== Annotation/Klassifikation
+
 ===== syntaktisch
+
 ===== semantisch
 Zur überwachten automatischen Klassifikation
  (Lemke & Wiedemann, 2016, pp. 52–54)
@@ -83,9 +85,13 @@ Supervised learning im Kontext der Text-Klassifikation
  (Scharkow, 2013)
 
 ==== Enitätsanalyse
+
 ===== named-entity-extraction/recognition
+
 ===== Relationsmodellierung
+
 ====== Knowledge graph construction
+
 ==== automated (thematic, narrative or methapor) analysis
 Einführung in die jeweiligen Bereiche(Thema, Narrativ und Metapher)
  (Ignatow & Mihalcea, 2017, pp. 73–103)
@@ -114,7 +120,8 @@ detaillierte Darstellung:
 
 ===== volatility analysis
 
-=== digitale Datenerhebung (neue Möglichkeiten von Experimentalgestaltung) - digital research designs
+== digitale Datenerhebung (neue Möglichkeiten von Experimentalgestaltung) - digital research designs
+
 ==== ecological momentary assessments (EMA)/ Experience Sampling Method (ESM)
 EMA und ESM unterscheiden sich nur geringfügig; EMA enthält eher medizinische Fragen und Messungen und ist auf natürliche Umgebung bezogen.
 
