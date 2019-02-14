@@ -51,12 +51,14 @@ Using methods to predict the future for estimation of current values. (Ex. predi
 ==== Topic-Analysen
 Einführung, Def. 157
  (Ignatow & Mihalcea, 2017, pp. 156–163)
+
 ===== Co-occurence analysis/Kookurenzanalysen
 ====== interface methods
 temporal co-occurence analysis
  (Marres, 2017, pp. 106–112)
 detaillierte Darstellung:
  (Marres & Gerlitz, 2016)
+
 ===== Latent Dirichelet Allocation (LDA)
 Ausführliche Methodenbestimmung und Verfahrensweise
  (Maier et al., 2018)
@@ -136,7 +138,7 @@ Detaillierte Einführung in aktuelle Modelle(ARMA, GARCH, VaR).
 "Mit Mehrgleichungs-Modellen können Systeme dargestellt werden, in denen die Entwicklungen und Wechselwirkungen von mehr als einer endogenen Variablen beschrieben werden können."
  (Hackl, 2013, p. 286)
 
-== Visualisierung
+== Daten-Visualisierungen
 Visualisierung mit R in der Ökonometrie
  (Singh & Allen, 2017, pp. 75–102)
 
@@ -148,7 +150,7 @@ Visualisierung mit R in der Ökonometrie
 === Dokumentenerstellung
 === Arbeitsaufteilung (open call projects)
 === Verteilte Datenerhebung
-== (social) network (structure) analysis
+== Analyse sozialer Netzwerke - (social) network (structure) analysis
 Einführung
  (Cioffi-Revilla, 2014, pp. 89–117)
  (Staab, Koltsova, & Ignatov, 2018)
