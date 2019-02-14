@@ -47,21 +47,17 @@ Auf Text bezogene Strukturanalysen.
 "counting things" als Methode
  (Salganik, 2018, pp. 41–45)
 
-===== word frequency
-===== dictionary-extraction /analysis
-===== nowcasting
-Using methods to predict the future for estimation of current values. (Ex. predict influenza epidemiology combining CDC Data and Google Trends.
- (Salganik, 2018, pp. 46–50)
+===== Wortfrequenzanalyse - word frequency extraction
+Häufigkeitsanalysen zu Wörtern Begriffen.
+
+===== Diktionärsansatz - dictionary-extraction /analysis
+Häufigkeitsanalysen bezüglich Wortgruppen.
+
 ==== Topic-Analysen
 Einführung, Def. 157
  (Ignatow & Mihalcea, 2017, pp. 156–163)
 
-===== Co-occurence analysis/Kookurenzanalysen
-====== interface methods
-temporal co-occurence analysis
- (Marres, 2017, pp. 106–112)
-detaillierte Darstellung:
- (Marres & Gerlitz, 2016)
+===== Kookurenzanalysen - co-occurence analysis
 
 ===== Latent Dirichelet Allocation (LDA)
 Ausführliche Methodenbestimmung und Verfahrensweise
@@ -95,17 +91,30 @@ Einführung in die jeweiligen Bereiche(Thema, Narrativ und Metapher)
  (Ignatow & Mihalcea, 2017, pp. 73–103)
 
 ==== Clusteranalysen
+
 ==== Blended Reading
 Erschließung großer Textmengen durch Kombination verschiedener text-mining Methoden
  (Lemke & Wiedemann, 2016, pp. 17–61)
 
 ==== Netzwerkanalyse (auf Texte bezogen)
+
 === meta-data mining
+
 ==== (geo-)spatial analysis
 Einführung in Mining-Methoden mit räumlichen Metadaten.
  (Sloan & Quan-Haase, 2017, 285ff.)
+
 ==== temporal analysis
-=== digital research designs/ digitale Datenerhebung
+
+====== interface methods
+temporal co-occurence analysis
+ (Marres, 2017, pp. 106–112)
+detaillierte Darstellung:
+ (Marres & Gerlitz, 2016)
+
+===== volatility analysis
+
+=== digitale Datenerhebung (neue Möglichkeiten von Experimentalgestaltung) - digital research designs
 ==== ecological momentary assessments (EMA)/ Experience Sampling Method (ESM)
 EMA und ESM unterscheiden sich nur geringfügig; EMA enthält eher medizinische Fragen und Messungen und ist auf natürliche Umgebung bezogen.
 
@@ -133,7 +142,12 @@ Einführung mit R;
 Detaillierte Einführung in aktuelle Modelle(ARMA, GARCH, VaR).
  (Singh & Allen, 2017, pp. 153–182)
 
+==== Nowcasting
+Using methods to predict the future for estimation of current values. (Ex. predict influenza epidemiology combining CDC Data and Google Trends.
+ (Salganik, 2018, pp. 46–50)
+
 === ökonometrische Modelle
+
 ==== dynamische Modelle
 "Dynamische Modelle berücksichtigen verzögerte Variablen, so dass sie in Erweiterung von statischen Mollen erlauben, die zeitliche Dynamik von wirtschaftlichen Abläufen zu beschreiben."
  (Hackl, 2013, p. 286)
