@@ -1,0 +1,12 @@
+.Basisdaten
+|===
+| Name | polmineR
+| Entwickler | #developer
+| Aktuelle Version | #version
+| Letzte ÄÄnderung | #lastrelease
+| Programmiersprache | #prog-language-list
+| Betriebssystem | #os
+| Lizenz | #license
+| Sprache | #language
+| Links | link:http://vanatteveldt.com/amcat/[Entwicklerseite]
+|===

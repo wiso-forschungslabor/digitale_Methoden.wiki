@@ -2,9 +2,9 @@
 == datenschutzkonformes Tracking
 _Sammlung von Sensordaten/Logdaten oder Nutzungsdaten mit expliziter Einverständnis mittels Software auf dem Gerät._
 
-link:Tool_AWARE.asciidoc[AWARE] (link:http://www.awareframework.com/[website] link:https://github.com/denzilferreira/aware-client[repository-android] link:https://github.com/tetujin/aware-client-ios[repository-iOS] link:https://github.com/tetujin/aware-client-osx[repository-OSX] link:https://github.com/denzilferreira/aware-server[repository-server] )::  < Apache-2.0 | framework |  >
+link:Tool_AWARE.asciidoc[AWARE] (link:http://www.awareframework.com/[website] link:https://github.com/denzilferreira/aware-client[repository-android] link:https://github.com/tetujin/aware-client-ios[repository-iOS] link:https://github.com/tetujin/aware-client-osx[repository-OSX] link:https://github.com/denzilferreira/aware-server[repository-server] )::  < Apache-2.0 | framework | Java  >
 
-link:Tool_MEILI.asciidoc[MEILI] (link:https://github.com/Badger-MEILI[repository-group] )::  < GPL-3.0 | framework |  >
+link:Tool_MEILI.asciidoc[MEILI] (link:https://github.com/Badger-MEILI[repository-group] )::  < GPL-3.0 | framework | Java  >
 
 link:Tool_PassiveDataKit.asciidoc[Passive Data Kit] (link:https://passivedatakit.org/[website] link:https://github.com/audaciouscode/PassiveDataKit-Django[repository-djangoserver] link:https://github.com/audaciouscode/PassiveDataKit-Android[repository-android] link:https://github.com/audaciouscode/PassiveDataKit-iOS[repository-iOS] )::  < Apache-2.0 | framework | Python Java  >
 
@@ -12,19 +12,23 @@ link:Tool_PassiveDataKit.asciidoc[Passive Data Kit] (link:https://passivedatakit
 == Scraping
 _Tools im Zusammenhang mit Web-Scraping._
 
-link:Tool_RSelenium.asciidoc[RSelenium] (link:https://github.com/ropensci/RSelenium[repository] ):: None < AGPL-3.0 | package |  >
+link:Tool_Scrapy.asciidoc[Scrapy] (link:https://scrapy.org/[website] link:https://github.com/scrapy/scrapy[repository] ):: None < BSD | package | Python  >
+
+link:Tool_RSelenium.asciidoc[RSelenium] (link:https://github.com/ropensci/RSelenium[repository] ):: None < AGPL-3.0 | package | R  >
 
 
-== Forschungsplattformen
-_Integrierte Forschungsumgebungen/Plattformen für sozialwissenschaftliche Forschung._
+== Korpusanalyse
+_Integrierte Plattformen für die Analyse großer Textcorpora._
 
-link:Tool_AmCAT.asciidoc[AmCAT] (link:http://vanatteveldt.com/amcat/[website-entwickler] link:https://github.com/amcat/amcat[repository] link:http://wiki.amcat.nl/3.4:AmCAT_Navigator_3[wiki] ):: The Amsterdam Content Analysis Toolkit (AmCAT) is an open source infrastructure that makes it easy to do large-scale automatic and manual content analysis (text analysis) for the social sciences and humanities. < AGPL-3.0 | SaaS |  >
+link:Tool_AmCAT.asciidoc[AmCAT] (link:http://vanatteveldt.com/amcat/[website-entwickler] link:https://github.com/amcat/amcat[repository] link:http://wiki.amcat.nl/3.4:AmCAT_Navigator_3[wiki] ):: The Amsterdam Content Analysis Toolkit (AmCAT) is an open source infrastructure that makes it easy to do large-scale automatic and manual content analysis (text analysis) for the social sciences and humanities. < AGPL-3.0 | SaaS | Python  >
 
 link:Tool_COSMOS.asciidoc[COSMOS] (link:http://socialdatalab.net/COSMOS[website] ):: COSMOS Open Data Analytics software < Proprietär | standalone |  >
 
-link:Tool_LCM.asciidoc[LCM] (link:http://lcm.informatik.uni-leipzig.de/generic.html[website] ):: Leipzig Corpus Miner a decentralized SaaS application for the analysis of very large amounts of news texts  < LGPL | framework |  >
+link:Tool_CWB.asciidoc[CWB] (link:http://cwb.sourceforge.net/index.php[website] link:http://svn.code.sf.net/p/cwb/code/cwb/trunk[repository-cwb] link:http://svn.code.sf.net/p/cwb/code/gui/cqpweb/trunk[repository-cqpweb] )::  a fast, powerful and extremely flexible corpus querying system < GPL-3.0 | framework | C  >
 
-link:Tool_iLCM.asciidoc[iLCM] (link:https://ilcm.informatik.uni-leipzig.de/[website] ):: The iLCM(LCM=Leipzig Corpus Miner) project pursues the development of an integrated research environment for the analysis of structured and unstructured data in a ‘Software as a Service’ architecture (SaaS). The research environment addresses requirements for the quantitative evaluation of large amounts of qualitative data using text mining methods and requirements for the reproducibility of data-driven research designs in the social sciences. < LGPL | SaaS |  >
+link:Tool_LCM.asciidoc[LCM] (link:http://lcm.informatik.uni-leipzig.de/generic.html[website] ):: Leipzig Corpus Miner a decentralized SaaS application for the analysis of very large amounts of news texts  < LGPL | framework | Java R  >
+
+link:Tool_iLCM.asciidoc[iLCM] (link:https://ilcm.informatik.uni-leipzig.de/[website] ):: The iLCM(LCM=Leipzig Corpus Miner) project pursues the development of an integrated research environment for the analysis of structured and unstructured data in a ‘Software as a Service’ architecture (SaaS). The research environment addresses requirements for the quantitative evaluation of large amounts of qualitative data using text mining methods and requirements for the reproducibility of data-driven research designs in the social sciences. < LGPL | SaaS | Java Python R  >
 
 
 == QDA-Software
@@ -34,19 +38,19 @@ link:Tool_ATLAS.ti.asciidoc[ATLAS.ti] (link:https://atlasti.com/de/produkt/what-
 
 link:Tool_Leximancer.asciidoc[Leximancer] (link:https://info.leximancer.com/[website] ):: Leximancer automatically analyses your text documents to identify the high level concepts in your text documents, delivering the key ideas and actionable insights you need with powerful interactive visualisations and data exports. < Proprietär | standalone |  >
 
-link:Tool_MAXQDA.asciidoc[MAXQDA] (link:https://www.rrz.uni-hamburg.de/services/software/alphabetisch/maxqda.html[website] )::  < Proprietär | standalone |  >
+link:Tool_MAXQDA.asciidoc[MAXQDA] (link:https://www.rrz.uni-hamburg.de/services/software/alphabetisch/maxqda.html[website-uhh] )::  < Proprietär | standalone |  >
 
-link:Tool_NVivo.asciidoc[NVivo] (link:https://www.qsrinternational.com/nvivo/who-uses-nvivo/academics[website] )::  < Proprietär | None |  >
+link:Tool_NVivo.asciidoc[NVivo] (link:https://www.qsrinternational.com/nvivo/who-uses-nvivo/academics[website] )::  < Proprietär | standalone |  >
 
-link:Tool_QDAMiner.asciidoc[QDAMiner] (link:https://provalisresearch.com/products/qualitative-data-analysis-software/[website] )::  < Proprietär | None |  >
+link:Tool_QDAMiner.asciidoc[QDAMiner] (link:https://provalisresearch.com/products/qualitative-data-analysis-software/[website] )::  < Proprietär | standalone |  >
 
-link:Tool_ORAPro.asciidoc[ORA Pro] (link:http://netanomics.com/[website] )::  < Proprietär | None |  >
+link:Tool_ORAPro.asciidoc[ORA Pro] (link:http://netanomics.com/[website] )::  < Proprietär | standalone |  >
 
-link:Tool_Quirkos.asciidoc[Quirkos] (link:https://www.quirkos.com/[website] link:[repository] )::  < Proprietär | None |  >
+link:Tool_Quirkos.asciidoc[Quirkos] (link:https://www.quirkos.com/[website] link:[repository] )::  < Proprietär | standalone |  >
 
-link:Tool_RQDA.asciidoc[RQDA] (link:http://rqda.r-forge.r-project.org/[website] link:https://github.com/Ronggui/RQDA[repository] ):: It includes a number of standard Computer-Aided Qualitative Data Analysis features. In addition it seamlessly integrates with R, which means that a) statistical analysis on the coding is possible, and b) functions for data manipulation and analysis can be easily extended by writing R functions. To some extent, RQDA and R make an integrated platform for both quantitative and qualitative data analysis. < BSD | None | R  >
+link:Tool_RQDA.asciidoc[RQDA] (link:http://rqda.r-forge.r-project.org/[website] link:https://github.com/Ronggui/RQDA[repository] ):: It includes a number of standard Computer-Aided Qualitative Data Analysis features. In addition it seamlessly integrates with R, which means that a) statistical analysis on the coding is possible, and b) functions for data manipulation and analysis can be easily extended by writing R functions. To some extent, RQDA and R make an integrated platform for both quantitative and qualitative data analysis. < BSD | package | R  >
 
-link:Tool_TAMS.asciidoc[TAMS] (link:https://sourceforge.net/projects/tamsys[website] ):: Text Analysis Markup System (TAMS) is both a system of marking documents for qualitative analysis and a series of tools for mining information based on that syntax. < GPL-2.0 | None |  >
+link:Tool_TAMS.asciidoc[TAMS] (link:https://sourceforge.net/projects/tamsys[website] ):: Text Analysis Markup System (TAMS) is both a system of marking documents for qualitative analysis and a series of tools for mining information based on that syntax. < GPL-2.0 | standalone |  >
 
 
 == Automatisierte Inhaltsanalyse/Text Mining
@@ -56,19 +60,23 @@ link:Tool_ApacheOpenNLP.asciidoc[Apache OpenNLP] (link:https://opennlp.apache.or
 
 link:Tool_GATE.asciidoc[GATE] (link:https://gate.ac.uk/overview.html[website] link:https://github.com/GateNLP/gate-core[repository] ):: GATE - General Architecture for Text Engineering < LGPL | package | Java  >
 
-link:Tool_NLTK.asciidoc[NLTK] (link:http://www.nltk.org/index.html[website] link:https://github.com/nltk/nltk[repository] ):: NLTK is a leading platform for building Python programs to work with human language data. It provides easy-to-use interfaces to over 50 corpora and lexical resources such as WordNet, along with a suite of text processing libraries for classification, tokenization, stemming, tagging, parsing, and semantic reasoning, wrappers for industrial-strength NLP libraries, and an active discussion forum. < Apache-2.0 | package | Python  >
-
 link:Tool_Gensim.asciidoc[Gensim] (link:https://pypi.org/project/gensim/[website] link:[repository] ):: Gensim is a Python library for topic modelling, document indexing and similarity retrieval with large corpora. Target audience is the natural language processing (NLP) and information retrieval (IR) community. < LGPL | package | Python  >
+
+link:Tool_NLTK.asciidoc[NLTK] (link:http://www.nltk.org/index.html[website] link:https://github.com/nltk/nltk[repository] ):: NLTK is a leading platform for building Python programs to work with human language data. It provides easy-to-use interfaces to over 50 corpora and lexical resources such as WordNet, along with a suite of text processing libraries for classification, tokenization, stemming, tagging, parsing, and semantic reasoning, wrappers for industrial-strength NLP libraries, and an active discussion forum. < Apache-2.0 | package | Python  >
 
 link:Tool_Pandas.asciidoc[Pandas] (link:http://pandas.pydata.org/[website] link:https://github.com/pandas-dev/pandas[repository] )::  < BSD | package | Python  >
 
-link:Tool_spaCy.asciidoc[spaCy] (link:https://spacy.io/[website] link:https://github.com/explosion/spaCy[repository] )::  spaCy excels at large-scale information extraction tasks. It's written from the ground up in carefully memory-managed Cython. Independent research has confirmed that spaCy is the fastest in the world. If your application needs to process entire web dumps, spaCy is the library you want to be using. < MIT | package | Cython  >
+link:Tool_polmineR.asciidoc[polmineR] (link:https://cran.r-project.org/package=polmineR[website-cran] link:https://github.com/PolMine/polmineR[repository] )::  < GPL-3.0 | package | R  >
+
+link:Tool_quanteda.asciidoc[quanteda] (link:https://quanteda.io/[website] link:https://github.com/quanteda/quanteda[repository] ):: The package is designed for R users needing to apply natural language processing to texts, from documents to final analysis. Its capabilities match or exceed those provided in many end-user software applications, many of which are expensive and not open source. The package is therefore of great benefit to researchers, students, and other analysts with fewer financial resources. While using quanteda requires R programming knowledge, its API is designed to enable powerful, efficient analysis with a minimum of steps. By emphasizing consistent design, furthermore, quanteda lowers the barriers to learning and using NLP and quantitative text analysis even for proficient R programmers. < GPL-3.0 | package | R  >
 
 link:Tool_RapidMiner.asciidoc[RapidMiner] (link:https://rapidminer.com/[website] link:https://github.com/rapidminer/rapidminer-studio[repository] )::  < AGPL-3.0 | framework | Java  >
 
-link:Tool_tm.asciidoc[tm] (link:http://tm.r-forge.r-project.org/[website] link:https://cran.r-project.org/package=tm[website-cran] link:[repository] )::  < GPL-3.0 | package | R  >
+link:Tool_spaCy.asciidoc[spaCy] (link:https://spacy.io/[website] link:https://github.com/explosion/spaCy[repository] )::  spaCy excels at large-scale information extraction tasks. It's written from the ground up in carefully memory-managed Cython. Independent research has confirmed that spaCy is the fastest in the world. If your application needs to process entire web dumps, spaCy is the library you want to be using. < MIT | package | Cython  >
 
 link:Tool_StanfordCoreNLP.asciidoc[Stanford CoreNLP] (link:https://stanfordnlp.github.io/CoreNLP/[website] link:https://github.com/stanfordnlp/CoreNLP[repository] )::  < GPL-3.0 | framework | Java  >
+
+link:Tool_tm.asciidoc[tm] (link:http://tm.r-forge.r-project.org/[website] link:https://cran.r-project.org/package=tm[website-cran] link:[repository] )::  < GPL-3.0 | package | R  >
 
 link:Tool_xtas.asciidoc[xtas] (link:http://nlesc.github.io/xtas/[website] link:https://github.com/NLeSC/xtas[repository] ):: the eXtensible Text Analysis Suite(xtas) is a collection of natural language processing and text mining tools, brought together in a single software package with built-in distributed computing and support for the Elasticsearch document store. < Apache-2.0 | framework | Python  >
 
@@ -102,6 +110,8 @@ link:Tool_Gephi.asciidoc[Gephi] (link:[website] link:https://github.com/gephi/ge
 == Kollaboratives Annotieren
 __
 
+link:Tool_CATMA.asciidoc[CATMA] (link:http://catma.de/[website] link:https://www.slm.uni-hamburg.de/germanistik/forschung/forschungsprojekte/catma.html[website-uhh] link:https://github.com/mpetris/catma[repository] ):: CATMA (Computer Assisted Text Markup and Analysis) is a practical and intuitive tool for text researchers. In CATMA users can combine the hermeneutic, ‘undogmatic’ and the digital, taxonomy based approach to text and corpora—as a single researcher, or in real-time collaboration with other team members. < Apache-2.0 | package | Python  >
+
 link:Tool_WebAnno.asciidoc[WebAnno] (link:https://webanno.github.io/webanno/[website] link:https://github.com/webanno/webanno[repository] ):: WebAnno is a multi-user tool supporting different roles such as annotator, curator, and project manager. The progress and quality of annotation projects can be monitored and measuered in terms of inter-annotator agreement. Multiple annotation projects can be conducted in parallel. < Apache-2.0 | package | Python  >
 
 
@@ -124,9 +134,9 @@ link:Tool_gretl.asciidoc[gretl] (link:http://gretl.sourceforge.net/[website] lin
 
 link:Tool_MLwiN.asciidoc[MLwiN] (link:http://www.bristol.ac.uk/cmm/software/mlwin/[website] link:[repository] )::  < Proprietär | package |  >
 
-link:Tool_SPSS.asciidoc[SPSS] ()::  < Proprietär | package |  >
+link:Tool_SPSS.asciidoc[SPSS] (link:https://www.rrz.uni-hamburg.de/services/software/software-thematisch/statistik/stata.html[website-uhh] )::  < Proprietär | package |  >
 
-link:Tool_STATA.asciidoc[STATA] ()::  < Proprietär | package |  >
+link:Tool_STATA.asciidoc[STATA] (link:https://www.rrz.uni-hamburg.de/services/software/software-thematisch/statistik/spss-netzlizenz.html[website-uhh] )::  < Proprietär | package |  >
 
 
 == Nowcasting
@@ -151,8 +161,8 @@ link:Tool_NetworkX.asciidoc[NetworkX] (link:[website] link:[repository] ):: Data
 link:Tool_UCINET.asciidoc[UCINET] (link:https://sites.google.com/site/ucinetsoftware/home[website] ):: UCINET 6 for Windows is a software package for the analysis of social network data. It was developed by Lin Freeman, Martin Everett and Steve Borgatti. It comes with the NetDraw network visualization tool. < Proprietär | package |  >
 
 
-== Audio-Transkribtion
-_Transkriptionssoftware_
+== Suche
+_Software im Zusammenhang von erweiterter Suche in großen Textmengen_
 
 link:Tool_LuceneSolr.asciidoc[LuceneSolr] (link:http://lucene.apache.org/solr/[website] link:[repository] )::  < Apache-2.0 | package |  >
 
@@ -167,4 +177,6 @@ link:Tool_paco.asciidoc[paco] (link:https://www.pacoapp.com/[website] link:https
 _Transkriptionssoftware_
 
 link:Tool_f4analyse.asciidoc[f4analyse] (link:https://www.audiotranskription.de/f4-analyse[website] )::  < Proprietär | standalone |  >
+
+link:Tool_EXMARaLDA.asciidoc[EXMARaLDA] (link:[website] link:https://github.com/EXMARaLDA/exmaralda[repository] ):: EXMARaLDA ist ein System für das computergestützte Arbeiten mit (vor allem) mündlichen Korpora. Es besteht aus einem Transkriptions- und Annotationseditor (Partitur-Editor), einem Tool zum Verwalten von Korpora (Corpus-Manager) und einem Such- und Analysewerkzeug (EXAKT). < Unbekannt | framework | Java  >
 
