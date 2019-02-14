@@ -8,24 +8,28 @@ toc::[]
 _Hinweis: Diese Liste ist lediglich vorläufig und wird laufend aktualisiert._
 
 = Digitale Methoden
-== (automated) data extraction
-=== data scraping
-==== web-scraping(minimal strukturiert)
+== Automatisierte Datensammlung - (automated) data collection/extraction
+=== data-scraping
+==== web-scraping (minimal strukturiert)
 Text(/Daten) aus Websiten extrahieren.
  (Ignatow & Mihalcea, 2017, pp. 39–41)
 
 ===== statisch
+Von statischen HTML-Websiten.
 ===== dynamisch
+Durch HTML5/Javascript ausgelieferte dynamische Inhalte (=> erforderliche Nutzerinteraktion)
 === parsing (dokumentierte API)
-=== device-driven(tracking)
+Durch Schnittstellen bereitgestellte Daten.
+=== device/software-driven (tracking)
+Sammlung sowie Übermittlung durch eigene Hardware/Software (bereitgestelltes Gerät, Betriebssystem, Programm, App) 
 === web-crawling
 Erstellung einer Sammlung von Websiten ausgehend einer Auswahl von Links und der Verfolgung darin enthaltender Verlinkungen.
  (Ignatow & Mihalcea, 2017, pp. 37–39)
 
-== data wrangling
-Daten in maschinenlesbare Form überführen.
+== Datenaufbereitung - data wrangling
+Daten in maschinenlesbare Form überführen. Beispiele: PDFs, Uneinheitliche Formate in Daten
 
-Durchführung in R
+Tips zur Durchführung in R
  (Wickham & Grolemund, 2017, pp. 119–260)
 
 == data mining/ knowledge extraction
