@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | paco
+| Kurzbeschreibung | 
 | Entwickler | Bob Evans
 | Maintainer | Bob Evans
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | [<Programminglanguage 4>, <Programminglanguage 3>]
+| Programmiersprachen | Objective-C Java 
 | Betriebssystem | #os
 | Lizenz | Apache-2.0
 | Sprache | #language
+| Architektur | framework
 | Links | link:https://www.pacoapp.com/[website] link:https://github.com/google/paco[repository] 
 |===

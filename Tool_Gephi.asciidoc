@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | Gephi
+| Kurzbeschreibung | Gephi is an award-winning open-source platform for visualizing and manipulating large graphs.
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | [<Programminglanguage 3>]
+| Programmiersprachen | Java 
 | Betriebssystem | #os
 | Lizenz | GPL-3.0
 | Sprache | #language
+| Architektur | package
 | Links | link:[website] link:https://github.com/gephi/gephi/[repository] 
 |===

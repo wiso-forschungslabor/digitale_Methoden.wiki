@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | dataverse
+| Kurzbeschreibung | 
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | [<Programminglanguage 3>]
+| Programmiersprachen | Java 
 | Betriebssystem | #os
 | Lizenz | Apache-2.0
 | Sprache | #language
+| Architektur | framework
 | Links | link:http://dataverse.org/[website] link:https://github.com/IQSS/dataverse[repository] 
 |===

@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | Quirkos
+| Kurzbeschreibung | 
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | []
+| Programmiersprachen | 
 | Betriebssystem | #os
 | Lizenz | Proprietär
 | Sprache | #language
+| Architektur | standalone
 | Links | link:https://www.quirkos.com/[website] link:[repository] 
 |===

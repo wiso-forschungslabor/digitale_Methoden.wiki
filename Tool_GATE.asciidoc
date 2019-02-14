@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | GATE
+| Kurzbeschreibung | GATE - General Architecture for Text Engineering
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | [<Programminglanguage 3>]
+| Programmiersprachen | Java 
 | Betriebssystem | #os
 | Lizenz | LGPL
 | Sprache | #language
+| Architektur | package
 | Links | link:https://gate.ac.uk/overview.html[website] link:https://github.com/GateNLP/gate-core[repository] 
 |===

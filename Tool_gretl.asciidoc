@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | gretl
+| Kurzbeschreibung | Is a cross-platform software package for econometric analysis
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | [<Programminglanguage 7>]
+| Programmiersprachen | C 
 | Betriebssystem | #os
 | Lizenz | GPL-3.0
 | Sprache | #language
+| Architektur | package
 | Links | link:http://gretl.sourceforge.net/[website] link:https://sourceforge.net/p/gretl/git/ci/master/tree/[repository] 
 |===

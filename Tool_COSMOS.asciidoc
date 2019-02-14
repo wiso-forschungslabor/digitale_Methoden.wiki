@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | COSMOS
+| Kurzbeschreibung | COSMOS Open Data Analytics software
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | []
+| Programmiersprachen | 
 | Betriebssystem | #os
 | Lizenz | Proprietär
 | Sprache | #language
+| Architektur | standalone
 | Links | link:http://socialdatalab.net/COSMOS[website] 
 |===

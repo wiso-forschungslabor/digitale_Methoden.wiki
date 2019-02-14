@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | iLCM
+| Kurzbeschreibung | The iLCM(LCM=Leipzig Corpus Miner) project pursues the development of an integrated research environment for the analysis of structured and unstructured data in a ‘Software as a Service’ architecture (SaaS). The research environment addresses requirements for the quantitative evaluation of large amounts of qualitative data using text mining methods and requirements for the reproducibility of data-driven research designs in the social sciences.
 | Entwickler | Gregor Wiedeman, Andreas Niekler
 | Maintainer | 
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | [<Programminglanguage 3>, <Programminglanguage 2>, <Programminglanguage 1>]
+| Programmiersprachen | Java Python R 
 | Betriebssystem | #os
 | Lizenz | LGPL
 | Sprache | #language
+| Architektur | SaaS
 | Links | link:https://ilcm.informatik.uni-leipzig.de/[website] 
 |===

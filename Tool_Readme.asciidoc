@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | Readme
+| Kurzbeschreibung | The ReadMe software package for R takes as input a set of text documents (such as speeches, blog posts, newspaper articles, judicial opinions, movie reviews, etc.), a categorization scheme chosen by the user (e.g., ordered positive to negative sentiment ratings, unordered policy topics, or any other mutually exclusive and exhaustive set of categories), and a small subset of text documents hand classified into the given categories. 
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | [<Programminglanguage 1>]
+| Programmiersprachen | R 
 | Betriebssystem | #os
 | Lizenz | CC BY-NC-ND-3.0
 | Sprache | #language
+| Architektur | package
 | Links | link:https://gking.harvard.edu/readme[website] 
 |===

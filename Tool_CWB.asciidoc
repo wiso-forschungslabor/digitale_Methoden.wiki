@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | CWB
+| Kurzbeschreibung |  a fast, powerful and extremely flexible corpus querying system
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | [<Programminglanguage 7>]
+| Programmiersprachen | C 
 | Betriebssystem | #os
 | Lizenz | GPL-3.0
 | Sprache | #language
+| Architektur | framework
 | Links | link:http://cwb.sourceforge.net/index.php[website] link:http://svn.code.sf.net/p/cwb/code/cwb/trunk[repository-cwb] link:http://svn.code.sf.net/p/cwb/code/gui/cqpweb/trunk[repository-cqpweb] 
 |===

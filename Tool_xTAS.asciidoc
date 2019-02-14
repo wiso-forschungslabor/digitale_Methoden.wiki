@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | xtas
+| Kurzbeschreibung | the eXtensible Text Analysis Suite(xtas) is a collection of natural language processing and text mining tools, brought together in a single software package with built-in distributed computing and support for the Elasticsearch document store.
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | [<Programminglanguage 2>]
+| Programmiersprachen | Python 
 | Betriebssystem | #os
 | Lizenz | Apache-2.0
 | Sprache | #language
+| Architektur | framework
 | Links | link:http://nlesc.github.io/xtas/[website] link:https://github.com/NLeSC/xtas[repository] 
 |===

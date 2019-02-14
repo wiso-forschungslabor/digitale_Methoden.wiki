@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | spaCy
+| Kurzbeschreibung |  spaCy excels at large-scale information extraction tasks. It's written from the ground up in carefully memory-managed Cython. Independent research has confirmed that spaCy is the fastest in the world. If your application needs to process entire web dumps, spaCy is the library you want to be using.
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | [<Programminglanguage 8>]
+| Programmiersprachen | Cython 
 | Betriebssystem | #os
 | Lizenz | MIT
 | Sprache | #language
+| Architektur | package
 | Links | link:https://spacy.io/[website] link:https://github.com/explosion/spaCy[repository] 
 |===

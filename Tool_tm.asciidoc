@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | tm
+| Kurzbeschreibung | 
 | Entwickler | Ingo Feinerer, Kurt Hornik
 | Maintainer | Ingo Feinerer, Kurt Hornik
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | [<Programminglanguage 1>]
+| Programmiersprachen | R 
 | Betriebssystem | #os
 | Lizenz | GPL-3.0
 | Sprache | #language
+| Architektur | package
 | Links | link:http://tm.r-forge.r-project.org/[website] link:https://cran.r-project.org/package=tm[website-cran] link:[repository] 
 |===

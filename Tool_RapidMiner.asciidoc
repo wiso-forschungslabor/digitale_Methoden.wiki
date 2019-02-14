@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | RapidMiner
+| Kurzbeschreibung | 
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | [<Programminglanguage 3>]
+| Programmiersprachen | Java 
 | Betriebssystem | #os
 | Lizenz | AGPL-3.0
 | Sprache | #language
+| Architektur | framework
 | Links | link:https://rapidminer.com/[website] link:https://github.com/rapidminer/rapidminer-studio[repository] 
 |===

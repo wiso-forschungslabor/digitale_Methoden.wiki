@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | MEILI
+| Kurzbeschreibung | 
 | Entwickler | Adrian C. Prelipcean
 | Maintainer | Adrian C. Prelipcean
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | [<Programminglanguage 3>]
+| Programmiersprachen | Java 
 | Betriebssystem | #os
 | Lizenz | GPL-3.0
 | Sprache | #language
+| Architektur | framework
 | Links | link:https://github.com/Badger-MEILI[repository-group] 
 |===

@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | LuceneSolr
+| Kurzbeschreibung | 
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | []
+| Programmiersprachen | 
 | Betriebssystem | #os
 | Lizenz | Apache-2.0
 | Sprache | #language
+| Architektur | package
 | Links | link:http://lucene.apache.org/solr/[website] link:[repository] 
 |===

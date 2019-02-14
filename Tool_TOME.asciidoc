@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | TOME
+| Kurzbeschreibung | TOME is a tool to support the interactive exploration and visualization of text-based archives, supported by a Digital Humanities Startup Grant from the National Endowment for the Humanities (Lauren Klein and Jacob Eisenstein, co-PIs). Drawing upon the technique of topic modeling—a machine learning method for identifying the set of topics, or themes, in a document set—our tool allows humanities scholars to trace the evolution and circulation of these themes across networks and over time.
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | [<Programminglanguage 2>, <Programminglanguage 5>]
+| Programmiersprachen | Python Jupyter Notebook 
 | Betriebssystem | #os
 | Lizenz | Unbekannt
 | Sprache | #language
+| Architektur | package
 | Links | link:https://dhlab.lmc.gatech.edu/tome/[website] link:https://github.com/GeorgiaTechDHLab/TOME/[repository] 
 |===

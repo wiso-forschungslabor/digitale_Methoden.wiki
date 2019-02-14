@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | Nowcasting
+| Kurzbeschreibung | 
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | [<Programminglanguage 1>]
+| Programmiersprachen | R 
 | Betriebssystem | #os
 | Lizenz | GPL-3.0
 | Sprache | #language
+| Architektur | package
 | Links | link:https://cran.r-project.org/package=nowcasting[website-cran] link:https://github.com/nmecsys/nowcasting[repository] 
 |===

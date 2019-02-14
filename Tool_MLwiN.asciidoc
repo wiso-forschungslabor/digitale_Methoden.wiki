@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | MLwiN
+| Kurzbeschreibung | 
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | []
+| Programmiersprachen | 
 | Betriebssystem | #os
 | Lizenz | Proprietär
 | Sprache | #language
+| Architektur | package
 | Links | link:http://www.bristol.ac.uk/cmm/software/mlwin/[website] link:[repository] 
 |===

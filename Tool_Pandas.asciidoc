@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | Pandas
+| Kurzbeschreibung | 
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | [<Programminglanguage 2>]
+| Programmiersprachen | Python 
 | Betriebssystem | #os
 | Lizenz | BSD
 | Sprache | #language
+| Architektur | package
 | Links | link:http://pandas.pydata.org/[website] link:https://github.com/pandas-dev/pandas[repository] 
 |===

@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | TAMS
+| Kurzbeschreibung | Text Analysis Markup System (TAMS) is both a system of marking documents for qualitative analysis and a series of tools for mining information based on that syntax.
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | []
+| Programmiersprachen | 
 | Betriebssystem | #os
 | Lizenz | GPL-2.0
 | Sprache | #language
+| Architektur | standalone
 | Links | link:https://sourceforge.net/projects/tamsys[website] 
 |===

@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | MAXQDA
+| Kurzbeschreibung | 
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | []
+| Programmiersprachen | 
 | Betriebssystem | #os
 | Lizenz | Proprietär
 | Sprache | #language
+| Architektur | standalone
 | Links | link:https://www.rrz.uni-hamburg.de/services/software/alphabetisch/maxqda.html[website-uhh] 
 |===

@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | EXMARaLDA
+| Kurzbeschreibung | EXMARaLDA ist ein System für das computergestützte Arbeiten mit (vor allem) mündlichen Korpora. Es besteht aus einem Transkriptions- und Annotationseditor (Partitur-Editor), einem Tool zum Verwalten von Korpora (Corpus-Manager) und einem Such- und Analysewerkzeug (EXAKT).
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | [<Programminglanguage 3>]
+| Programmiersprachen | Java 
 | Betriebssystem | #os
 | Lizenz | Unbekannt
 | Sprache | #language
+| Architektur | framework
 | Links | link:[website] link:https://github.com/EXMARaLDA/exmaralda[repository] 
 |===

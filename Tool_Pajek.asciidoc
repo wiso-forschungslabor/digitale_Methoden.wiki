@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | Pajek
+| Kurzbeschreibung | 
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | []
+| Programmiersprachen | 
 | Betriebssystem | #os
 | Lizenz | Proprietär
 | Sprache | #language
+| Architektur | package
 | Links | link:http://mrvar.fdv.uni-lj.si/pajek/[website] 
 |===

@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | Passive Data Kit
+| Kurzbeschreibung | 
 | Entwickler | Chris Karr
 | Maintainer | Chris Karr
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | [<Programminglanguage 2>, <Programminglanguage 3>]
+| Programmiersprachen | Python Java 
 | Betriebssystem | #os
 | Lizenz | Apache-2.0
 | Sprache | #language
+| Architektur | framework
 | Links | link:https://passivedatakit.org/[website] link:https://github.com/audaciouscode/PassiveDataKit-Django[repository-djangoserver] link:https://github.com/audaciouscode/PassiveDataKit-Android[repository-android] link:https://github.com/audaciouscode/PassiveDataKit-iOS[repository-iOS] 
 |===

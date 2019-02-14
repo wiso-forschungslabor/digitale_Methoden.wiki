@@ -1,13 +1,15 @@
 .Basisdaten
 |===
 | Name | f4analyse
+| Kurzbeschreibung | 
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
-| Programmiersprachen | []
+| Programmiersprachen | 
 | Betriebssystem | #os
 | Lizenz | Proprietär
 | Sprache | #language
+| Architektur | standalone
 | Links | link:https://www.audiotranskription.de/f4-analyse[website] 
 |===
