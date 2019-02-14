@@ -1,12 +1,13 @@
 .Basisdaten
 |===
 | Name | Stanford CoreNLP
-| Entwickler | #developer
+| Entwickler | 
+| Maintainer | 
 | Aktuelle Version | #version
-| Letzte ÄÄnderung | #lastrelease
-| Programmiersprache | #prog-language-list
+| Letzte Änderung | #lastrelease
+| Programmiersprachen | [<Programminglanguage 3>]
 | Betriebssystem | #os
-| Lizenz | #license
+| Lizenz | GPL-3.0
 | Sprache | #language
-| Links | link:http://vanatteveldt.com/amcat/[Entwicklerseite]
+| Links | link:https://stanfordnlp.github.io/CoreNLP/[website] link:https://github.com/stanfordnlp/CoreNLP[repository] 
 |===

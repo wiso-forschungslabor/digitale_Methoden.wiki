@@ -1,12 +1,13 @@
 .Basisdaten
 |===
 | Name | AWARE
-| Entwickler | #developer
+| Entwickler | 
+| Maintainer | 
 | Aktuelle Version | #version
-| Letzte ÄÄnderung | #lastrelease
-| Programmiersprache | #prog-language-list
+| Letzte Änderung | #lastrelease
+| Programmiersprachen | [<Programminglanguage 3>]
 | Betriebssystem | #os
-| Lizenz | #license
+| Lizenz | Apache-2.0
 | Sprache | #language
-| Links | link:http://vanatteveldt.com/amcat/[Entwicklerseite]
+| Links | link:http://www.awareframework.com/[website] link:https://github.com/denzilferreira/aware-client[repository-android] link:https://github.com/tetujin/aware-client-ios[repository-iOS] link:https://github.com/tetujin/aware-client-osx[repository-OSX] link:https://github.com/denzilferreira/aware-server[repository-server] 
 |===

@@ -1,12 +1,13 @@
 .Basisdaten
 |===
 | Name | NLTK
-| Entwickler | #developer
+| Entwickler | 
+| Maintainer | 
 | Aktuelle Version | #version
-| Letzte ÄÄnderung | #lastrelease
-| Programmiersprache | #prog-language-list
+| Letzte Änderung | #lastrelease
+| Programmiersprachen | [<Programminglanguage 2>]
 | Betriebssystem | #os
-| Lizenz | #license
+| Lizenz | Apache-2.0
 | Sprache | #language
-| Links | link:http://vanatteveldt.com/amcat/[Entwicklerseite]
+| Links | link:http://www.nltk.org/index.html[website] link:https://github.com/nltk/nltk[repository] 
 |===

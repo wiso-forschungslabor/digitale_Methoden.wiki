@@ -1,12 +1,13 @@
 .Basisdaten
 |===
 | Name | paco
-| Entwickler | #developer
+| Entwickler | Bob Evans
+| Maintainer | Bob Evans
 | Aktuelle Version | #version
-| Letzte ÄÄnderung | #lastrelease
-| Programmiersprache | #prog-language-list
+| Letzte Änderung | #lastrelease
+| Programmiersprachen | [<Programminglanguage 4>, <Programminglanguage 3>]
 | Betriebssystem | #os
-| Lizenz | #license
+| Lizenz | Apache-2.0
 | Sprache | #language
-| Links | link:http://vanatteveldt.com/amcat/[Entwicklerseite]
+| Links | link:https://www.pacoapp.com/[website] link:https://github.com/google/paco[repository] 
 |===

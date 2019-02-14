@@ -1,12 +1,13 @@
 .Basisdaten
 |===
 | Name | Nowcasting
-| Entwickler | #developer
+| Entwickler | 
+| Maintainer | 
 | Aktuelle Version | #version
-| Letzte ÄÄnderung | #lastrelease
-| Programmiersprache | #prog-language-list
+| Letzte Änderung | #lastrelease
+| Programmiersprachen | [<Programminglanguage 1>]
 | Betriebssystem | #os
-| Lizenz | #license
+| Lizenz | GPL-3.0
 | Sprache | #language
-| Links | link:http://vanatteveldt.com/amcat/[Entwicklerseite]
+| Links | link:https://cran.r-project.org/package=nowcasting[website-cran] link:https://github.com/nmecsys/nowcasting[repository] 
 |===

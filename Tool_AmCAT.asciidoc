@@ -1,12 +1,13 @@
 .Basisdaten
 |===
 | Name | AmCAT
-| Entwickler | #developer
+| Entwickler | Chris Karr
+| Maintainer | Ju Yeong Kim
 | Aktuelle Version | #version
-| Letzte ÄÄnderung | #lastrelease
-| Programmiersprache | #prog-language-list
+| Letzte Änderung | #lastrelease
+| Programmiersprachen | [<Programminglanguage 2>]
 | Betriebssystem | #os
-| Lizenz | #license
+| Lizenz | AGPL-3.0
 | Sprache | #language
-| Links | link:http://vanatteveldt.com/amcat/[Entwicklerseite]
+| Links | link:http://vanatteveldt.com/amcat/[website-entwickler] link:https://github.com/amcat/amcat[repository] link:http://wiki.amcat.nl/3.4:AmCAT_Navigator_3[wiki] 
 |===

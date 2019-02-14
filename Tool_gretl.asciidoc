@@ -1,12 +1,13 @@
 .Basisdaten
 |===
 | Name | gretl
-| Entwickler | #developer
+| Entwickler | 
+| Maintainer | 
 | Aktuelle Version | #version
-| Letzte ÄÄnderung | #lastrelease
-| Programmiersprache | #prog-language-list
+| Letzte Änderung | #lastrelease
+| Programmiersprachen | [<Programminglanguage 7>]
 | Betriebssystem | #os
-| Lizenz | #license
+| Lizenz | GPL-3.0
 | Sprache | #language
-| Links | link:http://vanatteveldt.com/amcat/[Entwicklerseite]
+| Links | link:http://gretl.sourceforge.net/[website] link:https://sourceforge.net/p/gretl/git/ci/master/tree/[repository] 
 |===

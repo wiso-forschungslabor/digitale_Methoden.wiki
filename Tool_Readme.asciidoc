@@ -1,12 +1,13 @@
 .Basisdaten
 |===
 | Name | Readme
-| Entwickler | #developer
+| Entwickler | 
+| Maintainer | 
 | Aktuelle Version | #version
-| Letzte ÄÄnderung | #lastrelease
-| Programmiersprache | #prog-language-list
+| Letzte Änderung | #lastrelease
+| Programmiersprachen | [<Programminglanguage 1>]
 | Betriebssystem | #os
-| Lizenz | #license
+| Lizenz | CC BY-NC-ND-3.0
 | Sprache | #language
-| Links | link:http://vanatteveldt.com/amcat/[Entwicklerseite]
+| Links | link:https://gking.harvard.edu/readme[website] 
 |===

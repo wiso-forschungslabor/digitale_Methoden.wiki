@@ -1,12 +1,13 @@
 .Basisdaten
 |===
 | Name | AutoMap
-| Entwickler | #developer
+| Entwickler | 
+| Maintainer | 
 | Aktuelle Version | #version
-| Letzte ÄÄnderung | #lastrelease
-| Programmiersprache | #prog-language-list
+| Letzte Änderung | #lastrelease
+| Programmiersprachen | [<Programminglanguage 3>]
 | Betriebssystem | #os
-| Lizenz | #license
+| Lizenz | Proprietär
 | Sprache | #language
-| Links | link:http://vanatteveldt.com/amcat/[Entwicklerseite]
+| Links | link:http://www.casos.cs.cmu.edu/projects/automap/software.php[website] 
 |===

@@ -1,12 +1,13 @@
 .Basisdaten
 |===
 | Name | TAMS
-| Entwickler | #developer
+| Entwickler | 
+| Maintainer | 
 | Aktuelle Version | #version
-| Letzte ÄÄnderung | #lastrelease
-| Programmiersprache | #prog-language-list
+| Letzte Änderung | #lastrelease
+| Programmiersprachen | []
 | Betriebssystem | #os
-| Lizenz | #license
+| Lizenz | GPL-2.0
 | Sprache | #language
-| Links | link:http://vanatteveldt.com/amcat/[Entwicklerseite]
+| Links | link:https://sourceforge.net/projects/tamsys[website] 
 |===

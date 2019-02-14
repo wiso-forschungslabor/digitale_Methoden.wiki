@@ -1,12 +1,13 @@
 .Basisdaten
 |===
 | Name | RSelenium
-| Entwickler | #developer
+| Entwickler | John Harrison
+| Maintainer | Ju Yeong Kim
 | Aktuelle Version | #version
-| Letzte ÄÄnderung | #lastrelease
-| Programmiersprache | #prog-language-list
+| Letzte Änderung | #lastrelease
+| Programmiersprachen | [<Programminglanguage 1>]
 | Betriebssystem | #os
-| Lizenz | #license
+| Lizenz | AGPL-3.0
 | Sprache | #language
-| Links | link:http://vanatteveldt.com/amcat/[Entwicklerseite]
+| Links | link:https://github.com/ropensci/RSelenium[repository] 
 |===

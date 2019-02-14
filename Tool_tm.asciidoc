@@ -1,12 +1,13 @@
 .Basisdaten
 |===
 | Name | tm
-| Entwickler | #developer
+| Entwickler | Ingo Feinerer, Kurt Hornik
+| Maintainer | Ingo Feinerer, Kurt Hornik
 | Aktuelle Version | #version
-| Letzte ÄÄnderung | #lastrelease
-| Programmiersprache | #prog-language-list
+| Letzte Änderung | #lastrelease
+| Programmiersprachen | [<Programminglanguage 1>]
 | Betriebssystem | #os
-| Lizenz | #license
+| Lizenz | GPL-3.0
 | Sprache | #language
-| Links | link:http://vanatteveldt.com/amcat/[Entwicklerseite]
+| Links | link:http://tm.r-forge.r-project.org/[website] link:https://cran.r-project.org/package=tm[website-cran] link:[repository] 
 |===
