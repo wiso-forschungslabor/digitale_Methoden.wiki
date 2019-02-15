@@ -1,15 +1,15 @@
 :toc:
-:toclevels: 5
+:toclevels: 8
+:toc-title: Table of contents (work in progress: this list is preliminary and will be updated continuously)
 :sectnums:
-:sectnumlevels: 5
-
-toc::[]
-
-_Hinweis: Diese Liste ist lediglich vorläufig und wird laufend aktualisiert._
+:sectnumlevels: 8
 
 = Digitale Methoden
+
 == Automatisierte Datensammlung - (automated) data collection/extraction
+
 === data-scraping
+
 ==== web-scraping (minimal strukturiert)
 Text(/Daten) aus Websiten extrahieren.
  (Ignatow & Mihalcea, 2017, pp. 39–41)
