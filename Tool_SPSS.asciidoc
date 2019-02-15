@@ -11,5 +11,5 @@
 | Lizenz | Proprietär
 | Sprache | #language
 | Architektur | package
-| Links | link:https://www.rrz.uni-hamburg.de/services/software/software-thematisch/statistik/stata.html[website-uhh] 
+| Links | link:https://www.rrz.uni-hamburg.de/services/software/software-thematisch/statistik/spss-netzlizenz.html[website-uhh] 
 |===

@@ -104,7 +104,7 @@ link:Tool_Readme[Readme] (link:https://gking.harvard.edu/readme[website] ):: The
 == Visualisierung
 __
 
-link:Tool_Gephi[Gephi] (link:[website] link:https://github.com/gephi/gephi/[repository] ):: Gephi is an award-winning open-source platform for visualizing and manipulating large graphs. < GPL-3.0 | package | Java  >
+link:Tool_Gephi[Gephi] (link:https://gephi.org/[website] link:https://github.com/gephi/gephi/[repository] ):: Gephi is an award-winning open-source platform for visualizing and manipulating large graphs. < GPL-3.0 | package | Java  >
 
 
 == Kollaboratives Annotieren
@@ -134,9 +134,9 @@ link:Tool_gretl[gretl] (link:http://gretl.sourceforge.net/[website] link:https:/
 
 link:Tool_MLwiN[MLwiN] (link:http://www.bristol.ac.uk/cmm/software/mlwin/[website] link:[repository] )::  < Proprietär | package |  >
 
-link:Tool_SPSS[SPSS] (link:https://www.rrz.uni-hamburg.de/services/software/software-thematisch/statistik/stata.html[website-uhh] )::  < Proprietär | package |  >
+link:Tool_SPSS[SPSS] (link:https://www.rrz.uni-hamburg.de/services/software/software-thematisch/statistik/spss-netzlizenz.html[website-uhh] )::  < Proprietär | package |  >
 
-link:Tool_STATA[STATA] (link:https://www.rrz.uni-hamburg.de/services/software/software-thematisch/statistik/spss-netzlizenz.html[website-uhh] )::  < Proprietär | package |  >
+link:Tool_STATA[STATA] (link:https://www.rrz.uni-hamburg.de/services/software/software-thematisch/statistik/stata.html[website-uhh] )::  < Proprietär | package |  >
 
 
 == Nowcasting

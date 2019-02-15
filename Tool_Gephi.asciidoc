@@ -11,5 +11,5 @@
 | Lizenz | GPL-3.0
 | Sprache | #language
 | Architektur | package
-| Links | link:[website] link:https://github.com/gephi/gephi/[repository] 
+| Links | link:https://gephi.org/[website] link:https://github.com/gephi/gephi/[repository] 
 |===
