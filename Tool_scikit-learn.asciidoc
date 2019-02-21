@@ -1,0 +1,15 @@
+.Basisdaten
+|===
+| Name | scikit-learn
+| Kurzbeschreibung | 
+| Entwickler | Pedregosa, F. and Varoquaux, G. and Gramfort, A. and Michel, V. and Thirion, B. and Grisel, O. and Blondel, M. and Prettenhofer, P. and Weiss, R. and Dubourg, V. and Vanderplas, J. and Passos, A. and Cournapeau, D. and Brucher, M. and Perrot, M. and Duchesnay, E.
+| Maintainer | Pedregosa, F. and Varoquaux, G. and Gramfort, A. and Michel, V. and Thirion, B. and Grisel, O. and Blondel, M. and Prettenhofer, P. and Weiss, R. and Dubourg, V. and Vanderplas, J. and Passos, A. and Cournapeau, D. and Brucher, M. and Perrot, M. and Duchesnay, E.
+| Aktuelle Version | #version
+| Letzte Änderung | #lastrelease
+| Programmiersprachen | Python 
+| Betriebssystem | #os
+| Lizenz | BSD
+| Sprache | #language
+| Architektur | package
+| Links | link:https://scikit-learn.org/stable/index.html[website] link:https://github.com/scikit-learn/scikit-learn[repository] 
+|===

@@ -114,6 +114,8 @@ __
 
 link:Tool_Gephi[Gephi] (link:https://gephi.org/[website] link:https://github.com/gephi/gephi/[repository] ):: Gephi is an award-winning open-source platform for visualizing and manipulating large graphs. < GPL-3.0 | package | Java  >
 
+link:Tool_scikit-image[scikit-image] (link:https://scikit-image.org/[website] link:https://github.com/scikit-image/scikit-image[repository] ):: scikit-image is a collection of algorithms for image processing. It is available free of charge and free of restriction. We pride ourselves on high-quality, peer-reviewed code, written by an active community of volunteers. < BSD | package | Python  >
+
 
 == collaborative annotation
 __
@@ -199,4 +201,10 @@ link:Tool_tesseract[tesseract] (link:https://github.com/tesseract-ocr/tesseract[
 __
 
 link:Tool_nodeGame[nodeGame] (link:https://nodegame.org/[website] link:https://github.com/nodeGame[repository] ):: NodeGame is a free, open source JavaScript/HTML5 framework for conducting synchronous experiments online and in the lab directly in the browser window. It is specifically designed to support behavioral research along three dimensions: larger group sizes, real-time (but also discrete time) experiments, batches of simultaneous experiments. < MIT | package | Javascript  >
+
+
+== misc
+_Zu speziell zum Einordnen.._
+
+link:Tool_scikit-learn[scikit-learn] (link:https://scikit-learn.org/stable/index.html[website] link:https://github.com/scikit-learn/scikit-learn[repository] )::  < BSD | package | Python  >
 
