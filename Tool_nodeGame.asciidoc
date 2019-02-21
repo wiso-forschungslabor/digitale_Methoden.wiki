@@ -1,0 +1,15 @@
+.Basisdaten
+|===
+| Name | nodeGame
+| Kurzbeschreibung | NodeGame is a free, open source JavaScript/HTML5 framework for conducting synchronous experiments online and in the lab directly in the browser window. It is specifically designed to support behavioral research along three dimensions: larger group sizes, real-time (but also discrete time) experiments, batches of simultaneous experiments.
+| Entwickler | Stefan Balietti
+| Maintainer | Stefan Balietti
+| Aktuelle Version | #version
+| Letzte Änderung | #lastrelease
+| Programmiersprachen | Javascript 
+| Betriebssystem | #os
+| Lizenz | MIT
+| Sprache | #language
+| Architektur | package
+| Links | link:https://nodegame.org/[website] link:https://github.com/nodeGame[repository] 
+|===

@@ -8,7 +8,7 @@
 | Letzte Änderung | #lastrelease
 | Programmiersprachen | Python Jupyter Notebook 
 | Betriebssystem | #os
-| Lizenz | Unbekannt
+| Lizenz | Unknown
 | Sprache | #language
 | Architektur | package
 | Links | link:https://dhlab.lmc.gatech.edu/tome/[website] link:https://github.com/GeorgiaTechDHLab/TOME/[repository] 

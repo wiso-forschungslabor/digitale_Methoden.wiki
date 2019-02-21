@@ -8,7 +8,7 @@
 | Letzte Änderung | #lastrelease
 | Programmiersprachen | 
 | Betriebssystem | #os
-| Lizenz | Proprietär
+| Lizenz | Proprietary
 | Sprache | #language
 | Architektur | standalone
 | Links | link:https://info.leximancer.com/[website] 

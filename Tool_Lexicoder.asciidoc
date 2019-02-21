@@ -8,7 +8,7 @@
 | Letzte Änderung | #lastrelease
 | Programmiersprachen | Java 
 | Betriebssystem | #os
-| Lizenz | Proprietär
+| Lizenz | Proprietary
 | Sprache | #language
 | Architektur | package
 | Links | link:http://www.lexicoder.com/index.html[website] 

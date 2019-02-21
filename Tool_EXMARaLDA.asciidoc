@@ -8,7 +8,7 @@
 | Letzte Änderung | #lastrelease
 | Programmiersprachen | Java 
 | Betriebssystem | #os
-| Lizenz | Unbekannt
+| Lizenz | Unknown
 | Sprache | #language
 | Architektur | framework
 | Links | link:[website] link:https://github.com/EXMARaLDA/exmaralda[repository] 

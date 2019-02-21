@@ -8,7 +8,7 @@
 | Letzte Änderung | #lastrelease
 | Programmiersprachen | 
 | Betriebssystem | #os
-| Lizenz | Proprietär
+| Lizenz | Proprietary
 | Sprache | #language
 | Architektur | package
 | Links | link:https://www.rrz.uni-hamburg.de/services/software/software-thematisch/statistik/spss-netzlizenz.html[website-uhh] 

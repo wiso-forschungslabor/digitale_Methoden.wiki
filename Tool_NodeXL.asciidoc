@@ -8,7 +8,7 @@
 | Letzte Änderung | #lastrelease
 | Programmiersprachen | 
 | Betriebssystem | #os
-| Lizenz | Proprietär
+| Lizenz | Proprietary
 | Sprache | #language
 | Architektur | package
 | Links | link:https://www.smrfoundation.org/nodexl/[website] 

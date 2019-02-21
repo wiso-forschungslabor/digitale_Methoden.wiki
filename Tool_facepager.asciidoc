@@ -1,0 +1,15 @@
+.Basisdaten
+|===
+| Name | facepager
+| Kurzbeschreibung | None
+| Entwickler | Jakob Jünger and Till Keyling
+| Maintainer | Jakob Jünger
+| Aktuelle Version | #version
+| Letzte Änderung | #lastrelease
+| Programmiersprachen | Python 
+| Betriebssystem | #os
+| Lizenz | MIT
+| Sprache | #language
+| Architektur | package
+| Links | link:https://github.com/strohne/Facepager[wiki] link:https://github.com/strohne/Facepager[repository] 
+|===
