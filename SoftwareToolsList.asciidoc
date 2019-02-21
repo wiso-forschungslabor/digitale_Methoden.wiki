@@ -1,3 +1,9 @@
+:toc:
+:toclevels: 8
+:toc-title: Categories (work in progress: this list is preliminary and will be updated continuously)
+:sectnums:
+:sectnumlevels: 8
+
 
 == user-consented tracking
 _Collection of sensor data on (mobile) devices in accordance with data protection laws._
