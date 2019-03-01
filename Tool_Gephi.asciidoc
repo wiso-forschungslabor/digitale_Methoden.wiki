@@ -1,7 +1,7 @@
 .Basisdaten
 |===
 | Name | Gephi
-| Kurzbeschreibung | Gephi is an award-winning open-source platform for visualizing and manipulating large graphs.
+| Kurzbeschreibung | 'Gephi is an award-winning open-source platform for visualizing and manipulating large graphs.'
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version

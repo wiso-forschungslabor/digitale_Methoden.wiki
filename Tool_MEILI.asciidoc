@@ -11,5 +11,5 @@
 | Lizenz | GPL-3.0
 | Sprache | #language
 | Architektur | framework
-| Links | link:https://github.com/Badger-MEILI[repository-group] 
+| Links | link:http://adrianprelipcean.github.io/[website-dev] link:https://github.com/Badger-MEILI[repository-group] 
 |===

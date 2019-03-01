@@ -1,9 +1,9 @@
 .Basisdaten
 |===
 | Name | CWB
-| Kurzbeschreibung |  a fast, powerful and extremely flexible corpus querying system
-| Entwickler | 
-| Maintainer | 
+| Kurzbeschreibung | CWB, the IMS[Institut für Maschinelle Sprachverarbeitung Stuttgart] Open Corpus Workbench is 'a fast, powerful and extremely flexible corpus querying system.'
+| Entwickler | Stefan Evert et al.
+| Maintainer | Stefan Evert et al.
 | Aktuelle Version | #version
 | Letzte Änderung | #lastrelease
 | Programmiersprachen | C 

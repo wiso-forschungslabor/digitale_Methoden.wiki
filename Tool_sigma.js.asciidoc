@@ -1,0 +1,15 @@
+.Basisdaten
+|===
+| Name | sigma.js
+| Kurzbeschreibung | 'Sigma is a JavaScript library dedicated to graph drawing. It makes easy to publish networks on Web pages, and allows developers to integrate network exploration in rich Web applications.'
+| Entwickler | Alexis Jacomy
+| Maintainer | Alexis Jacomy
+| Aktuelle Version | #version
+| Letzte Änderung | #lastrelease
+| Programmiersprachen | Javascript 
+| Betriebssystem | #os
+| Lizenz | MIT
+| Sprache | #language
+| Architektur | package
+| Links | link:http://sigmajs.org/[website] link:https://github.com/jacomyal/sigma.js[repository] 
+|===

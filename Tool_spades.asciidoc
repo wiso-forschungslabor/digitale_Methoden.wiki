@@ -1,0 +1,15 @@
+.Basisdaten
+|===
+| Name | spades
+| Kurzbeschreibung | 
+| Entwickler | 
+| Maintainer | 
+| Aktuelle Version | #version
+| Letzte Änderung | #lastrelease
+| Programmiersprachen | R 
+| Betriebssystem | #os
+| Lizenz | None
+| Sprache | #language
+| Architektur | package
+| Links | link:http://spades.predictiveecology.org/[website] link:[repository] 
+|===

@@ -1,7 +1,7 @@
 .Basisdaten
 |===
 | Name | AmCAT
-| Kurzbeschreibung | The Amsterdam Content Analysis Toolkit (AmCAT) is an open source infrastructure that makes it easy to do large-scale automatic and manual content analysis (text analysis) for the social sciences and humanities.
+| Kurzbeschreibung | 'The Amsterdam Content Analysis Toolkit (AmCAT) is an open source infrastructure that makes it easy to do large-scale automatic and manual content analysis (text analysis) for the social sciences and humanities.'
 | Entwickler | Chris Karr
 | Maintainer | Ju Yeong Kim
 | Aktuelle Version | #version

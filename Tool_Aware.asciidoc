@@ -1,7 +1,7 @@
 .Basisdaten
 |===
 | Name | AWARE
-| Kurzbeschreibung | 
+| Kurzbeschreibung | 'AWARE is an Android framework dedicated to instrument, infer, log and share mobile context information, for application developers, researchers and smartphone users. AWARE captures hardware-, software-, and human-based data. The data is then analyzed using AWARE plugins. They transform data into information you can understand.' link:http://www.awareframework.com/what-is-aware/[Source, visited: 27.02.2019]
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version

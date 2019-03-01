@@ -1,7 +1,7 @@
 .Basisdaten
 |===
 | Name | UCINET
-| Kurzbeschreibung | UCINET 6 for Windows is a software package for the analysis of social network data. It was developed by Lin Freeman, Martin Everett and Steve Borgatti. It comes with the NetDraw network visualization tool.
+| Kurzbeschreibung | 'UCINET 6 for Windows is a software package for the analysis of social network data. It was developed by Lin Freeman, Martin Everett and Steve Borgatti. It comes with the NetDraw network visualization tool.'
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version

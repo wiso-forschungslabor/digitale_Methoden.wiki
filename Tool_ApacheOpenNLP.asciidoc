@@ -1,7 +1,7 @@
 .Basisdaten
 |===
 | Name | Apache OpenNLP
-| Kurzbeschreibung | OpenNLP supports the most common NLP tasks, such as tokenization, sentence segmentation, part-of-speech tagging, named entity extraction, chunking, parsing, language detection and coreference resolution.
+| Kurzbeschreibung | 'OpenNLP supports the most common NLP tasks, such as tokenization, sentence segmentation, part-of-speech tagging, named entity extraction, chunking, parsing, language detection and coreference resolution.'
 | Entwickler | 
 | Maintainer | 
 | Aktuelle Version | #version
