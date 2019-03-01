@@ -161,7 +161,7 @@ Inclusion of non-negative constraint.
 
 
 ====== structural topic modelling
-Inclusion of meta-data. Refer especially <<roberts2013>>.
+Inclusion of meta-data. Refer especially to <<roberts2013>>.
 
 
 ===== sentiment analysis
