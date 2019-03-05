@@ -217,7 +217,7 @@ Mostly equivalent. EMA focusses on medical questions or measurements in a natura
 
 
 ==== wiki surveys
-Guide open-answer questions with user feedback. Refer also (<Salganik2018>,111)
+Guide open-answer questions with user feedback. Refer also (<<Salganik2018>>,111)
 
 
 ==== survey data linked to big data sources
@@ -225,11 +225,11 @@ Guide open-answer questions with user feedback. Refer also (<Salganik2018>,111)
 
 
 ===== enriched asking
-'In enriched asking, survey data build context around a big data source that contains some important measurements but lacks others.'(<Salganik2018>,118)
+'In enriched asking, survey data build context around a big data source that contains some important measurements but lacks others.'(<<Salganik2018>>,118)
 
 
 ===== amplified asking
-'Amplified asking using a predictive model to combine survey data from few people with a big data source from many people.'(<Salganik2018>,122)
+'Amplified asking using a predictive model to combine survey data from few people with a big data source from many people.'(<<Salganik2018>>,122)
 
 
 === collaborative work
