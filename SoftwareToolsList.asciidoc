@@ -220,3 +220,11 @@ __
 
 link:Tool_NetLogo[NetLogo] (link:http://ccl.northwestern.edu/netlogo/[website] link:https://github.com/NetLogo/NetLogo[repository] ):: 'NetLogo is a multi-agent programmable modeling environment. It is used by many tens of thousands of students, teachers and researchers worldwide. It also powers HubNet participatory simulations.' < Unknown | package | Java Scala  >
 
+
+== Investigative Journalism
+__
+
+link:Tool_DocumentCloud[DocumentCloud] (link:https://www.documentcloud.org/[website] link:https://github.com/documentcloud/documentcloud[repository] ):: 'DocumentCloud is a platform founded on the belief that if journalists were more open about their sourcing, the public would be more inclined to trust their reporting. The platform is a tool to help journalists share, analyze, annotate and, ultimately, publish source documents to the open web.' link:https://www.documentcloud.org/about[Source, visited: 04.03.2019] < MIT | standalone | Ruby  >
+
+link:Tool_NEWSLEAK[NEW/S/LEAK] (link:https://www.documentcloud.org/[website] link:https://github.com/documentcloud/documentcloud[repository] ):: 'DocumentCloud is a platform founded on the belief that if journalists were more open about their sourcing, the public would be more inclined to trust their reporting. The platform is a tool to help journalists share, analyze, annotate and, ultimately, publish source documents to the open web.' link:https://www.documentcloud.org/about[Source, visited: 04.03.2019] < AGPL-3.0 | standalone | Ruby  >
+
