@@ -1,7 +1,7 @@
 .Basisdaten
 |===
 | Name | RSelenium
-| Kurzbeschreibung | None
+| Kurzbeschreibung | 
 | Entwickler | John Harrison
 | Maintainer | Ju Yeong Kim
 | Aktuelle Version | #version

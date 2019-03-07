@@ -1,7 +1,7 @@
 .Basisdaten
 |===
 | Name | facepager
-| Kurzbeschreibung | None
+| Kurzbeschreibung | 
 | Entwickler | Jakob Jünger and Till Keyling
 | Maintainer | Jakob Jünger
 | Aktuelle Version | #version
