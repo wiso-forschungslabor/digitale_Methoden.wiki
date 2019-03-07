@@ -208,7 +208,13 @@ link:Tool_tesseract[tesseract] (link:https://github.com/tesseract-ocr/tesseract[
 == online experiments
 __
 
+link:Tool_LIONESS[LIONESS] (link:https://lioness-lab.org/[website] ):: 'LIONESS Lab is a free web-based platform for online interactive experiments. It allows you to develop, test and conduct decision-making experiments with live feedback between participants. LIONESS experiments include a standardized set of methods to deal with the set of challenges arising when conducting interactive experiments online. These methods reflect current ‘best practices’ for, e.g., preventing participants to enter a session more than once, facilitating on-the-fly formation of interaction groups, reducing waiting times for participants, driving down attrition by retaining attention of online participants and, importantly, adequate handling of cases in which participants drop out.With LIONESS Lab you can readily develop and test your experiments online in a user-friendly environment. You can develop experiments from scratch in a point-and-click fashion or start from an existent design from our growing repository and adjust it according your own requirements.' link:https://lioness-lab.org/faq/[Retrieved 07.03.2019] < Proprietary | package | Javascript  >
+
 link:Tool_nodeGame[nodeGame] (link:https://nodegame.org/[website] link:https://github.com/nodeGame[repository] ):: 'NodeGame is a free, open source JavaScript/HTML5 framework for conducting synchronous experiments online and in the lab directly in the browser window. It is specifically designed to support behavioral research along three dimensions: larger group sizes, real-time (but also discrete time) experiments, batches of simultaneous experiments.' < MIT | package | Javascript  >
+
+link:Tool_Breadboard[Breadboard] (link:http://breadboard.yale.edu/[website] link:https://github.com/human-nature-lab/breadboard[repository] ):: 'Breadboard is a software platform for developing and conducting human interaction experiments on networks. It allows researchers to rapidly design experiments using a flexible domain-specific language and provides researchers with immediate access to a diverse pool of online participants.' link:http://breadboard.yale.edu/[Retrieved: 07.03.2019] < Unknown | package | Javascript  >
+
+link:Tool_Empirica(beta)[Empirica(beta)] (link:https://empirica.ly/[website] link:https://github.com/empiricaly/meteor-empirica-core[repository] ):: 'Open source project to tackle the problem of long development cycles required to produce software to conduct multi-participant and real-time human experiments online.' link:https://github.com/empiricaly/meteor-empirica-core[Retrieved: 07.03.2019] < MIT | package | Javascript  >
 
 
 == (remote) eye tracking
@@ -217,24 +223,24 @@ _None_
 link:Tool_SearchGazer[SearchGazer] (link:https://nodegame.org/[website] link:https://github.com/nodeGame[repository] ):: SearchGazer: Webcam Eye Tracking for Remote Studies of Web Search < MIT | package | Javascript  >
 
 
-== miscellaneous
-__
-
-link:Tool_scikit-learn[scikit-learn] (link:https://scikit-learn.org/stable/index.html[website] link:https://github.com/scikit-learn/scikit-learn[repository] ):: 'Scikit-learn is a free software machine learning library for the Python programming language. It features various classification, regression and clustering algorithms including support vector machines, random forests, gradient boosting, k-means and DBSCAN, and is designed to interoperate with the Python numerical and scientific libraries NumPy and SciPy.' < BSD | package | Python  >
-
-link:Tool_spades[spades] (link:http://spades.predictiveecology.org/[website] link:[repository] )::  < None | package | R  >
-
-
-== Agent-based modeling
+== agent-based modeling
 __
 
 link:Tool_NetLogo[NetLogo] (link:http://ccl.northwestern.edu/netlogo/[website] link:https://github.com/NetLogo/NetLogo[repository] ):: 'NetLogo is a multi-agent programmable modeling environment. It is used by many tens of thousands of students, teachers and researchers worldwide. It also powers HubNet participatory simulations.' < Unknown | package | Java Scala  >
 
 
-== Investigative Journalism
+== investigative journalism
 __
 
 link:Tool_DocumentCloud[DocumentCloud] (link:https://www.documentcloud.org/[website] link:https://github.com/documentcloud/documentcloud[repository] ):: 'DocumentCloud is a platform founded on the belief that if journalists were more open about their sourcing, the public would be more inclined to trust their reporting. The platform is a tool to help journalists share, analyze, annotate and, ultimately, publish source documents to the open web.' link:https://www.documentcloud.org/about[Source, visited: 04.03.2019] < MIT | standalone | Ruby  >
 
 link:Tool_NEWSLEAK[NEW/S/LEAK] (link:https://www.documentcloud.org/[website] link:https://github.com/documentcloud/documentcloud[repository] ):: 'DocumentCloud is a platform founded on the belief that if journalists were more open about their sourcing, the public would be more inclined to trust their reporting. The platform is a tool to help journalists share, analyze, annotate and, ultimately, publish source documents to the open web.' link:https://www.documentcloud.org/about[Source, visited: 04.03.2019] < AGPL-3.0 | standalone | Ruby  >
+
+
+== miscellaneous
+__
+
+link:Tool_spades[spades] (link:http://spades.predictiveecology.org/[website] link:[repository] )::  < None | package | R  >
+
+link:Tool_scikit-learn[scikit-learn] (link:https://scikit-learn.org/stable/index.html[website] link:https://github.com/scikit-learn/scikit-learn[repository] ):: 'Scikit-learn is a free software machine learning library for the Python programming language. It features various classification, regression and clustering algorithms including support vector machines, random forests, gradient boosting, k-means and DBSCAN, and is designed to interoperate with the Python numerical and scientific libraries NumPy and SciPy.' < BSD | package | Python  >
 

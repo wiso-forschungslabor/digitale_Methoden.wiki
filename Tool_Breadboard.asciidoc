@@ -1,0 +1,15 @@
+.Basisdaten
+|===
+| Name | Breadboard
+| Kurzbeschreibung | 'Breadboard is a software platform for developing and conducting human interaction experiments on networks. It allows researchers to rapidly design experiments using a flexible domain-specific language and provides researchers with immediate access to a diverse pool of online participants.' link:http://breadboard.yale.edu/[Retrieved: 07.03.2019]
+| Entwickler | McKnight, Mark E., and Nicholas A. Christakis
+| Maintainer | McKnight, Mark E., and Nicholas A. Christakis
+| Aktuelle Version | #version
+| Letzte Änderung | #lastrelease
+| Programmiersprachen | Javascript 
+| Betriebssystem | #os
+| Lizenz | Unknown
+| Sprache | #language
+| Architektur | package
+| Links | link:http://breadboard.yale.edu/[website] link:https://github.com/human-nature-lab/breadboard[repository] 
+|===
