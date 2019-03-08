@@ -252,27 +252,27 @@ Guide open-answer questions with user feedback. Refer also (<<Salganik2018>>,111
 
 
 
-== statistical modeling
+=== statistical modeling
 
 
 
-=== regression analysis
+==== regression analysis
 
 
 
-=== time-series analysis
+==== time-series analysis
 
 
 
-=== agent-based modeling
+==== agent-based modeling
 
 
 
-== social complexity modeling/ social simulation
+=== social complexity modeling/ social simulation
 
 
 
-=== nowcasting
+==== nowcasting
 Using methods to predict the future for estimation of current values. (Example: predict influenza epidemiology combining CDC Data and Google Trends(<<Salganik2018>>,46–50)).
 
 
