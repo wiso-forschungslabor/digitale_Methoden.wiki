@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | Empirica(beta)
 | short description | 'Open source project to tackle the problem of long development cycles required to produce software to conduct multi-participant and real-time human experiments online.' link:https://github.com/empiricaly/meteor-empirica-core[Retrieved: 07.03.2019]
@@ -16,7 +16,7 @@
 | web-links | link:https://empirica.ly/[website], link:https://github.com/empiricaly/meteor-empirica-core[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

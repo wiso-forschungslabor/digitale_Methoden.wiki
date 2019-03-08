@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | LIONESS
 | short description | 'LIONESS Lab is a free web-based platform for online interactive experiments. It allows you to develop, test and conduct decision-making experiments with live feedback between participants. LIONESS experiments include a standardized set of methods to deal with the set of challenges arising when conducting interactive experiments online. These methods reflect current ‘best practices’ for, e.g., preventing participants to enter a session more than once, facilitating on-the-fly formation of interaction groups, reducing waiting times for participants, driving down attrition by retaining attention of online participants and, importantly, adequate handling of cases in which participants drop out.With LIONESS Lab you can readily develop and test your experiments online in a user-friendly environment. You can develop experiments from scratch in a point-and-click fashion or start from an existent design from our growing repository and adjust it according your own requirements.' link:https://lioness-lab.org/faq/[Retrieved 07.03.2019]
@@ -16,7 +16,7 @@
 | web-links | link:https://lioness-lab.org/[website], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

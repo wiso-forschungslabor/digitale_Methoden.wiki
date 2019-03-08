@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | Leximancer
 | short description | 'Leximancer automatically analyses your text documents to identify the high level concepts in your text documents, delivering the key ideas and actionable insights you need with powerful interactive visualisations and data exports.'
@@ -16,7 +16,7 @@
 | web-links | link:https://info.leximancer.com/[website], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

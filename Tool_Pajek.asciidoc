@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | Pajek
 | short description | 
@@ -16,7 +16,7 @@
 | web-links | link:http://mrvar.fdv.uni-lj.si/pajek/[website], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

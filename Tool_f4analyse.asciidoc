@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | f4analyse
 | short description | 
@@ -16,7 +16,7 @@
 | web-links | link:https://www.audiotranskription.de/f4-analyse[website], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | Readme
 | short description | 'The ReadMe software package for R takes as input a set of text documents (such as speeches, blog posts, newspaper articles, judicial opinions, movie reviews, etc.), a categorization scheme chosen by the user (e.g., ordered positive to negative sentiment ratings, unordered policy topics, or any other mutually exclusive and exhaustive set of categories), and a small subset of text documents hand classified into the given categories.'
@@ -16,7 +16,7 @@
 | web-links | link:https://gking.harvard.edu/readme[website], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

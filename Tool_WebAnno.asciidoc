@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | WebAnno
 | short description | WebAnno is a multi-user tool supporting different roles such as annotator, curator, and project manager. The progress and quality of annotation projects can be monitored and measuered in terms of inter-annotator agreement. Multiple annotation projects can be conducted in parallel.
@@ -16,7 +16,7 @@
 | web-links | link:https://webanno.github.io/webanno/[website], link:https://github.com/webanno/webanno[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | SPSS
 | short description | 
@@ -16,7 +16,7 @@
 | web-links | link:https://www.rrz.uni-hamburg.de/services/software/software-thematisch/statistik/spss-netzlizenz.html[website-uhh], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

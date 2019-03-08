@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | CATMA
 | short description | 'CATMA (Computer Assisted Text Markup and Analysis) is a practical and intuitive tool for text researchers. In CATMA users can combine the hermeneutic, ‘undogmatic’ and the digital, taxonomy based approach to text and corpora—as a single researcher, or in real-time collaboration with other team members.'
@@ -16,7 +16,7 @@
 | web-links | link:http://catma.de/[website], link:https://www.slm.uni-hamburg.de/germanistik/forschung/forschungsprojekte/catma.html[website-uhh], link:https://github.com/mpetris/catma[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | STATA
 | short description | 
@@ -16,7 +16,7 @@
 | web-links | link:https://www.rrz.uni-hamburg.de/services/software/software-thematisch/statistik/stata.html[website-uhh], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

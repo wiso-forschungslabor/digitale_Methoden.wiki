@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | TAMS
 | short description | 'Text Analysis Markup System (TAMS) is both a system of marking documents for qualitative analysis and a series of tools for mining information based on that syntax.'
@@ -16,7 +16,7 @@
 | web-links | link:https://sourceforge.net/projects/tamsys[website], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

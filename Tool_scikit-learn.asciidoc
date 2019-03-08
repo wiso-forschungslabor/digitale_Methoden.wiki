@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | scikit-learn
 | short description | 'Scikit-learn is a free software machine learning library for the Python programming language. It features various classification, regression and clustering algorithms including support vector machines, random forests, gradient boosting, k-means and DBSCAN, and is designed to interoperate with the Python numerical and scientific libraries NumPy and SciPy.'
@@ -16,7 +16,7 @@
 | web-links | link:https://scikit-learn.org/stable/index.html[website], link:https://github.com/scikit-learn/scikit-learn[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | Breadboard
 | short description | 'Breadboard is a software platform for developing and conducting human interaction experiments on networks. It allows researchers to rapidly design experiments using a flexible domain-specific language and provides researchers with immediate access to a diverse pool of online participants.' link:http://breadboard.yale.edu/[Retrieved: 07.03.2019]
@@ -16,7 +16,7 @@
 | web-links | link:http://breadboard.yale.edu/[website], link:https://github.com/human-nature-lab/breadboard[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

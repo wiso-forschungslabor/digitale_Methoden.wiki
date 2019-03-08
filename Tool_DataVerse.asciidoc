@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | dataverse
 | short description | 
@@ -16,7 +16,7 @@
 | web-links | link:http://dataverse.org/[website], link:https://github.com/IQSS/dataverse[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

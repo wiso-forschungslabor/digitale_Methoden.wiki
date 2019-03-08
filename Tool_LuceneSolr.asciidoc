@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | LuceneSolr
 | short description | 
@@ -16,7 +16,7 @@
 | web-links | link:http://lucene.apache.org/solr/[website], link:[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

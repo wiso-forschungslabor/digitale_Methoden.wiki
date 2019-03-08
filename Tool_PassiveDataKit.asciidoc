@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | Passive Data Kit
 | short description | 
@@ -16,7 +16,7 @@
 | web-links | link:https://passivedatakit.org/[website], link:https://github.com/audaciouscode/PassiveDataKit-Django[repository-djangoserver], link:https://github.com/audaciouscode/PassiveDataKit-Android[repository-android], link:https://github.com/audaciouscode/PassiveDataKit-iOS[repository-iOS], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

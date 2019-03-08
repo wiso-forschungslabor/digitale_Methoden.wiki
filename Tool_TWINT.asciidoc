@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | TWINT
 | short description | TWINT (Twitter Intelligence Tool) 'Formerly known as Tweep, Twint is an advanced Twitter scraping tool written in Python that allows for scraping Tweets from Twitter profiles without using Twitter's API.' link:https://github.com/twintproject/twint[Retrieved 07.03.2019]
@@ -16,7 +16,7 @@
 | web-links | link:https://twint.io/[website], link:https://github.com/twintproject/twint[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | MALLET
 | short description | 
@@ -16,7 +16,7 @@
 | web-links | link:http://mallet.cs.umass.edu/[website], link:https://github.com/mimno/Mallet[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | paco
 | short description | 
@@ -16,7 +16,7 @@
 | web-links | link:https://www.pacoapp.com/[website], link:https://github.com/google/paco[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

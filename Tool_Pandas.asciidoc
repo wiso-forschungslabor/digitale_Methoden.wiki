@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | Pandas
 | short description | 
@@ -16,7 +16,7 @@
 | web-links | link:http://pandas.pydata.org/[website], link:https://github.com/pandas-dev/pandas[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

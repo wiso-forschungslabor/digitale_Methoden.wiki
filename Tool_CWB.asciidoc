@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | CWB
 | short description | CWB, the IMS[Institut für Maschinelle Sprachverarbeitung Stuttgart] Open Corpus Workbench is 'a fast, powerful and extremely flexible corpus querying system.'
@@ -16,7 +16,7 @@
 | web-links | link:http://cwb.sourceforge.net/index.php[website], link:http://svn.code.sf.net/p/cwb/code/cwb/trunk[repository-cwb], link:http://svn.code.sf.net/p/cwb/code/gui/cqpweb/trunk[repository-cqpweb], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

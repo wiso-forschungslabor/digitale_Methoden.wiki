@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | Gephi
 | short description | 'Gephi is an award-winning open-source platform for visualizing and manipulating large graphs.'
@@ -16,7 +16,7 @@
 | web-links | link:https://gephi.org/[website], link:https://github.com/gephi/gephi/[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | MLwiN
 | short description | 
@@ -16,7 +16,7 @@
 | web-links | link:http://www.bristol.ac.uk/cmm/software/mlwin/[website], link:[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

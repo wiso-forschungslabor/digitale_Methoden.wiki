@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | NEW/S/LEAK
 | short description | 'DocumentCloud is a platform founded on the belief that if journalists were more open about their sourcing, the public would be more inclined to trust their reporting. The platform is a tool to help journalists share, analyze, annotate and, ultimately, publish source documents to the open web.' link:https://www.documentcloud.org/about[Source, visited: 04.03.2019]
@@ -16,7 +16,7 @@
 | web-links | link:https://www.documentcloud.org/[website], link:https://github.com/documentcloud/documentcloud[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

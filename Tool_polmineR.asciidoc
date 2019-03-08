@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | polmineR
 | short description | 
@@ -16,7 +16,7 @@
 | web-links | link:https://cran.r-project.org/package=polmineR[website-cran], link:https://github.com/PolMine/polmineR[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

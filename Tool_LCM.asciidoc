@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | LCM
 | short description | Leipzig Corpus Miner a decentralized SaaS application for the analysis of very large amounts of news texts 
@@ -16,7 +16,7 @@
 | web-links | link:http://lcm.informatik.uni-leipzig.de/generic.html[website], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

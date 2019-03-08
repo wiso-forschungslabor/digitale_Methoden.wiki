@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | NetLogo
 | short description | 'NetLogo is a multi-agent programmable modeling environment. It is used by many tens of thousands of students, teachers and researchers worldwide. It also powers HubNet participatory simulations.'
@@ -16,7 +16,7 @@
 | web-links | link:http://ccl.northwestern.edu/netlogo/[website], link:https://github.com/NetLogo/NetLogo[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

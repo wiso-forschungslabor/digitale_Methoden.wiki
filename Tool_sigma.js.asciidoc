@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | sigma.js
 | short description | 'Sigma is a JavaScript library dedicated to graph drawing. It makes easy to publish networks on Web pages, and allows developers to integrate network exploration in rich Web applications.'
@@ -16,7 +16,7 @@
 | web-links | link:http://sigmajs.org/[website], link:https://github.com/jacomyal/sigma.js[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

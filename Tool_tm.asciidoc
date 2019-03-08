@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | tm
 | short description | 
@@ -16,7 +16,7 @@
 | web-links | link:http://tm.r-forge.r-project.org/[website], link:https://cran.r-project.org/package=tm[website-cran], link:[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

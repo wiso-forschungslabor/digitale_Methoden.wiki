@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | spades
 | short description | 
@@ -16,7 +16,7 @@
 | web-links | link:http://spades.predictiveecology.org/[website], link:[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

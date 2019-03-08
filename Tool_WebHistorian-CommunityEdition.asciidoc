@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | Web Historian - Community Edition
 | short description | Chrome browser extension designed to integrate web browsing history data collection into research projects collecting other types of data from participants (e.g. surveys, in-depth interviews, experiments). It uses client-side D3 visualizations to inform participants about the data being collected during the informed consent process. It allows participants to delete specific browsing data or opt-out of browsing data collection. It directs participants to an online survey once they have reviewed their data and made a choice of whether to participate. It has been used with Qualtrics surveys, but any survey that accepts data from a URL will work. It works with the open source Passive Data Kit (PDK) as the backend for data collection. To successfully upload, you need to fill in the address of your PDK server in the js/app/config.js file.
@@ -16,7 +16,7 @@
 | web-links | link:https://doi.org/10.5281/zenodo.1322782[website-doi], link:http://www.webhistorian.org[website], link:https://github.com/WebHistorian/community[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

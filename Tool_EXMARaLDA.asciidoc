@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | EXMARaLDA
 | short description | 'EXMARaLDA ist ein System für das computergestützte Arbeiten mit (vor allem) mündlichen Korpora. Es besteht aus einem Transkriptions- und Annotationseditor (Partitur-Editor), einem Tool zum Verwalten von Korpora (Corpus-Manager) und einem Such- und Analysewerkzeug (EXAKT).'
@@ -16,7 +16,7 @@
 | web-links | link:[website], link:https://github.com/EXMARaLDA/exmaralda[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

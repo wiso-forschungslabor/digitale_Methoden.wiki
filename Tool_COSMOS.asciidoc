@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | COSMOS
 | short description | COSMOS Open Data Analytics software
@@ -16,7 +16,7 @@
 | web-links | link:http://socialdatalab.net/COSMOS[website], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

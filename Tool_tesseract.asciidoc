@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | tesseract
 | short description | 'Tesseract is an open source text recognizer (OCR) Engine, available under the Apache 2.0 license. It can be used directly, or (for programmers) using an API to extract printed text from images. It supports a wide variety of languages.'
@@ -16,7 +16,7 @@
 | web-links | link:https://github.com/tesseract-ocr/tesseract[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

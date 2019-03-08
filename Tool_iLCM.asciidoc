@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | iLCM
 | short description | The iLCM(LCM=Leipzig Corpus Miner) project pursues the development of an integrated research environment for the analysis of structured and unstructured data in a ‘Software as a Service’ architecture (SaaS). The research environment addresses requirements for the quantitative evaluation of large amounts of qualitative data using text mining methods and requirements for the reproducibility of data-driven research designs in the social sciences.
@@ -16,7 +16,7 @@
 | web-links | link:https://ilcm.informatik.uni-leipzig.de/[website], link:https://hub.docker.com/r/ckahmann/ilcm_r/tags[repository-docker], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

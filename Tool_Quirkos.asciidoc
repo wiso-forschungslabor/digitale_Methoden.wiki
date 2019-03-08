@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | Quirkos
 | short description | 
@@ -16,7 +16,7 @@
 | web-links | link:https://www.quirkos.com/[website], link:[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

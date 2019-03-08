@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | GATE
 | short description | GATE - General Architecture for Text Engineering
@@ -16,7 +16,7 @@
 | web-links | link:https://gate.ac.uk/overview.html[website], link:https://github.com/GateNLP/gate-core[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | gretl
 | short description | Is a cross-platform software package for econometric analysis
@@ -16,7 +16,7 @@
 | web-links | link:http://gretl.sourceforge.net/[website], link:https://sourceforge.net/p/gretl/git/ci/master/tree/[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

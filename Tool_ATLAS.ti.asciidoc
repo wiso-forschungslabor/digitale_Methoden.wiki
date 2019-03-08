@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | ATLAS.ti
 | short description | 
@@ -16,7 +16,7 @@
 | web-links | link:https://atlasti.com/de/produkt/what-is-atlas-ti/[website], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 

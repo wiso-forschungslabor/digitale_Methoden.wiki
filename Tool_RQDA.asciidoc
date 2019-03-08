@@ -1,4 +1,4 @@
-﻿.Basisdaten
+﻿.general data
 |===
 | name | RQDA
 | short description | 'It includes a number of standard Computer-Aided Qualitative Data Analysis features. In addition it seamlessly integrates with R, which means that a) statistical analysis on the coding is possible, and b) functions for data manipulation and analysis can be easily extended by writing R functions. To some extent, RQDA and R make an integrated platform for both quantitative and qualitative data analysis.'
@@ -16,7 +16,7 @@
 | web-links | link:http://rqda.r-forge.r-project.org/[website], link:https://github.com/Ronggui/RQDA[repository], 
 |===
 
-.Features
+.features
 |===
 | supported methods | 
 | additional features | 
