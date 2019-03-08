@@ -1,7 +1,7 @@
 ﻿.general data
 |===
 | name | iLCM
-| short description | The iLCM(LCM=Leipzig Corpus Miner) project pursues the development of an integrated research environment for the analysis of structured and unstructured data in a ‘Software as a Service’ architecture (SaaS). The research environment addresses requirements for the quantitative evaluation of large amounts of qualitative data using text mining methods and requirements for the reproducibility of data-driven research designs in the social sciences.
+| short description | 'The iLCM[LCM=Leipzig Corpus Miner] project pursues the development of an integrated research environment for the analysis of structured and unstructured data in a ‘Software as a Service’ architecture (SaaS). The research environment addresses requirements for the quantitative evaluation of large amounts of qualitative data using text mining methods and requirements for the reproducibility of data-driven research designs in the social sciences.' link:http://ilcm.informatik.uni-leipzig.de/ilcm/ilcm/[source, retrieved 08.03.2019]
 | software category | tools for corpus linguistics/text mining/(semi-)automated text analysis
 | developer |  Andreas Niekler, Arnim Bleier, Christian Kahmann, Lisa Posch, Gregor Wiedemann, Kenan Erdogan, Gerhard Heyer and Markus Strohmaier
 | maintainer | Andreas Niekler, Arnim Bleier, Christian Kahmann, Lisa Posch, Gregor Wiedemann, Kenan Erdogan, Gerhard Heyer and Markus Strohmaier
@@ -18,6 +18,6 @@
 
 .features
 |===
-| supported methods | link:MethodsList#latent-dirichlet-allocation[<latent dirichlet allocation>] 
+| supported methods | link:MethodsList#text-preprocessing[<text preprocessing>] link:MethodsList#part-of-speech(POS)-tagging[<part-of-speech(POS)-tagging>] link:MethodsList#syntactic-parsing[<syntactic parsing>] link:MethodsList#context-volatility[<context volatility>] link:MethodsList#co-occurence-analysis[<co-occurence analysis>] link:MethodsList#word-frequencies/dictionary-analysis[<word frequencies/dictionary analysis>] link:MethodsList#latent-dirichlet-allocation[<latent dirichlet allocation>] 
 | additional features | 
 |===

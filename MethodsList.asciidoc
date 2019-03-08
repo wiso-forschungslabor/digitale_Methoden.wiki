@@ -99,7 +99,7 @@ Recognizing context-sensetive meaning of words.
 Extract factual information(e.g. people, places or situations) in free text.
 
 
-==== (named-)entity-recognition/resolution/extraction
+==== (named-)entity-recognition/resolution/extraction/tagging
 Identify instances of specific (pre-)defined types(e.g place, name or color) in text.
 
 
