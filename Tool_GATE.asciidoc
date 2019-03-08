@@ -7,11 +7,17 @@
 | maintainer | 
 | current version | None
 | last changed | None
-| programming lanuage(s) | Java 
+| programming lanuage(s) | Java
 | operating system(s)| 
 | license | LGPL
 | costs | 0
 | language | 
 | architecture | package
-| web-links | link:https://gate.ac.uk/overview.html[website] link:https://github.com/GateNLP/gate-core[repository] 
+| web-links | link:https://gate.ac.uk/overview.html[website], link:https://github.com/GateNLP/gate-core[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

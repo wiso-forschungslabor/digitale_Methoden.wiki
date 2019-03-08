@@ -7,11 +7,17 @@
 | maintainer | Adrian C. Prelipcean
 | current version | None
 | last changed | None
-| programming lanuage(s) | Java 
+| programming lanuage(s) | Java
 | operating system(s)| 
 | license | GPL-3.0
 | costs | 0
 | language | 
 | architecture | framework
-| web-links | link:http://adrianprelipcean.github.io/[website-dev] link:https://github.com/Badger-MEILI[repository-group] 
+| web-links | link:http://adrianprelipcean.github.io/[website-dev], link:https://github.com/Badger-MEILI[repository-group], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

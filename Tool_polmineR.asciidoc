@@ -7,11 +7,17 @@
 | maintainer | Andreas Blätte
 | current version | None
 | last changed | None
-| programming lanuage(s) | R 
+| programming lanuage(s) | R
 | operating system(s)| 
 | license | GPL-3.0
 | costs | 0
 | language | 
 | architecture | package
-| web-links | link:https://cran.r-project.org/package=polmineR[website-cran] link:https://github.com/PolMine/polmineR[repository] 
+| web-links | link:https://cran.r-project.org/package=polmineR[website-cran], link:https://github.com/PolMine/polmineR[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

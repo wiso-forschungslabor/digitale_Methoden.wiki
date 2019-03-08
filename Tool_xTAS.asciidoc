@@ -7,11 +7,17 @@
 | maintainer | 
 | current version | None
 | last changed | None
-| programming lanuage(s) | Python 
+| programming lanuage(s) | Python
 | operating system(s)| 
 | license | Apache-2.0
 | costs | 0
 | language | 
 | architecture | framework
-| web-links | link:http://nlesc.github.io/xtas/[website] link:https://github.com/NLeSC/xtas[repository] 
+| web-links | link:http://nlesc.github.io/xtas/[website], link:https://github.com/NLeSC/xtas[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

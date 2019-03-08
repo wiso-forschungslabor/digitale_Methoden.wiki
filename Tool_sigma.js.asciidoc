@@ -7,11 +7,17 @@
 | maintainer | Alexis Jacomy
 | current version | None
 | last changed | None
-| programming lanuage(s) | Javascript 
+| programming lanuage(s) | Javascript
 | operating system(s)| 
 | license | MIT
 | costs | None
 | language | 
 | architecture | package
-| web-links | link:http://sigmajs.org/[website] link:https://github.com/jacomyal/sigma.js[repository] 
+| web-links | link:http://sigmajs.org/[website], link:https://github.com/jacomyal/sigma.js[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

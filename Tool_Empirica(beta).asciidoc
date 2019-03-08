@@ -7,11 +7,17 @@
 | maintainer | Nicolas Paton, & Abdullah Almaatouq
 | current version | None
 | last changed | None
-| programming lanuage(s) | Javascript 
+| programming lanuage(s) | Javascript
 | operating system(s)| 
 | license | MIT
 | costs | 0
 | language | 
 | architecture | package
-| web-links | link:https://empirica.ly/[website] link:https://github.com/empiricaly/meteor-empirica-core[repository] 
+| web-links | link:https://empirica.ly/[website], link:https://github.com/empiricaly/meteor-empirica-core[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

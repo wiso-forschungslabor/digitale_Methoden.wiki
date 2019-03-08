@@ -7,11 +7,17 @@
 | maintainer | Chris Karr
 | current version | None
 | last changed | None
-| programming lanuage(s) | Python Java 
+| programming lanuage(s) | Python, Java
 | operating system(s)| 
 | license | Apache-2.0
 | costs | 0
 | language | 
 | architecture | framework
-| web-links | link:https://passivedatakit.org/[website] link:https://github.com/audaciouscode/PassiveDataKit-Django[repository-djangoserver] link:https://github.com/audaciouscode/PassiveDataKit-Android[repository-android] link:https://github.com/audaciouscode/PassiveDataKit-iOS[repository-iOS] 
+| web-links | link:https://passivedatakit.org/[website], link:https://github.com/audaciouscode/PassiveDataKit-Django[repository-djangoserver], link:https://github.com/audaciouscode/PassiveDataKit-Android[repository-android], link:https://github.com/audaciouscode/PassiveDataKit-iOS[repository-iOS], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

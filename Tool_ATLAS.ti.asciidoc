@@ -13,5 +13,11 @@
 | costs | 600€/1 User/Perpetual
 | language | 
 | architecture | standalone
-| web-links | link:https://atlasti.com/de/produkt/what-is-atlas-ti/[website] 
+| web-links | link:https://atlasti.com/de/produkt/what-is-atlas-ti/[website], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

@@ -7,11 +7,17 @@
 | maintainer | Gregor Wiedemann and Seid Muhie Yimam and Chris Biemann
 | current version | None
 | last changed | None
-| programming lanuage(s) | Ruby 
+| programming lanuage(s) | Ruby
 | operating system(s)| 
 | license | AGPL-3.0
 | costs | None
 | language | 
 | architecture | standalone
-| web-links | link:https://www.documentcloud.org/[website] link:https://github.com/documentcloud/documentcloud[repository] 
+| web-links | link:https://www.documentcloud.org/[website], link:https://github.com/documentcloud/documentcloud[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

@@ -7,11 +7,17 @@
 | maintainer | Ray Smith u. a. 
 | current version | None
 | last changed | None
-| programming lanuage(s) | Python 
+| programming lanuage(s) | Python
 | operating system(s)| 
 | license | Apache-2.0
 | costs | None
 | language | 
 | architecture | package
-| web-links | link:https://github.com/tesseract-ocr/tesseract[repository] 
+| web-links | link:https://github.com/tesseract-ocr/tesseract[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

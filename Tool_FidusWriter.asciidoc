@@ -7,11 +7,17 @@
 | maintainer | 
 | current version | None
 | last changed | None
-| programming lanuage(s) | Python Javascript 
+| programming lanuage(s) | Python, Javascript
 | operating system(s)| 
 | license | AGPL-3.0
 | costs | None
 | language | 
 | architecture | package
-| web-links | link:https://fiduswriter.org[website] link:https://github.com/fiduswriter/fiduswriter[repository] 
+| web-links | link:https://fiduswriter.org[website], link:https://github.com/fiduswriter/fiduswriter[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

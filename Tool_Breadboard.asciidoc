@@ -7,11 +7,17 @@
 | maintainer | McKnight, Mark E., and Nicholas A. Christakis
 | current version | None
 | last changed | None
-| programming lanuage(s) | Javascript 
+| programming lanuage(s) | Javascript
 | operating system(s)| 
 | license | Unknown
 | costs | 0
 | language | 
 | architecture | package
-| web-links | link:http://breadboard.yale.edu/[website] link:https://github.com/human-nature-lab/breadboard[repository] 
+| web-links | link:http://breadboard.yale.edu/[website], link:https://github.com/human-nature-lab/breadboard[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

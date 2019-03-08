@@ -13,5 +13,11 @@
 | costs | 1500 AUD/? User/Perpetual
 | language | 
 | architecture | standalone
-| web-links | link:https://info.leximancer.com/[website] 
+| web-links | link:https://info.leximancer.com/[website], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

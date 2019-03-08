@@ -7,11 +7,17 @@
 | maintainer | 
 | current version | None
 | last changed | None
-| programming lanuage(s) | Python Jupyter Notebook 
+| programming lanuage(s) | Python, Jupyter Notebook
 | operating system(s)| 
 | license | Unknown
 | costs | None
 | language | 
 | architecture | package
-| web-links | link:https://dhlab.lmc.gatech.edu/tome/[website] link:https://github.com/GeorgiaTechDHLab/TOME/[repository] 
+| web-links | link:https://dhlab.lmc.gatech.edu/tome/[website], link:https://github.com/GeorgiaTechDHLab/TOME/[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

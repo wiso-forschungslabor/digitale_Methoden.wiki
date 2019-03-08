@@ -13,5 +13,11 @@
 | costs | None
 | language | 
 | architecture | standalone
-| web-links | link:https://www.quirkos.com/[website] link:[repository] 
+| web-links | link:https://www.quirkos.com/[website], link:[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

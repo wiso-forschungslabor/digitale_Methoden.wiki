@@ -13,5 +13,11 @@
 | costs | 0
 | language | 
 | architecture | standalone
-| web-links | link:http://socialdatalab.net/COSMOS[website] 
+| web-links | link:http://socialdatalab.net/COSMOS[website], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

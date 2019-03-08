@@ -7,11 +7,17 @@
 | maintainer | 
 | current version | None
 | last changed | None
-| programming lanuage(s) | Java 
+| programming lanuage(s) | Java
 | operating system(s)| 
 | license | Apache-2.0
 | costs | 0
 | language | 
 | architecture | package
-| web-links | link:https://opennlp.apache.org/[website] link:[repository] 
+| web-links | link:https://opennlp.apache.org/[website], link:[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

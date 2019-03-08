@@ -7,11 +7,17 @@
 | maintainer | 
 | current version | None
 | last changed | None
-| programming lanuage(s) | Cython 
+| programming lanuage(s) | Cython
 | operating system(s)| 
 | license | MIT
 | costs | 0
 | language | 
 | architecture | package
-| web-links | link:https://spacy.io/[website] link:https://github.com/explosion/spaCy[repository] 
+| web-links | link:https://spacy.io/[website], link:https://github.com/explosion/spaCy[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

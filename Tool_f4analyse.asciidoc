@@ -13,5 +13,11 @@
 | costs | None
 | language | 
 | architecture | standalone
-| web-links | link:https://www.audiotranskription.de/f4-analyse[website] 
+| web-links | link:https://www.audiotranskription.de/f4-analyse[website], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

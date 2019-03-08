@@ -13,5 +13,11 @@
 | costs | None
 | language | 
 | architecture | package
-| web-links | link:[website] link:[repository] 
+| web-links | link:[website], link:[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

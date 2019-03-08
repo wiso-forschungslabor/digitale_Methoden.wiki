@@ -7,11 +7,17 @@
 | maintainer | Andreas Niekler, Arnim Bleier, Christian Kahmann, Lisa Posch, Gregor Wiedemann, Kenan Erdogan, Gerhard Heyer and Markus Strohmaier
 | current version | 0.96
 | last changed | 2018-03-05
-| programming lanuage(s) | Java Python R 
-| operating system(s)| browser docker 
+| programming lanuage(s) | Java, Python, R
+| operating system(s)| browser, docker
 | license | LGPL
 | costs | 0
-| language | german 
+| language | german
 | architecture | SaaS
-| web-links | link:https://ilcm.informatik.uni-leipzig.de/[website] link:https://hub.docker.com/r/ckahmann/ilcm_r/tags[repository-docker] 
+| web-links | link:https://ilcm.informatik.uni-leipzig.de/[website], link:https://hub.docker.com/r/ckahmann/ilcm_r/tags[repository-docker], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

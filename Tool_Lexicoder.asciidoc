@@ -7,11 +7,17 @@
 | maintainer | 
 | current version | None
 | last changed | None
-| programming lanuage(s) | Java 
+| programming lanuage(s) | Java
 | operating system(s)| 
 | license | Proprietary
 | costs | None
 | language | 
 | architecture | package
-| web-links | link:http://www.lexicoder.com/index.html[website] 
+| web-links | link:http://www.lexicoder.com/index.html[website], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

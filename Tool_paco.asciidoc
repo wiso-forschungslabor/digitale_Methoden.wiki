@@ -7,11 +7,17 @@
 | maintainer | Bob Evans
 | current version | None
 | last changed | None
-| programming lanuage(s) | Objective-C Java 
+| programming lanuage(s) | Objective-C, Java
 | operating system(s)| 
 | license | Apache-2.0
 | costs | None
 | language | 
 | architecture | framework
-| web-links | link:https://www.pacoapp.com/[website] link:https://github.com/google/paco[repository] 
+| web-links | link:https://www.pacoapp.com/[website], link:https://github.com/google/paco[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

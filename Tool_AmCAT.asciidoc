@@ -7,11 +7,17 @@
 | maintainer | Ju Yeong Kim
 | current version | None
 | last changed | None
-| programming lanuage(s) | Python 
+| programming lanuage(s) | Python
 | operating system(s)| 
 | license | AGPL-3.0
 | costs | 0
 | language | 
 | architecture | SaaS
-| web-links | link:http://vanatteveldt.com/amcat/[website-entwickler] link:https://github.com/amcat/amcat[repository] link:http://wiki.amcat.nl/3.4:AmCAT_Navigator_3[wiki] 
+| web-links | link:http://vanatteveldt.com/amcat/[website-entwickler], link:https://github.com/amcat/amcat[repository], link:http://wiki.amcat.nl/3.4:AmCAT_Navigator_3[wiki], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

@@ -7,11 +7,17 @@
 | maintainer | 
 | current version | None
 | last changed | None
-| programming lanuage(s) | Python 
+| programming lanuage(s) | Python
 | operating system(s)| 
 | license | LGPL
 | costs | 0
 | language | 
 | architecture | package
-| web-links | link:https://pypi.org/project/gensim/[website] link:[repository] 
+| web-links | link:https://pypi.org/project/gensim/[website], link:[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

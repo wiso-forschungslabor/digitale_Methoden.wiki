@@ -7,11 +7,17 @@
 | maintainer | Uri Wilensky
 | current version | None
 | last changed | None
-| programming lanuage(s) | Java Scala 
+| programming lanuage(s) | Java, Scala
 | operating system(s)| 
 | license | Unknown
 | costs | None
 | language | 
 | architecture | package
-| web-links | link:http://ccl.northwestern.edu/netlogo/[website] link:https://github.com/NetLogo/NetLogo[repository] 
+| web-links | link:http://ccl.northwestern.edu/netlogo/[website], link:https://github.com/NetLogo/NetLogo[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

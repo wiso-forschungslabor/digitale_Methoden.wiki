@@ -7,11 +7,17 @@
 | maintainer | Ericka Menchen-Trevino and Chris Karr
 | current version | None
 | last changed | None
-| programming lanuage(s) | Javascript 
+| programming lanuage(s) | Javascript
 | operating system(s)| 
 | license | GPL-3.0
 | costs | free
 | language | 
 | architecture | plugin
-| web-links | link:https://doi.org/10.5281/zenodo.1322782[website-doi] link:http://www.webhistorian.org[website] link:https://github.com/WebHistorian/community[repository] 
+| web-links | link:https://doi.org/10.5281/zenodo.1322782[website-doi], link:http://www.webhistorian.org[website], link:https://github.com/WebHistorian/community[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

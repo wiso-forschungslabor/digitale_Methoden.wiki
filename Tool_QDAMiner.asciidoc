@@ -13,5 +13,11 @@
 | costs | None
 | language | 
 | architecture | standalone
-| web-links | link:https://provalisresearch.com/products/qualitative-data-analysis-software/[website] 
+| web-links | link:https://provalisresearch.com/products/qualitative-data-analysis-software/[website], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

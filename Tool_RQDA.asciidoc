@@ -7,11 +7,17 @@
 | maintainer | Ronggui Huang
 | current version | None
 | last changed | None
-| programming lanuage(s) | R 
+| programming lanuage(s) | R
 | operating system(s)| 
 | license | BSD
 | costs | 
 | language | 
 | architecture | package
-| web-links | link:http://rqda.r-forge.r-project.org/[website] link:https://github.com/Ronggui/RQDA[repository] 
+| web-links | link:http://rqda.r-forge.r-project.org/[website], link:https://github.com/Ronggui/RQDA[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

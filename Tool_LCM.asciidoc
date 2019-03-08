@@ -7,11 +7,17 @@
 | maintainer | Gregor Wiedeman, Andreas Niekler
 | current version | None
 | last changed | None
-| programming lanuage(s) | Java R 
+| programming lanuage(s) | Java, R
 | operating system(s)| 
 | license | LGPL
 | costs | 0
 | language | 
 | architecture | framework
-| web-links | link:http://lcm.informatik.uni-leipzig.de/generic.html[website] 
+| web-links | link:http://lcm.informatik.uni-leipzig.de/generic.html[website], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

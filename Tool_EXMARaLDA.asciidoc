@@ -7,11 +7,17 @@
 | maintainer | 
 | current version | None
 | last changed | None
-| programming lanuage(s) | Java 
+| programming lanuage(s) | Java
 | operating system(s)| 
 | license | Unknown
 | costs | None
 | language | 
 | architecture | framework
-| web-links | link:[website] link:https://github.com/EXMARaLDA/exmaralda[repository] 
+| web-links | link:[website], link:https://github.com/EXMARaLDA/exmaralda[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

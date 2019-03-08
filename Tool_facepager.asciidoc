@@ -7,11 +7,17 @@
 | maintainer | Jakob Jünger
 | current version | None
 | last changed | None
-| programming lanuage(s) | Python 
+| programming lanuage(s) | Python
 | operating system(s)| 
 | license | MIT
 | costs | 0
 | language | 
 | architecture | package
-| web-links | link:https://github.com/strohne/Facepager[wiki] link:https://github.com/strohne/Facepager[repository] 
+| web-links | link:https://github.com/strohne/Facepager[wiki], link:https://github.com/strohne/Facepager[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

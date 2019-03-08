@@ -7,11 +7,17 @@
 | maintainer | 
 | current version | None
 | last changed | None
-| programming lanuage(s) | Java 
+| programming lanuage(s) | Java
 | operating system(s)| 
 | license | AGPL-3.0
 | costs | 
 | language | 
 | architecture | framework
-| web-links | link:https://rapidminer.com/[website] link:https://github.com/rapidminer/rapidminer-studio[repository] 
+| web-links | link:https://rapidminer.com/[website], link:https://github.com/rapidminer/rapidminer-studio[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

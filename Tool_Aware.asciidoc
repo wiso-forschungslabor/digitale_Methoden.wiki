@@ -7,11 +7,17 @@
 | maintainer | 
 | current version | None
 | last changed | None
-| programming lanuage(s) | Java 
+| programming lanuage(s) | Java
 | operating system(s)| 
 | license | Apache-2.0
 | costs | 0
 | language | 
 | architecture | framework
-| web-links | link:http://www.awareframework.com/[website] link:https://github.com/denzilferreira/aware-client[repository-android] link:https://github.com/tetujin/aware-client-ios[repository-iOS] link:https://github.com/tetujin/aware-client-osx[repository-OSX] link:https://github.com/denzilferreira/aware-server[repository-server] 
+| web-links | link:http://www.awareframework.com/[website], link:https://github.com/denzilferreira/aware-client[repository-android], link:https://github.com/tetujin/aware-client-ios[repository-iOS], link:https://github.com/tetujin/aware-client-osx[repository-OSX], link:https://github.com/denzilferreira/aware-server[repository-server], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

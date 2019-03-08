@@ -13,5 +13,11 @@
 | costs | 
 | language | 
 | architecture | standalone
-| web-links | link:https://www.qsrinternational.com/nvivo/who-uses-nvivo/academics[website] 
+| web-links | link:https://www.qsrinternational.com/nvivo/who-uses-nvivo/academics[website], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

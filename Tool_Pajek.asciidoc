@@ -13,5 +13,11 @@
 | costs | None
 | language | 
 | architecture | package
-| web-links | link:http://mrvar.fdv.uni-lj.si/pajek/[website] 
+| web-links | link:http://mrvar.fdv.uni-lj.si/pajek/[website], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

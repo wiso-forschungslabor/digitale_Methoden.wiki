@@ -7,11 +7,17 @@
 | maintainer | 
 | current version | None
 | last changed | None
-| programming lanuage(s) | R 
+| programming lanuage(s) | R
 | operating system(s)| 
 | license | None
 | costs | None
 | language | 
 | architecture | package
-| web-links | link:http://spades.predictiveecology.org/[website] link:[repository] 
+| web-links | link:http://spades.predictiveecology.org/[website], link:[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

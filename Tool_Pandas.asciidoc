@@ -7,11 +7,17 @@
 | maintainer | 
 | current version | None
 | last changed | None
-| programming lanuage(s) | Python 
+| programming lanuage(s) | Python
 | operating system(s)| 
 | license | BSD
 | costs | 0
 | language | 
 | architecture | package
-| web-links | link:http://pandas.pydata.org/[website] link:https://github.com/pandas-dev/pandas[repository] 
+| web-links | link:http://pandas.pydata.org/[website], link:https://github.com/pandas-dev/pandas[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

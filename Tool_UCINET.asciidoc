@@ -13,5 +13,11 @@
 | costs | None
 | language | 
 | architecture | package
-| web-links | link:https://sites.google.com/site/ucinetsoftware/home[website] 
+| web-links | link:https://sites.google.com/site/ucinetsoftware/home[website], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

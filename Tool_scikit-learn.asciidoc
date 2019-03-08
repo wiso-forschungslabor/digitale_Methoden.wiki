@@ -7,11 +7,17 @@
 | maintainer | Pedregosa, F. and Varoquaux, G. and Gramfort, A. and Michel, V. and Thirion, B. and Grisel, O. and Blondel, M. and Prettenhofer, P. and Weiss, R. and Dubourg, V. and Vanderplas, J. and Passos, A. and Cournapeau, D. and Brucher, M. and Perrot, M. and Duchesnay, E.
 | current version | None
 | last changed | None
-| programming lanuage(s) | Python 
+| programming lanuage(s) | Python
 | operating system(s)| 
 | license | BSD
 | costs | None
 | language | 
 | architecture | package
-| web-links | link:https://scikit-learn.org/stable/index.html[website] link:https://github.com/scikit-learn/scikit-learn[repository] 
+| web-links | link:https://scikit-learn.org/stable/index.html[website], link:https://github.com/scikit-learn/scikit-learn[repository], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

@@ -13,5 +13,11 @@
 | costs | 
 | language | 
 | architecture | standalone
-| web-links | link:https://sourceforge.net/projects/tamsys[website] 
+| web-links | link:https://sourceforge.net/projects/tamsys[website], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

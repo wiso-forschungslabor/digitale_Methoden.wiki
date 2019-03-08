@@ -13,5 +13,11 @@
 | costs | None
 | language | 
 | architecture | package
-| web-links | link:https://www.rrz.uni-hamburg.de/services/software/software-thematisch/statistik/stata.html[website-uhh] 
+| web-links | link:https://www.rrz.uni-hamburg.de/services/software/software-thematisch/statistik/stata.html[website-uhh], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===

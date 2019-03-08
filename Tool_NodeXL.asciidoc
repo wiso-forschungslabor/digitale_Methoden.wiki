@@ -13,5 +13,11 @@
 | costs | None
 | language | 
 | architecture | package
-| web-links | link:https://www.smrfoundation.org/nodexl/[website] 
+| web-links | link:https://www.smrfoundation.org/nodexl/[website], 
+|===
+
+.Features
+|===
+| supported methods | 
+| additional features | 
 |===
