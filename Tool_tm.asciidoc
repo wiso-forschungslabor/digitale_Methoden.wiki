@@ -2,7 +2,7 @@
 |===
 | name | tm
 | short description | 
-| software category | text mining/natuaral language processing(NLP)
+| software category | natuaral language processing(NLP)
 | developer | Ingo Feinerer, Kurt Hornik
 | maintainer | Ingo Feinerer, Kurt Hornik
 | current version | None

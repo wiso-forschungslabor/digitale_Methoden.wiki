@@ -2,7 +2,7 @@
 |===
 | name | Apache OpenNLP
 | short description | 'OpenNLP supports the most common NLP tasks, such as tokenization, sentence segmentation, part-of-speech tagging, named entity extraction, chunking, parsing, language detection and coreference resolution.'
-| software category | text mining/natuaral language processing(NLP)
+| software category | natuaral language processing(NLP)
 | developer | 
 | maintainer | 
 | current version | None

@@ -2,7 +2,7 @@
 |===
 | name | COSMOS
 | short description | COSMOS Open Data Analytics software
-| software category | tools for corpus linguistics
+| software category | tools for corpus linguistics/text mining/(semi-)automated text analysis
 | developer | 
 | maintainer | 
 | current version | None

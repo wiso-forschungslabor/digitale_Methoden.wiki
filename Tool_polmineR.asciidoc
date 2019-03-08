@@ -2,7 +2,7 @@
 |===
 | name | polmineR
 | short description | 
-| software category | text mining/natuaral language processing(NLP)
+| software category | natuaral language processing(NLP)
 | developer | Andreas Blätte
 | maintainer | Andreas Blätte
 | current version | None

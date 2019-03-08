@@ -2,7 +2,7 @@
 |===
 | name | GATE
 | short description | GATE - General Architecture for Text Engineering
-| software category | text mining/natuaral language processing(NLP)
+| software category | natuaral language processing(NLP)
 | developer | 
 | maintainer | 
 | current version | None

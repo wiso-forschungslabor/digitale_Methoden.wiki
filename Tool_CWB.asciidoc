@@ -2,7 +2,7 @@
 |===
 | name | CWB
 | short description | CWB, the IMS[Institut für Maschinelle Sprachverarbeitung Stuttgart] Open Corpus Workbench is 'a fast, powerful and extremely flexible corpus querying system.'
-| software category | tools for corpus linguistics
+| software category | tools for corpus linguistics/text mining/(semi-)automated text analysis
 | developer | Stefan Evert et al.
 | maintainer | Stefan Evert et al.
 | current version | None

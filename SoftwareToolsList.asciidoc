@@ -31,7 +31,7 @@ link:Tool_Scrapy[Scrapy] (link:https://scrapy.org/[website] link:https://github.
 link:Tool_RSelenium[RSelenium] (link:https://github.com/ropensci/RSelenium[repository] )::  <  | AGPL-3.0 | package | R | >
 
 
-== tools for corpus linguistics
+== tools for corpus linguistics/text mining/(semi-)automated text analysis
 _Integrated platforms for corpus analysis and processing._
 
 link:Tool_AmCAT[AmCAT] (link:http://vanatteveldt.com/amcat/[website-entwickler] link:https://github.com/amcat/amcat[repository] link:http://wiki.amcat.nl/3.4:AmCAT_Navigator_3[wiki] ):: 'The Amsterdam Content Analysis Toolkit (AmCAT) is an open source infrastructure that makes it easy to do large-scale automatic and manual content analysis (text analysis) for the social sciences and humanities.' <  | AGPL-3.0 | SaaS | Python | >
@@ -67,7 +67,7 @@ link:Tool_RQDA[RQDA] (link:http://rqda.r-forge.r-project.org/[website] link:http
 link:Tool_TAMS[TAMS] (link:https://sourceforge.net/projects/tamsys[website] ):: 'Text Analysis Markup System (TAMS) is both a system of marking documents for qualitative analysis and a series of tools for mining information based on that syntax.' <  | GPL-2.0 | standalone |  | >
 
 
-== text mining/natuaral language processing(NLP)
+== natuaral language processing(NLP)
 __
 
 link:Tool_ApacheOpenNLP[Apache OpenNLP] (link:https://opennlp.apache.org/[website] link:[repository] ):: 'OpenNLP supports the most common NLP tasks, such as tokenization, sentence segmentation, part-of-speech tagging, named entity extraction, chunking, parsing, language detection and coreference resolution.' <  | Apache-2.0 | package | Java | >
