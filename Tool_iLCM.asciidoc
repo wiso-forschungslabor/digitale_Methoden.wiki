@@ -18,6 +18,6 @@
 
 .features
 |===
-| supported methods | link:MethodsList#text-preprocessing[<text preprocessing>] link:MethodsList#part-of-speech(POS)-tagging[<part-of-speech(POS)-tagging>] link:MethodsList#syntactic-parsing[<syntactic parsing>] link:MethodsList#context-volatility[<context volatility>] link:MethodsList#co-occurence-analysis[<co-occurence analysis>] link:MethodsList#word-frequencies/dictionary-analysis[<word frequencies/dictionary analysis>] link:MethodsList#latent-dirichlet-allocation[<latent dirichlet allocation>] 
+| supported methods | link:MethodsList#text-preprocessing[<text preprocessing>] link:MethodsList#part-of-speechPOS-tagging[<part-of-speech(POS)-tagging>] link:MethodsList#syntactic-parsing[<syntactic parsing>] link:MethodsList#context-volatility[<context volatility>] link:MethodsList#co-occurence-analysis[<co-occurence analysis>] link:MethodsList#word-frequencies/dictionary-analysis[<word frequencies/dictionary analysis>] link:MethodsList#latent-dirichlet-allocation[<latent dirichlet allocation>] 
 | additional features | 
 |===
