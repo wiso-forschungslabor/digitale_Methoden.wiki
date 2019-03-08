@@ -1,15 +1,17 @@
-.Basisdaten
+﻿.Basisdaten
 |===
-| Name | GATE
-| Kurzbeschreibung | GATE - General Architecture for Text Engineering
-| Entwickler | 
-| Maintainer | 
-| Aktuelle Version | #version
-| Letzte Änderung | #lastrelease
-| Programmiersprachen | Java 
-| Betriebssystem | #os
-| Lizenz | LGPL
-| Sprache | #language
-| Architektur | package
-| Links | link:https://gate.ac.uk/overview.html[website] link:https://github.com/GateNLP/gate-core[repository] 
+| name | GATE
+| short description | GATE - General Architecture for Text Engineering
+| software category | text mining/natuaral language processing(NLP)
+| developer | 
+| maintainer | 
+| current version | None
+| last changed | None
+| programming lanuage(s) | Java 
+| operating system(s)| 
+| license | LGPL
+| costs | 0
+| language | 
+| architecture | package
+| web-links | link:https://gate.ac.uk/overview.html[website] link:https://github.com/GateNLP/gate-core[repository] 
 |===

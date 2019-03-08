@@ -1,15 +1,17 @@
-.Basisdaten
+﻿.Basisdaten
 |===
-| Name | Scrapy
-| Kurzbeschreibung | 
-| Entwickler | 
-| Maintainer | 
-| Aktuelle Version | #version
-| Letzte Änderung | #lastrelease
-| Programmiersprachen | Python 
-| Betriebssystem | #os
-| Lizenz | BSD
-| Sprache | #language
-| Architektur | package
-| Links | link:https://scrapy.org/[website] link:https://github.com/scrapy/scrapy[repository] 
+| name | Scrapy
+| short description | 
+| software category | scraping
+| developer | 
+| maintainer | 
+| current version | None
+| last changed | None
+| programming lanuage(s) | Python 
+| operating system(s)| 
+| license | BSD
+| costs | 0
+| language | 
+| architecture | package
+| web-links | link:https://scrapy.org/[website] link:https://github.com/scrapy/scrapy[repository] 
 |===

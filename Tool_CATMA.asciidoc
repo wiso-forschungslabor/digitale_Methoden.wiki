@@ -1,15 +1,17 @@
-.Basisdaten
+﻿.Basisdaten
 |===
-| Name | CATMA
-| Kurzbeschreibung | 'CATMA (Computer Assisted Text Markup and Analysis) is a practical and intuitive tool for text researchers. In CATMA users can combine the hermeneutic, ‘undogmatic’ and the digital, taxonomy based approach to text and corpora—as a single researcher, or in real-time collaboration with other team members.'
-| Entwickler | 
-| Maintainer | 
-| Aktuelle Version | #version
-| Letzte Änderung | #lastrelease
-| Programmiersprachen | Python 
-| Betriebssystem | #os
-| Lizenz | Apache-2.0
-| Sprache | #language
-| Architektur | package
-| Links | link:http://catma.de/[website] link:https://www.slm.uni-hamburg.de/germanistik/forschung/forschungsprojekte/catma.html[website-uhh] link:https://github.com/mpetris/catma[repository] 
+| name | CATMA
+| short description | 'CATMA (Computer Assisted Text Markup and Analysis) is a practical and intuitive tool for text researchers. In CATMA users can combine the hermeneutic, ‘undogmatic’ and the digital, taxonomy based approach to text and corpora—as a single researcher, or in real-time collaboration with other team members.'
+| software category | collaborative annotation
+| developer | 
+| maintainer | 
+| current version | None
+| last changed | None
+| programming lanuage(s) | Python 
+| operating system(s)| 
+| license | Apache-2.0
+| costs | None
+| language | 
+| architecture | package
+| web-links | link:http://catma.de/[website] link:https://www.slm.uni-hamburg.de/germanistik/forschung/forschungsprojekte/catma.html[website-uhh] link:https://github.com/mpetris/catma[repository] 
 |===

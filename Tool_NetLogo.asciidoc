@@ -1,15 +1,17 @@
-.Basisdaten
+﻿.Basisdaten
 |===
-| Name | NetLogo
-| Kurzbeschreibung | 'NetLogo is a multi-agent programmable modeling environment. It is used by many tens of thousands of students, teachers and researchers worldwide. It also powers HubNet participatory simulations.'
-| Entwickler | Uri Wilensky
-| Maintainer | Uri Wilensky
-| Aktuelle Version | #version
-| Letzte Änderung | #lastrelease
-| Programmiersprachen | Java Scala 
-| Betriebssystem | #os
-| Lizenz | Unknown
-| Sprache | #language
-| Architektur | package
-| Links | link:http://ccl.northwestern.edu/netlogo/[website] link:https://github.com/NetLogo/NetLogo[repository] 
+| name | NetLogo
+| short description | 'NetLogo is a multi-agent programmable modeling environment. It is used by many tens of thousands of students, teachers and researchers worldwide. It also powers HubNet participatory simulations.'
+| software category | agent-based modeling
+| developer | Uri Wilensky
+| maintainer | Uri Wilensky
+| current version | None
+| last changed | None
+| programming lanuage(s) | Java Scala 
+| operating system(s)| 
+| license | Unknown
+| costs | None
+| language | 
+| architecture | package
+| web-links | link:http://ccl.northwestern.edu/netlogo/[website] link:https://github.com/NetLogo/NetLogo[repository] 
 |===

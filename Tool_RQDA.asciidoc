@@ -1,15 +1,17 @@
-.Basisdaten
+﻿.Basisdaten
 |===
-| Name | RQDA
-| Kurzbeschreibung | 'It includes a number of standard Computer-Aided Qualitative Data Analysis features. In addition it seamlessly integrates with R, which means that a) statistical analysis on the coding is possible, and b) functions for data manipulation and analysis can be easily extended by writing R functions. To some extent, RQDA and R make an integrated platform for both quantitative and qualitative data analysis.'
-| Entwickler | Ronggui Huang
-| Maintainer | Ronggui Huang
-| Aktuelle Version | #version
-| Letzte Änderung | #lastrelease
-| Programmiersprachen | R 
-| Betriebssystem | #os
-| Lizenz | BSD
-| Sprache | #language
-| Architektur | package
-| Links | link:http://rqda.r-forge.r-project.org/[website] link:https://github.com/Ronggui/RQDA[repository] 
+| name | RQDA
+| short description | 'It includes a number of standard Computer-Aided Qualitative Data Analysis features. In addition it seamlessly integrates with R, which means that a) statistical analysis on the coding is possible, and b) functions for data manipulation and analysis can be easily extended by writing R functions. To some extent, RQDA and R make an integrated platform for both quantitative and qualitative data analysis.'
+| software category | computer assisted/aided qualitative data analysis software (CAQDAS)
+| developer | Ronggui Huang
+| maintainer | Ronggui Huang
+| current version | None
+| last changed | None
+| programming lanuage(s) | R 
+| operating system(s)| 
+| license | BSD
+| costs | 
+| language | 
+| architecture | package
+| web-links | link:http://rqda.r-forge.r-project.org/[website] link:https://github.com/Ronggui/RQDA[repository] 
 |===

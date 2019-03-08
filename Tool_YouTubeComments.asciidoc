@@ -1,15 +1,17 @@
-.Basisdaten
+﻿.Basisdaten
 |===
-| Name | YouTubeComments
-| Kurzbeschreibung | 'This repository contains an R script as well as an interactive Jupyter notebook to demonstrate how to automatically collect, format, and explore YouTube comments, including the emojis they contain. The script and notebook showcase the following steps: Getting access to the YouTube API Extracting comments for a video Formatting the comments & extracting emojis Basic sentiment analysis for text & emojis' link:https://github.com/JuKo007/YouTubeComments[Retrieved 07.03.2019]
-| Entwickler | Kohne, J., Breuer, J., & Mohseni, M. R.
-| Maintainer | Kohne, J., Breuer, J., & Mohseni, M. R.
-| Aktuelle Version | #version
-| Letzte Änderung | #lastrelease
-| Programmiersprachen | R 
-| Betriebssystem | #os
-| Lizenz | Unknown
-| Sprache | #language
-| Architektur | package
-| Links | link:https://osf.io/hqsxe/[website] link:https://github.com/JuKo007/YouTubeComments[repository] 
+| name | YouTubeComments
+| short description | 'This repository contains an R script as well as an interactive Jupyter notebook to demonstrate how to automatically collect, format, and explore YouTube comments, including the emojis they contain. The script and notebook showcase the following steps: Getting access to the YouTube API Extracting comments for a video Formatting the comments & extracting emojis Basic sentiment analysis for text & emojis' link:https://github.com/JuKo007/YouTubeComments[Retrieved 07.03.2019]
+| software category | scraping
+| developer | Kohne, J., Breuer, J., & Mohseni, M. R.
+| maintainer | Kohne, J., Breuer, J., & Mohseni, M. R.
+| current version | None
+| last changed | None
+| programming lanuage(s) | R 
+| operating system(s)| 
+| license | Unknown
+| costs | 0
+| language | 
+| architecture | package
+| web-links | link:https://osf.io/hqsxe/[website] link:https://github.com/JuKo007/YouTubeComments[repository] 
 |===

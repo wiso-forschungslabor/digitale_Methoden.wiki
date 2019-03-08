@@ -1,15 +1,17 @@
-.Basisdaten
+﻿.Basisdaten
 |===
-| Name | COSMOS
-| Kurzbeschreibung | COSMOS Open Data Analytics software
-| Entwickler | 
-| Maintainer | 
-| Aktuelle Version | #version
-| Letzte Änderung | #lastrelease
-| Programmiersprachen | 
-| Betriebssystem | #os
-| Lizenz | Proprietary
-| Sprache | #language
-| Architektur | standalone
-| Links | link:http://socialdatalab.net/COSMOS[website] 
+| name | COSMOS
+| short description | COSMOS Open Data Analytics software
+| software category | tools for corpus linguistics
+| developer | 
+| maintainer | 
+| current version | None
+| last changed | None
+| programming lanuage(s) | 
+| operating system(s)| 
+| license | Proprietary
+| costs | 0
+| language | 
+| architecture | standalone
+| web-links | link:http://socialdatalab.net/COSMOS[website] 
 |===

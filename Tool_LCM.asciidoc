@@ -1,15 +1,17 @@
-.Basisdaten
+﻿.Basisdaten
 |===
-| Name | LCM
-| Kurzbeschreibung | Leipzig Corpus Miner a decentralized SaaS application for the analysis of very large amounts of news texts 
-| Entwickler | Gregor Wiedeman, Andreas Niekler
-| Maintainer | 
-| Aktuelle Version | #version
-| Letzte Änderung | #lastrelease
-| Programmiersprachen | Java R 
-| Betriebssystem | #os
-| Lizenz | LGPL
-| Sprache | #language
-| Architektur | framework
-| Links | link:http://lcm.informatik.uni-leipzig.de/generic.html[website] 
+| name | LCM
+| short description | Leipzig Corpus Miner a decentralized SaaS application for the analysis of very large amounts of news texts 
+| software category | tools for corpus linguistics
+| developer | Gregor Wiedeman, Andreas Niekler
+| maintainer | Gregor Wiedeman, Andreas Niekler
+| current version | None
+| last changed | None
+| programming lanuage(s) | Java R 
+| operating system(s)| 
+| license | LGPL
+| costs | 0
+| language | 
+| architecture | framework
+| web-links | link:http://lcm.informatik.uni-leipzig.de/generic.html[website] 
 |===

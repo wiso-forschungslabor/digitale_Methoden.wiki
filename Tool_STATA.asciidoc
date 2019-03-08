@@ -1,15 +1,17 @@
-.Basisdaten
+﻿.Basisdaten
 |===
-| Name | STATA
-| Kurzbeschreibung | 
-| Entwickler | 
-| Maintainer | 
-| Aktuelle Version | #version
-| Letzte Änderung | #lastrelease
-| Programmiersprachen | 
-| Betriebssystem | #os
-| Lizenz | Proprietary
-| Sprache | #language
-| Architektur | package
-| Links | link:https://www.rrz.uni-hamburg.de/services/software/software-thematisch/statistik/stata.html[website-uhh] 
+| name | STATA
+| short description | 
+| software category | statistical software
+| developer | 
+| maintainer | 
+| current version | None
+| last changed | None
+| programming lanuage(s) | 
+| operating system(s)| 
+| license | Proprietary
+| costs | None
+| language | 
+| architecture | package
+| web-links | link:https://www.rrz.uni-hamburg.de/services/software/software-thematisch/statistik/stata.html[website-uhh] 
 |===

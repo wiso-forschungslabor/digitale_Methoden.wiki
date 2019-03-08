@@ -1,15 +1,17 @@
-.Basisdaten
+﻿.Basisdaten
 |===
-| Name | dataverse
-| Kurzbeschreibung | 
-| Entwickler | 
-| Maintainer | 
-| Aktuelle Version | #version
-| Letzte Änderung | #lastrelease
-| Programmiersprachen | Java 
-| Betriebssystem | #os
-| Lizenz | Apache-2.0
-| Sprache | #language
-| Architektur | framework
-| Links | link:http://dataverse.org/[website] link:https://github.com/IQSS/dataverse[repository] 
+| name | dataverse
+| short description | 
+| software category | research data archiving
+| developer | 
+| maintainer | 
+| current version | None
+| last changed | None
+| programming lanuage(s) | Java 
+| operating system(s)| 
+| license | Apache-2.0
+| costs | None
+| language | 
+| architecture | framework
+| web-links | link:http://dataverse.org/[website] link:https://github.com/IQSS/dataverse[repository] 
 |===

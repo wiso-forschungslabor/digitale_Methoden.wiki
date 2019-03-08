@@ -1,15 +1,17 @@
-.Basisdaten
+﻿.Basisdaten
 |===
-| Name | Quirkos
-| Kurzbeschreibung | 
-| Entwickler | 
-| Maintainer | 
-| Aktuelle Version | #version
-| Letzte Änderung | #lastrelease
-| Programmiersprachen | 
-| Betriebssystem | #os
-| Lizenz | Proprietary
-| Sprache | #language
-| Architektur | standalone
-| Links | link:https://www.quirkos.com/[website] link:[repository] 
+| name | Quirkos
+| short description | 
+| software category | computer assisted/aided qualitative data analysis software (CAQDAS)
+| developer | 
+| maintainer | 
+| current version | None
+| last changed | None
+| programming lanuage(s) | 
+| operating system(s)| 
+| license | Proprietary
+| costs | None
+| language | 
+| architecture | standalone
+| web-links | link:https://www.quirkos.com/[website] link:[repository] 
 |===

@@ -1,15 +1,17 @@
-.Basisdaten
+﻿.Basisdaten
 |===
-| Name | CWB
-| Kurzbeschreibung | CWB, the IMS[Institut für Maschinelle Sprachverarbeitung Stuttgart] Open Corpus Workbench is 'a fast, powerful and extremely flexible corpus querying system.'
-| Entwickler | Stefan Evert et al.
-| Maintainer | Stefan Evert et al.
-| Aktuelle Version | #version
-| Letzte Änderung | #lastrelease
-| Programmiersprachen | C 
-| Betriebssystem | #os
-| Lizenz | GPL-3.0
-| Sprache | #language
-| Architektur | framework
-| Links | link:http://cwb.sourceforge.net/index.php[website] link:http://svn.code.sf.net/p/cwb/code/cwb/trunk[repository-cwb] link:http://svn.code.sf.net/p/cwb/code/gui/cqpweb/trunk[repository-cqpweb] 
+| name | CWB
+| short description | CWB, the IMS[Institut für Maschinelle Sprachverarbeitung Stuttgart] Open Corpus Workbench is 'a fast, powerful and extremely flexible corpus querying system.'
+| software category | tools for corpus linguistics
+| developer | Stefan Evert et al.
+| maintainer | Stefan Evert et al.
+| current version | None
+| last changed | None
+| programming lanuage(s) | C 
+| operating system(s)| 
+| license | GPL-3.0
+| costs | 0
+| language | 
+| architecture | framework
+| web-links | link:http://cwb.sourceforge.net/index.php[website] link:http://svn.code.sf.net/p/cwb/code/cwb/trunk[repository-cwb] link:http://svn.code.sf.net/p/cwb/code/gui/cqpweb/trunk[repository-cqpweb] 
 |===

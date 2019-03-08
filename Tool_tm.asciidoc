@@ -1,15 +1,17 @@
-.Basisdaten
+﻿.Basisdaten
 |===
-| Name | tm
-| Kurzbeschreibung | 
-| Entwickler | Ingo Feinerer, Kurt Hornik
-| Maintainer | Ingo Feinerer, Kurt Hornik
-| Aktuelle Version | #version
-| Letzte Änderung | #lastrelease
-| Programmiersprachen | R 
-| Betriebssystem | #os
-| Lizenz | GPL-3.0
-| Sprache | #language
-| Architektur | package
-| Links | link:http://tm.r-forge.r-project.org/[website] link:https://cran.r-project.org/package=tm[website-cran] link:[repository] 
+| name | tm
+| short description | 
+| software category | text mining/natuaral language processing(NLP)
+| developer | Ingo Feinerer, Kurt Hornik
+| maintainer | Ingo Feinerer, Kurt Hornik
+| current version | None
+| last changed | None
+| programming lanuage(s) | R 
+| operating system(s)| 
+| license | GPL-3.0
+| costs | 0
+| language | 
+| architecture | package
+| web-links | link:http://tm.r-forge.r-project.org/[website] link:https://cran.r-project.org/package=tm[website-cran] link:[repository] 
 |===

@@ -1,15 +1,17 @@
-.Basisdaten
+﻿.Basisdaten
 |===
-| Name | SearchGazer
-| Kurzbeschreibung | SearchGazer: Webcam Eye Tracking for Remote Studies of Web Search
-| Entwickler | Alexandra Papoutsaki and James Laskey and Jeff Huang
-| Maintainer | Alexandra Papoutsaki and James Laskey and Jeff Huang
-| Aktuelle Version | #version
-| Letzte Änderung | #lastrelease
-| Programmiersprachen | Javascript 
-| Betriebssystem | #os
-| Lizenz | MIT
-| Sprache | #language
-| Architektur | package
-| Links | link:https://nodegame.org/[website] link:https://github.com/nodeGame[repository] 
+| name | SearchGazer
+| short description | SearchGazer: Webcam Eye Tracking for Remote Studies of Web Search
+| software category | (remote) eye tracking
+| developer | Alexandra Papoutsaki and James Laskey and Jeff Huang
+| maintainer | Alexandra Papoutsaki and James Laskey and Jeff Huang
+| current version | None
+| last changed | None
+| programming lanuage(s) | Javascript 
+| operating system(s)| 
+| license | MIT
+| costs | 0
+| language | 
+| architecture | package
+| web-links | link:https://nodegame.org/[website] link:https://github.com/nodeGame[repository] 
 |===

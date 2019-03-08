@@ -1,15 +1,17 @@
-.Basisdaten
+﻿.Basisdaten
 |===
-| Name | WebAnno
-| Kurzbeschreibung | WebAnno is a multi-user tool supporting different roles such as annotator, curator, and project manager. The progress and quality of annotation projects can be monitored and measuered in terms of inter-annotator agreement. Multiple annotation projects can be conducted in parallel.
-| Entwickler | 
-| Maintainer | 
-| Aktuelle Version | #version
-| Letzte Änderung | #lastrelease
-| Programmiersprachen | Python 
-| Betriebssystem | #os
-| Lizenz | Apache-2.0
-| Sprache | #language
-| Architektur | package
-| Links | link:https://webanno.github.io/webanno/[website] link:https://github.com/webanno/webanno[repository] 
+| name | WebAnno
+| short description | WebAnno is a multi-user tool supporting different roles such as annotator, curator, and project manager. The progress and quality of annotation projects can be monitored and measuered in terms of inter-annotator agreement. Multiple annotation projects can be conducted in parallel.
+| software category | collaborative annotation
+| developer | 
+| maintainer | 
+| current version | None
+| last changed | None
+| programming lanuage(s) | Python 
+| operating system(s)| 
+| license | Apache-2.0
+| costs | None
+| language | 
+| architecture | package
+| web-links | link:https://webanno.github.io/webanno/[website] link:https://github.com/webanno/webanno[repository] 
 |===

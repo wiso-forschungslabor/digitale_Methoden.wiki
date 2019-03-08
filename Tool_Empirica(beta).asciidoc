@@ -1,15 +1,17 @@
-.Basisdaten
+﻿.Basisdaten
 |===
-| Name | Empirica(beta)
-| Kurzbeschreibung | 'Open source project to tackle the problem of long development cycles required to produce software to conduct multi-participant and real-time human experiments online.' link:https://github.com/empiricaly/meteor-empirica-core[Retrieved: 07.03.2019]
-| Entwickler | Nicolas Paton, & Abdullah Almaatouq
-| Maintainer | Nicolas Paton, & Abdullah Almaatouq
-| Aktuelle Version | #version
-| Letzte Änderung | #lastrelease
-| Programmiersprachen | Javascript 
-| Betriebssystem | #os
-| Lizenz | MIT
-| Sprache | #language
-| Architektur | package
-| Links | link:https://empirica.ly/[website] link:https://github.com/empiricaly/meteor-empirica-core[repository] 
+| name | Empirica(beta)
+| short description | 'Open source project to tackle the problem of long development cycles required to produce software to conduct multi-participant and real-time human experiments online.' link:https://github.com/empiricaly/meteor-empirica-core[Retrieved: 07.03.2019]
+| software category | online experiments
+| developer | Nicolas Paton, & Abdullah Almaatouq
+| maintainer | Nicolas Paton, & Abdullah Almaatouq
+| current version | None
+| last changed | None
+| programming lanuage(s) | Javascript 
+| operating system(s)| 
+| license | MIT
+| costs | 0
+| language | 
+| architecture | package
+| web-links | link:https://empirica.ly/[website] link:https://github.com/empiricaly/meteor-empirica-core[repository] 
 |===

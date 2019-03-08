@@ -1,15 +1,17 @@
-.Basisdaten
+﻿.Basisdaten
 |===
-| Name | RSelenium
-| Kurzbeschreibung | 
-| Entwickler | John Harrison
-| Maintainer | Ju Yeong Kim
-| Aktuelle Version | #version
-| Letzte Änderung | #lastrelease
-| Programmiersprachen | R 
-| Betriebssystem | #os
-| Lizenz | AGPL-3.0
-| Sprache | #language
-| Architektur | package
-| Links | link:https://github.com/ropensci/RSelenium[repository] 
+| name | RSelenium
+| short description | 
+| software category | scraping
+| developer | John Harrison
+| maintainer | Ju Yeong Kim
+| current version | None
+| last changed | None
+| programming lanuage(s) | R 
+| operating system(s)| 
+| license | AGPL-3.0
+| costs | 0
+| language | 
+| architecture | package
+| web-links | link:https://github.com/ropensci/RSelenium[repository] 
 |===

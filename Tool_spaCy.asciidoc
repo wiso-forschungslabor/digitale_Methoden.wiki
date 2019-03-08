@@ -1,15 +1,17 @@
-.Basisdaten
+﻿.Basisdaten
 |===
-| Name | spaCy
-| Kurzbeschreibung | spaCy 'excels at large-scale information extraction tasks. It's written from the ground up in carefully memory-managed Cython. Independent research has confirmed that spaCy is the fastest in the world. If your application needs to process entire web dumps, spaCy is the library you want to be using.'
-| Entwickler | 
-| Maintainer | 
-| Aktuelle Version | #version
-| Letzte Änderung | #lastrelease
-| Programmiersprachen | Cython 
-| Betriebssystem | #os
-| Lizenz | MIT
-| Sprache | #language
-| Architektur | package
-| Links | link:https://spacy.io/[website] link:https://github.com/explosion/spaCy[repository] 
+| name | spaCy
+| short description | spaCy 'excels at large-scale information extraction tasks. It's written from the ground up in carefully memory-managed Cython. Independent research has confirmed that spaCy is the fastest in the world. If your application needs to process entire web dumps, spaCy is the library you want to be using.'
+| software category | text mining/natuaral language processing(NLP)
+| developer | 
+| maintainer | 
+| current version | None
+| last changed | None
+| programming lanuage(s) | Cython 
+| operating system(s)| 
+| license | MIT
+| costs | 0
+| language | 
+| architecture | package
+| web-links | link:https://spacy.io/[website] link:https://github.com/explosion/spaCy[repository] 
 |===

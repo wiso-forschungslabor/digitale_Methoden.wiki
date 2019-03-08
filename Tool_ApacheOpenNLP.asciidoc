@@ -1,15 +1,17 @@
-.Basisdaten
+﻿.Basisdaten
 |===
-| Name | Apache OpenNLP
-| Kurzbeschreibung | 'OpenNLP supports the most common NLP tasks, such as tokenization, sentence segmentation, part-of-speech tagging, named entity extraction, chunking, parsing, language detection and coreference resolution.'
-| Entwickler | 
-| Maintainer | 
-| Aktuelle Version | #version
-| Letzte Änderung | #lastrelease
-| Programmiersprachen | Java 
-| Betriebssystem | #os
-| Lizenz | Apache-2.0
-| Sprache | #language
-| Architektur | package
-| Links | link:https://opennlp.apache.org/[website] link:[repository] 
+| name | Apache OpenNLP
+| short description | 'OpenNLP supports the most common NLP tasks, such as tokenization, sentence segmentation, part-of-speech tagging, named entity extraction, chunking, parsing, language detection and coreference resolution.'
+| software category | text mining/natuaral language processing(NLP)
+| developer | 
+| maintainer | 
+| current version | None
+| last changed | None
+| programming lanuage(s) | Java 
+| operating system(s)| 
+| license | Apache-2.0
+| costs | 0
+| language | 
+| architecture | package
+| web-links | link:https://opennlp.apache.org/[website] link:[repository] 
 |===

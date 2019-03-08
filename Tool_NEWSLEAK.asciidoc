@@ -1,15 +1,17 @@
-.Basisdaten
+﻿.Basisdaten
 |===
-| Name | NEW/S/LEAK
-| Kurzbeschreibung | 'DocumentCloud is a platform founded on the belief that if journalists were more open about their sourcing, the public would be more inclined to trust their reporting. The platform is a tool to help journalists share, analyze, annotate and, ultimately, publish source documents to the open web.' link:https://www.documentcloud.org/about[Source, visited: 04.03.2019]
-| Entwickler | Gregor Wiedemann and Seid Muhie Yimam and Chris Biemann
-| Maintainer | Gregor Wiedemann and Seid Muhie Yimam and Chris Biemann
-| Aktuelle Version | #version
-| Letzte Änderung | #lastrelease
-| Programmiersprachen | Ruby 
-| Betriebssystem | #os
-| Lizenz | AGPL-3.0
-| Sprache | #language
-| Architektur | standalone
-| Links | link:https://www.documentcloud.org/[website] link:https://github.com/documentcloud/documentcloud[repository] 
+| name | NEW/S/LEAK
+| short description | 'DocumentCloud is a platform founded on the belief that if journalists were more open about their sourcing, the public would be more inclined to trust their reporting. The platform is a tool to help journalists share, analyze, annotate and, ultimately, publish source documents to the open web.' link:https://www.documentcloud.org/about[Source, visited: 04.03.2019]
+| software category | investigative journalism
+| developer | Gregor Wiedemann and Seid Muhie Yimam and Chris Biemann
+| maintainer | Gregor Wiedemann and Seid Muhie Yimam and Chris Biemann
+| current version | None
+| last changed | None
+| programming lanuage(s) | Ruby 
+| operating system(s)| 
+| license | AGPL-3.0
+| costs | None
+| language | 
+| architecture | standalone
+| web-links | link:https://www.documentcloud.org/[website] link:https://github.com/documentcloud/documentcloud[repository] 
 |===

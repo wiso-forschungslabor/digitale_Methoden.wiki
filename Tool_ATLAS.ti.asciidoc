@@ -1,15 +1,17 @@
-.Basisdaten
+﻿.Basisdaten
 |===
-| Name | ATLAS.ti
-| Kurzbeschreibung | 
-| Entwickler | 
-| Maintainer | 
-| Aktuelle Version | #version
-| Letzte Änderung | #lastrelease
-| Programmiersprachen | 
-| Betriebssystem | #os
-| Lizenz | Proprietary
-| Sprache | #language
-| Architektur | standalone
-| Links | link:https://atlasti.com/de/produkt/what-is-atlas-ti/[website] 
+| name | ATLAS.ti
+| short description | 
+| software category | computer assisted/aided qualitative data analysis software (CAQDAS)
+| developer | 
+| maintainer | 
+| current version | None
+| last changed | None
+| programming lanuage(s) | 
+| operating system(s)| 
+| license | Proprietary
+| costs | 600€/1 User/Perpetual
+| language | 
+| architecture | standalone
+| web-links | link:https://atlasti.com/de/produkt/what-is-atlas-ti/[website] 
 |===

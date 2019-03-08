@@ -1,15 +1,17 @@
-.Basisdaten
+﻿.Basisdaten
 |===
-| Name | tesseract
-| Kurzbeschreibung | 'Tesseract is an open source text recognizer (OCR) Engine, available under the Apache 2.0 license. It can be used directly, or (for programmers) using an API to extract printed text from images. It supports a wide variety of languages.'
-| Entwickler | Google, HP Inc.
-| Maintainer | Ray Smith u. a. 
-| Aktuelle Version | #version
-| Letzte Änderung | #lastrelease
-| Programmiersprachen | Python 
-| Betriebssystem | #os
-| Lizenz | Apache-2.0
-| Sprache | #language
-| Architektur | package
-| Links | link:https://github.com/tesseract-ocr/tesseract[repository] 
+| name | tesseract
+| short description | 'Tesseract is an open source text recognizer (OCR) Engine, available under the Apache 2.0 license. It can be used directly, or (for programmers) using an API to extract printed text from images. It supports a wide variety of languages.'
+| software category | optical character recognition (OCR)
+| developer | Google, HP Inc.
+| maintainer | Ray Smith u. a. 
+| current version | None
+| last changed | None
+| programming lanuage(s) | Python 
+| operating system(s)| 
+| license | Apache-2.0
+| costs | None
+| language | 
+| architecture | package
+| web-links | link:https://github.com/tesseract-ocr/tesseract[repository] 
 |===

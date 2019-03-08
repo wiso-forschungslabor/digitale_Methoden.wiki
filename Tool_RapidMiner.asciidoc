@@ -1,15 +1,17 @@
-.Basisdaten
+﻿.Basisdaten
 |===
-| Name | RapidMiner
-| Kurzbeschreibung | 
-| Entwickler | 
-| Maintainer | 
-| Aktuelle Version | #version
-| Letzte Änderung | #lastrelease
-| Programmiersprachen | Java 
-| Betriebssystem | #os
-| Lizenz | AGPL-3.0
-| Sprache | #language
-| Architektur | framework
-| Links | link:https://rapidminer.com/[website] link:https://github.com/rapidminer/rapidminer-studio[repository] 
+| name | RapidMiner
+| short description | 
+| software category | text mining/natuaral language processing(NLP)
+| developer | 
+| maintainer | 
+| current version | None
+| last changed | None
+| programming lanuage(s) | Java 
+| operating system(s)| 
+| license | AGPL-3.0
+| costs | 
+| language | 
+| architecture | framework
+| web-links | link:https://rapidminer.com/[website] link:https://github.com/rapidminer/rapidminer-studio[repository] 
 |===
