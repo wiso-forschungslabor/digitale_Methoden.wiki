@@ -1,0 +1,23 @@
+﻿.general data
+|===
+| name | Web Historian(CE)
+| short description | Chrome browser extension designed to integrate web browsing history data collection into research projects collecting other types of data from participants (e.g. surveys, in-depth interviews, experiments). It uses client-side D3 visualizations to inform participants about the data being collected during the informed consent process. It allows participants to delete specific browsing data or opt-out of browsing data collection. It directs participants to an online survey once they have reviewed their data and made a choice of whether to participate. It has been used with Qualtrics surveys, but any survey that accepts data from a URL will work. It works with the open source Passive Data Kit (PDK) as the backend for data collection. To successfully upload, you need to fill in the address of your PDK server in the js/app/config.js file.
+| software category | user-consented tracking
+| developer | Ericka Menchen-Trevino and Chris Karr
+| maintainer | Ericka Menchen-Trevino and Chris Karr
+| current version | e06b3e174f9668f5c62f30a9bedde223023e0bca
+| last changed | 2019-02-18
+| programming lanuage(s) | Javascript
+| operating system(s)| browser
+| license | GPL-3.0
+| costs | 0
+| language | english
+| architecture | plugin
+| web-links | link:https://doi.org/10.5281/zenodo.1322782[website-doi], link:http://www.webhistorian.org[website], link:https://github.com/WebHistorian/community[repository], 
+|===
+
+.features
+|===
+| supported methods | link:MethodsList#ecological-momentary-assessments-EMA-Experience-Sampling-Method-ESM[<ecological momentary assessments (EMA)/Experience Sampling Method (ESM)>] 
+| additional features | 
+|===

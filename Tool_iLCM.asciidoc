@@ -6,7 +6,7 @@
 | developer |  Andreas Niekler, Arnim Bleier, Christian Kahmann, Lisa Posch, Gregor Wiedemann, Kenan Erdogan, Gerhard Heyer and Markus Strohmaier
 | maintainer | Andreas Niekler, Arnim Bleier, Christian Kahmann, Lisa Posch, Gregor Wiedemann, Kenan Erdogan, Gerhard Heyer and Markus Strohmaier
 | current version | 0.96
-| last changed | 2018-03-05
+| last changed | 2019-03-05
 | programming lanuage(s) | Java, Python, R
 | operating system(s)| browser, docker
 | license | LGPL

@@ -5,19 +5,19 @@
 | software category | tools for corpus linguistics/text mining/(semi-)automated text analysis
 | developer | Stefan Evert et al.
 | maintainer | Stefan Evert et al.
-| current version | None
-| last changed | None
-| programming lanuage(s) | C
-| operating system(s)| 
+| current version | 3.4.15
+| last changed | 2019-03-01
+| programming lanuage(s) | C, Perl
+| operating system(s)| windows, linux
 | license | GPL-3.0
 | costs | 0
-| language | 
+| language | english
 | architecture | framework
 | web-links | link:http://cwb.sourceforge.net/index.php[website], link:http://svn.code.sf.net/p/cwb/code/cwb/trunk[repository-cwb], link:http://svn.code.sf.net/p/cwb/code/gui/cqpweb/trunk[repository-cqpweb], 
 |===
 
 .features
 |===
-| supported methods | 
+| supported methods | link:MethodsList#searching-querying[<searching/querying>] link:MethodsList#indexing[<indexing>] link:MethodsList#frequency-analysis[<frequency analysis>] 
 | additional features | 
 |===
