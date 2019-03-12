@@ -5,19 +5,19 @@
 | software category | online experiments
 | developer | Stefan Balietti
 | maintainer | Stefan Balietti
-| current version | None
-| last changed | None
+| current version | 4.2.1
+| last changed | 2018-12-10
 | programming lanuage(s) | Javascript
-| operating system(s)| 
+| operating system(s)| browser
 | license | MIT
 | costs | 0
-| language | 
+| language | english
 | architecture | package
 | web-links | link:https://nodegame.org/[website], link:https://github.com/nodeGame[repository], 
 |===
 
 .features
 |===
-| supported methods | 
+| supported methods | link:MethodsList#Online-experiments[<Online experiments>] 
 | additional features | 
 |===
