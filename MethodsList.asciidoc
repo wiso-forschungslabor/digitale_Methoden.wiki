@@ -268,16 +268,16 @@ Synchronous or asynchronous online experiments.
 
 
 
-==== agent-based modeling
-
+===== forecasting/nowcasting
+Using methods to predict the future for estimation of current values. (Example: predict influenza epidemiology combining CDC Data and Google Trends(<<Salganik2018>>,46–50)).
 
 
 === social complexity modeling/ social simulation
 
 
 
-==== nowcasting
-Using methods to predict the future for estimation of current values. (Example: predict influenza epidemiology combining CDC Data and Google Trends(<<Salganik2018>>,46–50)).
+==== agent-based modeling
+
 
 
 [bibliography]
