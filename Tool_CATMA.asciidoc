@@ -12,7 +12,7 @@
 | license | Apache-2.0
 | costs | None
 | language | 
-| architecture | package
+| architecture | server application
 | web-links | link:http://catma.de/[website], link:https://www.slm.uni-hamburg.de/germanistik/forschung/forschungsprojekte/catma.html[website-uhh], link:https://github.com/mpetris/catma[repository], 
 |===
 

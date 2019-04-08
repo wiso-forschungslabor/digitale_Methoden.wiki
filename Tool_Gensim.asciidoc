@@ -12,7 +12,7 @@
 | license | LGPL
 | costs | 0
 | language | 
-| architecture | package
+| architecture | library
 | web-links | link:https://pypi.org/project/gensim/[website], link:[repository], 
 |===
 

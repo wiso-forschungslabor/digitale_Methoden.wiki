@@ -12,7 +12,7 @@
 | license | MIT
 | costs | 0
 | language | 
-| architecture | package
+| architecture | stand-alone application
 | web-links | link:https://github.com/strohne/Facepager[wiki], link:https://github.com/strohne/Facepager[repository], 
 |===
 

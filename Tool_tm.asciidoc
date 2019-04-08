@@ -12,7 +12,7 @@
 | license | GPL-3.0
 | costs | 0
 | language | 
-| architecture | package
+| architecture | library
 | web-links | link:http://tm.r-forge.r-project.org/[website], link:https://cran.r-project.org/package=tm[website-cran], link:[repository], 
 |===
 

@@ -12,7 +12,7 @@
 | license | MIT
 | costs | 0
 | language | 
-| architecture | package
+| architecture | library
 | web-links | link:https://spacy.io/[website], link:https://github.com/explosion/spaCy[repository], 
 |===
 

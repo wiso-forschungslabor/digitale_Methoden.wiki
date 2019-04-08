@@ -12,7 +12,7 @@
 | license | GPL-3.0
 | costs | 0
 | language | 
-| architecture | framework
+| architecture | library
 | web-links | link:https://stanfordnlp.github.io/CoreNLP/[website], link:https://github.com/stanfordnlp/CoreNLP[repository], 
 |===
 

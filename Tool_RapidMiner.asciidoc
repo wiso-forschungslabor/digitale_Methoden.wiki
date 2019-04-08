@@ -12,7 +12,7 @@
 | license | AGPL-3.0
 | costs | 
 | language | 
-| architecture | framework
+| architecture | stand-alone application
 | web-links | link:https://rapidminer.com/[website], link:https://github.com/rapidminer/rapidminer-studio[repository], 
 |===
 

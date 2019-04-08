@@ -12,7 +12,7 @@
 | license | AGPL-3.0
 | costs | 0
 | language | 
-| architecture | package
+| architecture | library
 | web-links | link:https://github.com/ropensci/RSelenium[repository], 
 |===
 

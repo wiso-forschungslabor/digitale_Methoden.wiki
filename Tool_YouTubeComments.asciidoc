@@ -12,7 +12,7 @@
 | license | Unknown
 | costs | 0
 | language | 
-| architecture | package
+| architecture | library
 | web-links | link:https://osf.io/hqsxe/[website], link:https://github.com/JuKo007/YouTubeComments[repository], 
 |===
 

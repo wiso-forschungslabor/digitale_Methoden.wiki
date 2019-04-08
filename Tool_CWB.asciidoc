@@ -12,7 +12,7 @@
 | license | GPL-3.0
 | costs | 0
 | language | english
-| architecture | framework
+| architecture | server application
 | web-links | link:http://cwb.sourceforge.net/index.php[website], link:http://svn.code.sf.net/p/cwb/code/cwb/trunk[repository-cwb], link:http://svn.code.sf.net/p/cwb/code/gui/cqpweb/trunk[repository-cqpweb], 
 |===
 

@@ -12,7 +12,7 @@
 | license | MIT
 | costs | 0
 | language | 
-| architecture | package
+| architecture | framework
 | web-links | link:https://nodegame.org/[website], link:https://github.com/nodeGame[repository], 
 |===
 

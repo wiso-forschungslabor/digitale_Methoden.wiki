@@ -12,12 +12,12 @@
 | license | MIT
 | costs | 0
 | language | english
-| architecture | package
+| architecture | server application
 | web-links | link:https://nodegame.org/[website], link:https://github.com/nodeGame[repository], 
 |===
 
 .features
 |===
-| supported methods | link:MethodsList#Online-experiments[<Online experiments>] 
+| supported methods | link:MethodsList#online-experiments[<online experiments>] 
 | additional features | 
 |===

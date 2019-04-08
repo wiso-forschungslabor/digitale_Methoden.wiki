@@ -12,7 +12,7 @@
 | license | Proprietary
 | costs | None
 | language | 
-| architecture | package
+| architecture | stand-alone application
 | web-links | link:https://www.rrz.uni-hamburg.de/services/software/software-thematisch/statistik/spss-netzlizenz.html[website-uhh], 
 |===
 

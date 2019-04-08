@@ -175,7 +175,7 @@ Visualize the mined informations.
 Visualizations with user interaction or animations.
 
 
-== research practice
+== digital research practice in social or economic sciences
 
 
 
@@ -208,19 +208,27 @@ Automatically parse dynamic content (HTML5/Javascript,) ⇒ sometimes requires m
 Collect websites with an initial set of webpages by following contained links <<Ignatow_etal2017>>.
 
 
-=== digital research design
+==== tracking
+User-informed passive data collection.
+
+
+===== ecological momentary assessments (EMA)/Experience Sampling Method (ESM)
+EMA and ESM are mostly equivalent. EMA focusses on medical questions or measurements in a natural environment; ESM more on subjective Questions in the real life. Four characteristics: 1) data collection in natural environments 2) Focussing on near events/impressions/actions 3) questions triggered randomly or event-based 4) multiple questions over a certain period of time [Citation after Stone and Shiffmann 1994] (<<Salganik2018>>,109)
+
+
+=== blended reading/text mining
+Application of data mining methods on texts in social research. Refer <<Stulpe_etal2016>> for a detailed explanation.
+
+
+=== new forms of digital research design
 New possibilities in surveys or data aquisition techniques.
-
-
-==== ecological momentary assessments (EMA)/Experience Sampling Method (ESM)
-Mostly equivalent. EMA focusses on medical questions or measurements in a natural environment; ESM more on subjective Questions in the real life. Four characteristics: 1) data collection in natural environments 2) Focussing on near events/impressions/actions 3) questions triggered randomly or event-based 4) multiple questions over a certain period of time [Citation after Stone and Shiffmann 1994] (<<Salganik2018>>,109)
 
 
 ==== wiki surveys
 Guide open-answer questions with user feedback. Refer also (<<Salganik2018>>,111)
 
 
-==== Online experiments
+==== online experiments
 Synchronous or asynchronous online experiments.
 
 

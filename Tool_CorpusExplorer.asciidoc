@@ -1,0 +1,23 @@
+﻿.general data
+|===
+| name | CorpusExplorer
+| short description | 'OpenSource Software für Korpuslinguist*innen und Text-/Data-Mining Interessierte. Der CorpusExplorer vereint über 50 interaktiven Auswertungsmöglichkeiten mit einer einfachen Bedienung. Routineaufgaben wie z. B. Textakquise, Taggen oder die grafische Aufbereitung von Ergebnissen werden vollständig automatisiert. Die einfache Handhabung erleichtert den Einsatz in der universitären Lehre und führt zu schnellen sowie gehaltvollen Ergebnissen. Dabei ist der CorpusExplorer offen für viele Standards (XML, CSV, JSON, R, uvm.) und bietet darüber hinaus ein eigenes Software Development Kit (SDK) an, mit dem es möglich ist, alle Funktionen in eigene Programme zu integrieren.' link:https://notes.jan-oliver-ruediger.de/software/corpusexplorer-overview/[source, retrieved 22.03.2019]
+| software category | tools for corpus linguistics/text mining/(semi-)automated text analysis
+| developer | Jan Oliver Rüdiger
+| maintainer | Jan Oliver Rüdiger
+| current version | Q12019
+| last changed | 2019-03-04
+| programming lanuage(s) | C#
+| operating system(s)| windows
+| license | AGPL-3.0
+| costs | 0
+| language | german
+| architecture | stand-alone application
+| web-links | link:https://notes.jan-oliver-ruediger.de/software/corpusexplorer-overview/[website], link:https://github.com/notesjor/corpusexplorer2.0[repository], 
+|===
+
+.features
+|===
+| supported methods | link:MethodsList#word-frequencies-dictionary-analysis[<word frequencies/dictionary analysis>] 
+| additional features | 
+|===

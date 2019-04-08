@@ -12,7 +12,7 @@
 | license | BSD
 | costs | 0
 | language | 
-| architecture | package
+| architecture | library
 | web-links | link:http://pandas.pydata.org/[website], link:https://github.com/pandas-dev/pandas[repository], 
 |===
 

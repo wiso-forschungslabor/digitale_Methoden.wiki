@@ -1,0 +1,23 @@
+﻿.general data
+|===
+| name | rvest
+| short description | 
+| software category | scraping
+| developer | Hadley Wickham
+| maintainer | Hadley Wickham
+| current version | None
+| last changed | None
+| programming lanuage(s) | R
+| operating system(s)| 
+| license | GPL-3.0
+| costs | 0
+| language | 
+| architecture | library
+| web-links | link:https://cran.r-project.org/web/packages/rvest/index.html[website-cran], link:https://github.com/tidyverse/rvest[repository], 
+|===
+
+.features
+|===
+| supported methods | 
+| additional features | 
+|===

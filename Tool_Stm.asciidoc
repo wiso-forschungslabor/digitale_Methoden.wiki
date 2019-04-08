@@ -12,7 +12,7 @@
 | license | MIT
 | costs | 0
 | language | 
-| architecture | package
+| architecture | library
 | web-links | link:http://structuraltopicmodel.com[website], link:https://github.com/bstewart/stm[repository], 
 |===
 

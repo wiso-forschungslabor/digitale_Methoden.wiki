@@ -12,7 +12,7 @@
 | license | Apache-2.0
 | costs | 0
 | language | 
-| architecture | package
+| architecture | framework
 | web-links | link:http://www.nltk.org/index.html[website], link:https://github.com/nltk/nltk[repository], 
 |===
 

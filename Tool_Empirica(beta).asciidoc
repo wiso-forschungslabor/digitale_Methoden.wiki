@@ -12,7 +12,7 @@
 | license | MIT
 | costs | 0
 | language | 
-| architecture | package
+| architecture | server application
 | web-links | link:https://empirica.ly/[website], link:https://github.com/empiricaly/meteor-empirica-core[repository], 
 |===
 

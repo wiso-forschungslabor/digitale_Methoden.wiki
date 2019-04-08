@@ -12,7 +12,7 @@
 | license | GPL-3.0
 | costs | 0
 | language | 
-| architecture | package
+| architecture | library
 | web-links | link:https://cran.r-project.org/package=polmineR[website-cran], link:https://github.com/PolMine/polmineR[repository], 
 |===
 

@@ -12,7 +12,7 @@
 | license | Proprietary
 | costs | 600€/1 User/Perpetual
 | language | 
-| architecture | standalone
+| architecture | stand-alone application
 | web-links | link:https://atlasti.com/de/produkt/what-is-atlas-ti/[website], 
 |===
 

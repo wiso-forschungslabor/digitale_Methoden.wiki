@@ -12,7 +12,7 @@
 | license | Unknown
 | costs | None
 | language | 
-| architecture | framework
+| architecture | stand-alone application
 | web-links | link:[website], link:https://github.com/EXMARaLDA/exmaralda[repository], 
 |===
 

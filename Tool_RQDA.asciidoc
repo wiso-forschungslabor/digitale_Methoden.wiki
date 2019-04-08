@@ -12,7 +12,7 @@
 | license | BSD
 | costs | 
 | language | 
-| architecture | package
+| architecture | library
 | web-links | link:http://rqda.r-forge.r-project.org/[website], link:https://github.com/Ronggui/RQDA[repository], 
 |===
 

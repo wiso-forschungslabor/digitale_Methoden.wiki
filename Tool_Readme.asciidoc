@@ -12,7 +12,7 @@
 | license | CC BY-NC-ND-3.0
 | costs | None
 | language | 
-| architecture | package
+| architecture | library
 | web-links | link:https://gking.harvard.edu/readme[website], 
 |===
 

@@ -12,7 +12,7 @@
 | license | Unknown
 | costs | None
 | language | 
-| architecture | package
+| architecture | stand-alone application
 | web-links | link:https://dhlab.lmc.gatech.edu/tome/[website], link:https://github.com/GeorgiaTechDHLab/TOME/[repository], 
 |===
 

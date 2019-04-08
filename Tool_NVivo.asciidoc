@@ -12,7 +12,7 @@
 | license | Proprietary
 | costs | 
 | language | 
-| architecture | standalone
+| architecture | stand-alone application
 | web-links | link:https://www.qsrinternational.com/nvivo/who-uses-nvivo/academics[website], 
 |===
 

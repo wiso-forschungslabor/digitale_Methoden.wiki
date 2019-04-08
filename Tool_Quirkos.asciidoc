@@ -12,7 +12,7 @@
 | license | Proprietary
 | costs | None
 | language | 
-| architecture | standalone
+| architecture | stand-alone application
 | web-links | link:https://www.quirkos.com/[website], link:[repository], 
 |===
 

@@ -12,7 +12,7 @@
 | license | AGPL-3.0
 | costs | 0
 | language | 
-| architecture | SaaS
+| architecture | server application
 | web-links | link:http://vanatteveldt.com/amcat/[website-entwickler], link:https://github.com/amcat/amcat[repository], link:http://wiki.amcat.nl/3.4:AmCAT_Navigator_3[wiki], 
 |===
 

@@ -1,0 +1,23 @@
+﻿.general data
+|===
+| name | Robobrowser
+| short description | 
+| software category | scraping
+| developer | Joshua Carp
+| maintainer | Joshua Carp
+| current version | None
+| last changed | None
+| programming lanuage(s) | Python
+| operating system(s)| 
+| license | MIT
+| costs | 0
+| language | 
+| architecture | library
+| web-links | link:https://robobrowser.readthedocs.io/en/latest/readme.html[website], link:https://github.com/jmcarp/robobrowser[repository], 
+|===
+
+.features
+|===
+| supported methods | 
+| additional features | 
+|===

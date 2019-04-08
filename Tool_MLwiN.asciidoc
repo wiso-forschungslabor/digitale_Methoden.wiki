@@ -12,7 +12,7 @@
 | license | Proprietary
 | costs | None
 | language | 
-| architecture | package
+| architecture | library
 | web-links | link:http://www.bristol.ac.uk/cmm/software/mlwin/[website], link:[repository], 
 |===
 

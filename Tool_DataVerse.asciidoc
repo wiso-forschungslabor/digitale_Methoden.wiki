@@ -12,7 +12,7 @@
 | license | Apache-2.0
 | costs | None
 | language | 
-| architecture | framework
+| architecture | server application
 | web-links | link:http://dataverse.org/[website], link:https://github.com/IQSS/dataverse[repository], 
 |===
 

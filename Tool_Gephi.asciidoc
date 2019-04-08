@@ -12,7 +12,7 @@
 | license | GPL-3.0
 | costs | None
 | language | 
-| architecture | package
+| architecture | library
 | web-links | link:https://gephi.org/[website], link:https://github.com/gephi/gephi/[repository], 
 |===
 

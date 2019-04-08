@@ -12,7 +12,7 @@
 | license | MIT
 | costs | None
 | language | 
-| architecture | standalone
+| architecture | server application
 | web-links | link:https://www.documentcloud.org/[website], link:https://github.com/documentcloud/documentcloud[repository], 
 |===
 

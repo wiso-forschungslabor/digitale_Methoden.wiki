@@ -12,7 +12,7 @@
 | license | Unknown
 | costs | 0
 | language | 
-| architecture | package
+| architecture | server application
 | web-links | link:http://breadboard.yale.edu/[website], link:https://github.com/human-nature-lab/breadboard[repository], 
 |===
 

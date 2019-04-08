@@ -12,7 +12,7 @@
 | license | Proprietary
 | costs | 1500 AUD/? User/Perpetual
 | language | 
-| architecture | standalone
+| architecture | stand-alone application
 | web-links | link:https://info.leximancer.com/[website], 
 |===
 
