@@ -1,0 +1,23 @@
+﻿.general data
+|===
+| name | koRpus
+| short description | 'A set of tools to analyze texts.'
+| software category | natuaral language processing(NLP)
+| developer | Meik Michalke, Earl Brown, Alberto Mirisola, Alexandre Brulet, Laura Hauser
+| maintainer | Meik Michalke
+| current version | None
+| last changed | None
+| programming lanuage(s) | R
+| operating system(s)| 
+| license | GPL-3.0
+| costs | 0
+| language | 
+| architecture | library
+| web-links | link:https://reaktanz.de/?c=hacking&s=koRpus[website], link:https://cran.r-project.org/web/packages/koRpus/index.html[website-cran], 
+|===
+
+.features
+|===
+| supported methods | 
+| additional features | 
+|===

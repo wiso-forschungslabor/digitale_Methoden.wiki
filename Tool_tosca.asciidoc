@@ -1,0 +1,23 @@
+﻿.general data
+|===
+| name | tosca
+| short description | 'A framework for statistical analysis in content analysis. In addition to a pipeline for preprocessing text corpora and linking to the latent Dirichlet allocation from the 'lda' package, plots are offered for the descriptive analysis of text corpora and topic models. In addition, an implementation of Chang's intruder words and intruder topics is provided.'
+| software category | natuaral language processing(NLP)
+| developer | Lars Koppers, Jonas Rieger, Karin Boczek, Gerret von Nordheim
+| maintainer | Lars Koppers
+| current version | None
+| last changed | None
+| programming lanuage(s) | R
+| operating system(s)| 
+| license | GPL-3.0
+| costs | 0
+| language | 
+| architecture | library
+| web-links | link:https://cran.r-project.org/web/packages/tosca/index.html[website-cran], 
+|===
+
+.features
+|===
+| supported methods | 
+| additional features | 
+|===
