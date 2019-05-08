@@ -1,0 +1,23 @@
+﻿.general data
+|===
+| name | Newspaper3k
+| short description | Newspaper delivers Instapaper style article extraction.
+| software category | data wrangling
+| developer | Lucas Ou-Yang
+| maintainer | Lucas Ou-Yang
+| current version | None
+| last changed | None
+| programming lanuage(s) | Python
+| operating system(s)| 
+| license | MIT
+| costs | 0
+| language | 
+| architecture | library
+| web-links | link:https://newspaper.readthedocs.io/en/latest/[website], link:https://github.com/codelucas/newspaper[repository], 
+|===
+
+.features
+|===
+| supported methods | 
+| additional features | 
+|===
