@@ -126,7 +126,7 @@ Analyse statistical significant co-occurence of words in different contextual un
 'Analyse contextual change for certain words over a period of time.'(<<Niekler_etal2018>>,1316)
 
 
-==== classification/machine learning
+==== classification/statistical learning
 Various techniques to (semi-)automatically identify specific classes. 
 
 
