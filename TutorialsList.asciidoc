@@ -1,1 +1,31 @@
-todo
+:toc:
+:toclevels: 8
+:toc-title: Table of contents (work in progress: this list is preliminary and will be updated continuously)
+:sectnums:
+:sectnumlevels: 8
+
+
+
+
+---
+== Data-Wrangling
+
+https://github.com/jobreu/tidyverse-workshop-gesis-2019
+
+== Scraping/Crawling
+https://github.com/FabianFox/Webscraping-Muenster-
+
+=== Projektplanung
+
+=== Recht
+
+https://blog.scrapinghub.com/web-scraping-gdpr-compliance-guide
+
+== Text-Mining
+
+=== TM-Package
+https://github.com/tm4ss/tm4ss.github.io
+
+=== Quanteda-Package
+http://quanteda.io/articles/quickstart.html
+
