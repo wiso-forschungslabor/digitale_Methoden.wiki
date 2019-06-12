@@ -46,5 +46,5 @@
 * https://polmine.github.io/corpora/[Collection of PolMine]
 
 === Literature collections
-* link:MethodsList[See MethodsList#References]
+* link:MethodsList#references[See page MethodsList]
 * link:https://training.gesis.org/?site=pDetails&pID=0xD9F2C2F5FFFF41EA8FE58E63CAAF6778&lang=de_DE[created by Andreas Niekler and Gregor Wiedemann (after click on "Literaturempfehlungen")]
