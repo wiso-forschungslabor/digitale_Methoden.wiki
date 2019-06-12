@@ -10,22 +10,41 @@
 ---
 == Data-Wrangling
 
-https://github.com/jobreu/tidyverse-workshop-gesis-2019
+* link:https://github.com/jobreu/tidyverse-workshop-gesis-2019[Workshop on "Data Wrangling & Exploration with the Tidyverse in R" at GESIS 2019] from Johannes Breuer, Stefan Jünger and Thomas Ebel
 
 == Scraping/Crawling
-https://github.com/FabianFox/Webscraping-Muenster-
+
+* link:https://github.com/FabianFox/Webscraping-Muenster-[Workshop on "Web Scraping with R" at WWU Münster (and Uni Hamburg) 2019] from Fabian Gülzau
 
 === Projektplanung
 
+* link:https://blog.scrapinghub.com/architecting-a-web-scraping-solution[Series on Planing web scraping projects from private company scrapinghub]
+
 === Recht
 
-https://blog.scrapinghub.com/web-scraping-gdpr-compliance-guide
+* link:https://blog.scrapinghub.com/web-scraping-gdpr-compliance-guide[Recommendations on GDPR compliance from private company scrapinghub]
 
 == Text-Mining
 
-=== TM-Package
-https://github.com/tm4ss/tm4ss.github.io
-
 === Quanteda-Package
-http://quanteda.io/articles/quickstart.html
 
+* link:http://quanteda.io/articles/quickstart.html[Introduction into the quanteda R-Package]
+
+=== TM-Package
+* link:https://github.com/tm4ss/tm4ss.github.io[Introduction into the tm-Package created by Andreas Niekler and Gregor Wiedemann]
+
+=== Further tools/packages
+
+* link:https://polmine.github.io/tutorials/[PolMine Project Tutorials]
+* link:https://ilcm.informatik.uni-leipzig.de/[iLCM Project] (link:https://ilcm.ddnss.de/[Demo], link:http://139.18.2.146:3838/iLCM-DEV/[Dev-Demo])
+
+== Material
+
+=== Free corpora collections
+
+* link:https://notes.jan-oliver-ruediger.de/korpora/[Collection from Jan Oliver Rüdiger]
+* https://polmine.github.io/corpora/[Collection of PolMine]
+
+=== Literature collections
+* link:MethodsList[See MethodsList#References]
+* link:https://training.gesis.org/?site=pDetails&pID=0xD9F2C2F5FFFF41EA8FE58E63CAAF6778&lang=de_DE[created by Andreas Niekler and Gregor Wiedemann (after click on "Literaturempfehlungen")]
