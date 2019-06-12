@@ -10,7 +10,6 @@
 == Data-Wrangling
 
 * link:https://github.com/jobreu/tidyverse-workshop-gesis-2019[Workshop on "Data Wrangling & Exploration with the Tidyverse in R" at GESIS 2019] from Johannes Breuer, Stefan Jünger and Thomas Ebel
-*
 
 == Scraping/Crawling
 
@@ -49,6 +48,7 @@
 * https://polmine.github.io/corpora/[Collection of PolMine]
 
 === Literature/Tutorials collections
-* link:https://github.com/ccs-amsterdam/r-course-material[Collection of tutorials and literature at _Computational Communication Science Amsterdam_]
+* link:https://github.com/ccs-amsterdam/r-course-material[Collection of tutorials at _Computational Communication Science Amsterdam_]
 * link:MethodsList#references[See page MethodsList]
 * link:https://training.gesis.org/?site=pDetails&pID=0xD9F2C2F5FFFF41EA8FE58E63CAAF6778&lang=de_DE[created by Andreas Niekler and Gregor Wiedemann (after click on "Literaturempfehlungen")]
+* link:http://vanatteveldt.com/vienna-r-text-analysis/[Collection of literature from Wouter van Atteveldt]
