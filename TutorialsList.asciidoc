@@ -9,11 +9,11 @@
 
 == Data-Wrangling
 
-* link:https://github.com/jobreu/tidyverse-workshop-gesis-2019[Workshop with slides on "Data Wrangling & Exploration with the Tidyverse in R" at GESIS 2019] from Johannes Breuer, Stefan Jünger and Thomas Ebel
+* link:https://github.com/jobreu/tidyverse-workshop-gesis-2019[Workshop on "Data Wrangling & Exploration with the Tidyverse in R" at GESIS 2019] from Johannes Breuer, Stefan Jünger and Thomas Ebel
 
 == Scraping/Crawling
 
-* link:https://github.com/FabianFox/Webscraping-Muenster-[Workshop with slides on "Web Scraping with R" at WWU Münster (and Uni Hamburg) 2019] from Fabian Gülzau
+* link:https://github.com/FabianFox/Webscraping-Muenster-[Workshop on "Web Scraping with R" at WWU Münster (and Uni Hamburg) 2019] from Fabian Gülzau
 
 === project planing
 
