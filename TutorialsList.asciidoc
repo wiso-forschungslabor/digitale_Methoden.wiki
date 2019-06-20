@@ -25,6 +25,8 @@
 
 == Text-Mining
 
+* link:http://inhaltsanalyse-mit-r.de/einleitung.html[Introdution into automatic content analysis with R by Cornelius Puschmann]
+
 === Quanteda-Package
 
 * link:http://quanteda.io/articles/quickstart.html[Introduction into the quanteda R-Package]
