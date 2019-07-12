@@ -1,0 +1,23 @@
+﻿.general data
+|===
+| name | xpdf
+| short description | Xpdf is a free PDF viewer and toolkit, including a text extractor, image converter, HTML converter, and more. Most of the tools are available as open source.
+| software category | scraping documents
+| developer | Derek Noonburg
+| maintainer | Derek Noonburg
+| current version | None
+| last changed | None
+| programming lanuage(s) | C
+| operating system(s)| 
+| license | GPL-3.0
+| costs | 0
+| language | 
+| architecture | library
+| web-links | link:http://www.xpdfreader.com/about.html[repository], 
+|===
+
+.features
+|===
+| supported methods | 
+| additional features | 
+|===

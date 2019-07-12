@@ -1,0 +1,23 @@
+﻿.general data
+|===
+| name | pdfalto
+| short description | pdfalto is a command line executable for parsing PDF files and producing structured XML representations of the PDF content in ALTO format.
+| software category | scraping documents
+| developer | Hervé Déjean (XRCE)
+| maintainer | Patrice Lopez
+| current version | None
+| last changed | None
+| programming lanuage(s) | C
+| operating system(s)| 
+| license | GPL-2.0
+| costs | 0
+| language | 
+| architecture | library
+| web-links | link:https://github.com/kermitt2/pdfalto[repository], 
+|===
+
+.features
+|===
+| supported methods | 
+| additional features | 
+|===

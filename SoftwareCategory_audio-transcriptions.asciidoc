@@ -1,0 +1,25 @@
+:toc:
+:toclevels: 8
+:toc-title: Software category audio-transcriptions (work in progress: this list is preliminary and will be updated continuously)
+:sectnums:
+:sectnumlevels: 8
+
+== audio-transcriptions
+_software that converts speech into electronic text document._
+
+=== stand-alone applications
+
+link:Tool_f4analyse[f4analyse] (link:https://www.audiotranskription.de/f4-analyse[website] )::  <  | Proprietary | stand-alone application |  | >
+
+link:Tool_EXMARaLDA[EXMARaLDA] (link:[website] link:https://github.com/EXMARaLDA/exmaralda[repository] ):: 'EXMARaLDA ist ein System für das computergestützte Arbeiten mit (vor allem) mündlichen Korpora. Es besteht aus einem Transkriptions- und Annotationseditor (Partitur-Editor), einem Tool zum Verwalten von Korpora (Corpus-Manager) und einem Such- und Analysewerkzeug (EXAKT).' <  | Unknown | stand-alone application | Java | >
+
+
+=== server applications
+
+
+=== programming-frameworks/libraries etc.
+==== R
+
+==== Python
+
+==== Others

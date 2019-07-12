@@ -1,0 +1,33 @@
+:toc:
+:toclevels: 8
+:toc-title: Software category network analysis (work in progress: this list is preliminary and will be updated continuously)
+:sectnums:
+:sectnumlevels: 8
+
+== network analysis
+_social network analysis_
+
+=== stand-alone applications
+
+link:Tool_AutoMap[AutoMap] (link:http://www.casos.cs.cmu.edu/projects/automap/software.php[website] ):: 'AutoMap enables the extraction of information from texts using Network Text Analysis methods. AutoMap supports the extraction of several types of data from unstructured documents. The type of information that can be extracted includes: content analytic data (words and frequencies), semantic network data (the network of concepts), meta-network data (the cross classification of concepts into their ontological category such as people, places and things and the connections among these classified concepts), and sentiment data (attitudes, beliefs). Extraction of each type of data assumes the previously listed type of data has been extracted.' <  | Proprietary | stand-alone application | Java | >
+
+link:Tool_NodeXL[NodeXL] (link:https://www.smrfoundation.org/nodexl/[website] )::  <  | Proprietary | stand-alone application |  | >
+
+link:Tool_ORAPro[ORA Pro] (link:[website] link:[repository] )::  <  | Proprietary | stand-alone application |  | >
+
+link:Tool_Pajek[Pajek] (link:http://mrvar.fdv.uni-lj.si/pajek/[website] )::  <  | Proprietary | stand-alone application |  | >
+
+link:Tool_NetworkX[NetworkX] (link:[website] link:[repository] ):: 'Data structures for graphs, digraphs, and multigraphs Many standard graph algorithms Network structure and analysis measures Generators for classic graphs, random graphs, and synthetic networks Nodes can be 'anything' (e.g., text, images, XML records) Edges can hold arbitrary data (e.g., weights, time-series) Open source 3-clause BSD license Well tested with over 90% code coverage Additional benefits from Python include fast prototyping, easy to teach, and multi-platform.' <  | BSD | stand-alone application | Python | >
+
+link:Tool_UCINET[UCINET] (link:https://sites.google.com/site/ucinetsoftware/home[website] ):: 'UCINET 6 for Windows is a software package for the analysis of social network data. It was developed by Lin Freeman, Martin Everett and Steve Borgatti. It comes with the NetDraw network visualization tool.' <  | Proprietary | stand-alone application |  | >
+
+
+=== server applications
+
+
+=== programming-frameworks/libraries etc.
+==== R
+
+==== Python
+
+==== Others

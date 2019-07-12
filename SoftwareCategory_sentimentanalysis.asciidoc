@@ -1,0 +1,27 @@
+:toc:
+:toclevels: 8
+:toc-title: Software category sentiment analysis (work in progress: this list is preliminary and will be updated continuously)
+:sectnums:
+:sectnumlevels: 8
+
+== sentiment analysis
+__
+
+=== stand-alone applications
+
+link:Tool_OpinionFinder[OpinionFinder] (link:https://mpqa.cs.pitt.edu/opinionfinder/[website] link:[repository] ):: 'OpinionFinder is a system that processes documents and automatically identifies subjective sentences as well as various aspects of subjectivity within sentences, including agents who are sources of opinion, direct subjective expressions and speech events, and sentiment expressions. OpinionFinder was developed by researchers at the University of Pittsburgh, Cornell University, and the University of Utah. In addition to OpinionFinder, we are also releasing the automatic annotations produced by running OpinionFinder on a subset of the Penn Treebank.' <  | Unknown | stand-alone application | Java | >
+
+
+=== server applications
+
+
+=== programming-frameworks/libraries etc.
+==== R
+
+link:Tool_Readme[Readme] (link:https://gking.harvard.edu/readme[website] ):: 'The ReadMe software package for R takes as input a set of text documents (such as speeches, blog posts, newspaper articles, judicial opinions, movie reviews, etc.), a categorization scheme chosen by the user (e.g., ordered positive to negative sentiment ratings, unordered policy topics, or any other mutually exclusive and exhaustive set of categories), and a small subset of text documents hand classified into the given categories.' <  | CC BY-NC-ND-3.0 | library | R | >
+
+==== Python
+
+==== Others
+
+link:Tool_lexicoder[lexicoder] (link:http://www.lexicoder.com/index.html[website] ):: 'Lexicoder performs simple deductive content analyses of any kind of text, in almost any language. All that is required is the text itself, and a dictionary. Our own work initially focused on the analysis of newspaper stories during election campaigns, and both television and newspaper stories about public policy issues. The software can deal with almost any text, however, and lots of it. Our own databases typically include up to 100,000 news stories. Lexicoder processes these data, even with a relatively complicated coding dictionary, in about fifteen minutes. The software has, we hope, a wide range of applications in the social sciences. It is not the only software that conducts content analysis, of course - there are many packages out there, some of which are much more sophisticated than this one. The advantage to Lexicoder, however, is that it can run on any computer with a recent version of Java (PC or Mac), it is very simple to use, it can deal with huge bodies of data, it can be called from R as well as from the Command Line, and its free.' <  | Proprietary | library | Java | >

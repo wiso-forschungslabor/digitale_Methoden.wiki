@@ -1,0 +1,27 @@
+:toc:
+:toclevels: 8
+:toc-title: Software category visualization (work in progress: this list is preliminary and will be updated continuously)
+:sectnums:
+:sectnumlevels: 8
+
+== visualization
+__
+
+=== stand-alone applications
+
+
+=== server applications
+
+
+=== programming-frameworks/libraries etc.
+==== R
+
+==== Python
+
+link:Tool_scikit-image[scikit-image] (link:https://scikit-image.org/[website] link:https://github.com/scikit-image/scikit-image[repository] ):: 'scikit-image is a collection of algorithms for image processing. It is available free of charge and free of restriction. We pride ourselves on high-quality, peer-reviewed code, written by an active community of volunteers.' <  | BSD | library | Python | >
+
+==== Others
+
+link:Tool_Gephi[Gephi] (link:https://gephi.org/[website] link:https://github.com/gephi/gephi/[repository] ):: 'Gephi is an award-winning open-source platform for visualizing and manipulating large graphs.' <  | GPL-3.0 | library | Java | >
+
+link:Tool_sigma.js[sigma.js] (link:http://sigmajs.org/[website] link:https://github.com/jacomyal/sigma.js[repository] ):: 'Sigma is a JavaScript library dedicated to graph drawing. It makes easy to publish networks on Web pages, and allows developers to integrate network exploration in rich Web applications.' <  | MIT | library | Javascript | >

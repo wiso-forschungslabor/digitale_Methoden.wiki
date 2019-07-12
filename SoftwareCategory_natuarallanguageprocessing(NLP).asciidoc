@@ -1,0 +1,49 @@
+:toc:
+:toclevels: 8
+:toc-title: Software category natuaral language processing(NLP) (work in progress: this list is preliminary and will be updated continuously)
+:sectnums:
+:sectnumlevels: 8
+
+== natuaral language processing(NLP)
+__
+
+=== stand-alone applications
+
+link:Tool_RapidMiner[RapidMiner] (link:https://rapidminer.com/[website] link:https://github.com/rapidminer/rapidminer-studio[repository] )::  <  | AGPL-3.0 | stand-alone application | Java | >
+
+
+=== server applications
+
+
+=== programming-frameworks/libraries etc.
+==== R
+
+link:Tool_koRpus[koRpus] (link:https://reaktanz.de/?c=hacking&s=koRpus[website] link:https://cran.r-project.org/web/packages/koRpus/index.html[website-cran] ):: 'A set of tools to analyze texts.' <  | GPL-3.0 | library | R | >
+
+link:Tool_polmineR[polmineR] (link:https://cran.r-project.org/package=polmineR[website-cran] link:https://github.com/PolMine/polmineR[repository] )::  <  | GPL-3.0 | library | R | >
+
+link:Tool_quanteda[quanteda] (link:https://quanteda.io/[website] link:https://github.com/quanteda/quanteda[repository] ):: 'The package is designed for R users needing to apply natural language processing to texts, from documents to final analysis. Its capabilities match or exceed those provided in many end-user software applications, many of which are expensive and not open source. The package is therefore of great benefit to researchers, students, and other analysts with fewer financial resources. While using quanteda requires R programming knowledge, its API is designed to enable powerful, efficient analysis with a minimum of steps. By emphasizing consistent design, furthermore, quanteda lowers the barriers to learning and using NLP and quantitative text analysis even for proficient R programmers.' <  | GPL-3.0 | library | R | >
+
+link:Tool_tm[tm] (link:http://tm.r-forge.r-project.org/[website] link:https://cran.r-project.org/package=tm[website-cran] )::  <  | GPL-3.0 | library | R | >
+
+link:Tool_tosca[tosca] (link:https://cran.r-project.org/web/packages/tosca/index.html[website-cran] ):: 'A framework for statistical analysis in content analysis. In addition to a pipeline for preprocessing text corpora and linking to the latent Dirichlet allocation from the 'lda' package, plots are offered for the descriptive analysis of text corpora and topic models. In addition, an implementation of Chang's intruder words and intruder topics is provided.' <  | GPL-3.0 | library | R | >
+
+==== Python
+
+link:Tool_Gensim[Gensim] (link:https://pypi.org/project/gensim/[website] link:[repository] ):: 'Gensim is a Python library for topic modelling, document indexing and similarity retrieval with large corpora. Target audience is the natural language processing (NLP) and information retrieval (IR) community.' <  | LGPL | library | Python | >
+
+link:Tool_NLTK[NLTK] (link:http://www.nltk.org/index.html[website] link:https://github.com/nltk/nltk[repository] ):: 'NLTK is a leading platform for building Python programs to work with human language data. It provides easy-to-use interfaces to over 50 corpora and lexical resources such as WordNet, along with a suite of text processing libraries for classification, tokenization, stemming, tagging, parsing, and semantic reasoning, wrappers for industrial-strength NLP libraries, and an active discussion forum.' <  | Apache-2.0 | framework | Python | >
+
+link:Tool_Pandas[Pandas] (link:http://pandas.pydata.org/[website] link:https://github.com/pandas-dev/pandas[repository] )::  <  | BSD | library | Python | >
+
+link:Tool_xtas[xtas] (link:http://nlesc.github.io/xtas/[website] link:https://github.com/NLeSC/xtas[repository] ):: the eXtensible Text Analysis Suite(xtas) 'is a collection of natural language processing and text mining tools, brought together in a single software package with built-in distributed computing and support for the Elasticsearch document store.' <  | Apache-2.0 | framework | Python | >
+
+==== Others
+
+link:Tool_ApacheOpenNLP[Apache OpenNLP] (link:https://opennlp.apache.org/[website] link:[repository] ):: 'OpenNLP supports the most common NLP tasks, such as tokenization, sentence segmentation, part-of-speech tagging, named entity extraction, chunking, parsing, language detection and coreference resolution.' <  | Apache-2.0 | library | Java | >
+
+link:Tool_GATE[GATE] (link:https://gate.ac.uk/overview.html[website] link:https://github.com/GateNLP/gate-core[repository] ):: GATE - General Architecture for Text Engineering <  | LGPL | framework | Java | >
+
+link:Tool_spaCy[spaCy] (link:https://spacy.io/[website] link:https://github.com/explosion/spaCy[repository] ):: spaCy 'excels at large-scale information extraction tasks. It's written from the ground up in carefully memory-managed Cython. Independent research has confirmed that spaCy is the fastest in the world. If your application needs to process entire web dumps, spaCy is the library you want to be using.' <  | MIT | library | Cython | >
+
+link:Tool_StanfordCoreNLP[Stanford CoreNLP] (link:https://stanfordnlp.github.io/CoreNLP/[website] link:https://github.com/stanfordnlp/CoreNLP[repository] )::  <  | GPL-3.0 | library | Java | >

@@ -1,0 +1,23 @@
+﻿.general data
+|===
+| name | splash
+| short description | Splash is a javascript rendering service with an HTTP API. It's a lightweight browser with an HTTP API, implemented in Python 3 using Twisted and QT5.
+| software category | crawling/scraping by automating web browsers
+| developer | Scrapinghub
+| maintainer | Scrapinghub
+| current version | None
+| last changed | None
+| programming lanuage(s) | Python
+| operating system(s)| 
+| license | BSD
+| costs | 0
+| language | 
+| architecture | library
+| web-links | link:https://splash.readthedocs.io/en/stable/[website-documentation], link:https://github.com/scrapinghub/splash[repository], 
+|===
+
+.features
+|===
+| supported methods | 
+| additional features | 
+|===

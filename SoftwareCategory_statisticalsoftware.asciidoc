@@ -1,0 +1,29 @@
+:toc:
+:toclevels: 8
+:toc-title: Software category statistical software (work in progress: this list is preliminary and will be updated continuously)
+:sectnums:
+:sectnumlevels: 8
+
+== statistical software
+_software that helps calcualting with specific statistical models_
+
+=== stand-alone applications
+
+link:Tool_gretl[gretl] (link:http://gretl.sourceforge.net/[website] link:https://sourceforge.net/p/gretl/git/ci/master/tree/[repository] ):: Is a cross-platform software package for econometric analysis <  | GPL-3.0 | stand-alone application | C | >
+
+link:Tool_SPSS[SPSS] (link:https://www.rrz.uni-hamburg.de/services/software/software-thematisch/statistik/spss-netzlizenz.html[website-uhh] )::  <  | Proprietary | stand-alone application |  | >
+
+link:Tool_STATA[STATA] (link:https://www.rrz.uni-hamburg.de/services/software/software-thematisch/statistik/stata.html[website-uhh] )::  <  | Proprietary | stand-alone application |  | >
+
+
+=== server applications
+
+
+=== programming-frameworks/libraries etc.
+==== R
+
+==== Python
+
+==== Others
+
+link:Tool_MLwiN[MLwiN] (link:http://www.bristol.ac.uk/cmm/software/mlwin/[website] link:[repository] )::  <  | Proprietary | library |  | >

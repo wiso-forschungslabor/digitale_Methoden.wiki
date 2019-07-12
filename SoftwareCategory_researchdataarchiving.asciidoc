@@ -1,0 +1,23 @@
+:toc:
+:toclevels: 8
+:toc-title: Software category research data archiving (work in progress: this list is preliminary and will be updated continuously)
+:sectnums:
+:sectnumlevels: 8
+
+== research data archiving
+__
+
+=== stand-alone applications
+
+
+=== server applications
+
+link:Tool_dataverse[dataverse] (link:http://dataverse.org/[website] link:https://github.com/IQSS/dataverse[repository] )::  <  | Apache-2.0 | server application | Java | >
+
+
+=== programming-frameworks/libraries etc.
+==== R
+
+==== Python
+
+==== Others

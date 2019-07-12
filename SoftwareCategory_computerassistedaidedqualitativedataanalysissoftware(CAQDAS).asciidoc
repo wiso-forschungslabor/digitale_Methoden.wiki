@@ -1,0 +1,39 @@
+:toc:
+:toclevels: 8
+:toc-title: Software category computer assisted/aided qualitative data analysis software (CAQDAS) (work in progress: this list is preliminary and will be updated continuously)
+:sectnums:
+:sectnumlevels: 8
+
+== computer assisted/aided qualitative data analysis software (CAQDAS)
+_assist with qualitative research such as transcription analysis, coding and text interpretation, recursive abstraction, content analysis, discourse analysis, grounded theory methodology, etc._
+
+=== stand-alone applications
+
+link:Tool_ATLAS.ti[ATLAS.ti] (link:https://atlasti.com/de/produkt/what-is-atlas-ti/[website] )::  <  | Proprietary | stand-alone application |  | >
+
+link:Tool_Leximancer[Leximancer] (link:https://info.leximancer.com/[website] ):: 'Leximancer automatically analyses your text documents to identify the high level concepts in your text documents, delivering the key ideas and actionable insights you need with powerful interactive visualisations and data exports.' <  | Proprietary | stand-alone application |  | >
+
+link:Tool_MAXQDA[MAXQDA] (link:https://www.rrz.uni-hamburg.de/services/software/alphabetisch/maxqda.html[website-uhh] ):: 'MAXQDA gehört zu den weltweit führenden und umfangreichsten QDA-Software-Programmen im Bereich der Qualitativen und Mixed-Methods-Forschung. Die Software hilft Ihnen beim Erfassen, Organisieren, Analysieren, Visualisieren und Veröffentlichen Ihrer Daten. Ob Grounded Theory, Literaturreview, explorative Marktforschung, Interviews, Webseitenanalyse oder Surveys: Analysieren Sie was Sie wollen, wie Sie wollen.MAXQDA Analytics Pro ist die erweiterte Version von MAXQDA und enthält neben allen Funktionen für die Qualitative & Mixed Methods-Forschung auch ein Modul für die quantitative Textanalyse (MAXDictio) und ein Modul für die statistische Datenanalyse (MAXQDA Stats)'link:https://www.rrz.uni-hamburg.de/services/software/alphabetisch/maxqda.html[Source, visited: 27.02.2019] <  | Proprietary | stand-alone application |  | >
+
+link:Tool_NVivo[NVivo] (link:https://www.qsrinternational.com/nvivo/who-uses-nvivo/academics[website] )::  <  | Proprietary | stand-alone application |  | >
+
+link:Tool_QDAMiner[QDAMiner] (link:https://provalisresearch.com/products/qualitative-data-analysis-software/[website] )::  <  | Proprietary | stand-alone application |  | >
+
+link:Tool_ORAPro[ORA Pro] (link:http://netanomics.com/[website] )::  <  | Proprietary | stand-alone application |  | >
+
+link:Tool_Quirkos[Quirkos] (link:https://www.quirkos.com/[website] link:[repository] )::  <  | Proprietary | stand-alone application |  | >
+
+link:Tool_TAMS[TAMS] (link:https://sourceforge.net/projects/tamsys[website] ):: 'Text Analysis Markup System (TAMS) is both a system of marking documents for qualitative analysis and a series of tools for mining information based on that syntax.' <  | GPL-2.0 | stand-alone application |  | >
+
+
+=== server applications
+
+
+=== programming-frameworks/libraries etc.
+==== R
+
+link:Tool_RQDA[RQDA] (link:http://rqda.r-forge.r-project.org/[website] link:https://github.com/Ronggui/RQDA[repository] ):: 'It includes a number of standard Computer-Aided Qualitative Data Analysis features. In addition it seamlessly integrates with R, which means that a) statistical analysis on the coding is possible, and b) functions for data manipulation and analysis can be easily extended by writing R functions. To some extent, RQDA and R make an integrated platform for both quantitative and qualitative data analysis.' <  | BSD | library | R | >
+
+==== Python
+
+==== Others

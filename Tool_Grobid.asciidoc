@@ -1,0 +1,23 @@
+﻿.general data
+|===
+| name | Grobid
+| short description | GROBID is a machine learning library for extracting, parsing and re-structuring raw documents such as PDF into structured XML/TEI encoded documents with a particular focus on technical and scientific publications.
+| software category | scraping documents
+| developer | Patrice Lopez
+| maintainer | Patrice Lopez
+| current version | None
+| last changed | None
+| programming lanuage(s) | Java
+| operating system(s)| 
+| license | Apache-2.0
+| costs | 0
+| language | 
+| architecture | library
+| web-links | link:http://cloud.science-miner.com/grobid/[website-demo], link:https://grobid.readthedocs.io/en/latest/[website-documentation], link:https://github.com/kermitt2/grobid[repository], 
+|===
+
+.features
+|===
+| supported methods | 
+| additional features | 
+|===

@@ -1,0 +1,23 @@
+﻿.general data
+|===
+| name | Pyppeteer
+| short description | Unofficial Python port of puppeteer JavaScript (headless) chrome/chromium browser automation library.
+| software category | crawling/scraping by automating web browsers
+| developer | 
+| maintainer | 
+| current version | None
+| last changed | None
+| programming lanuage(s) | Python
+| operating system(s)| 
+| license | MIT
+| costs | 0
+| language | 
+| architecture | library
+| web-links | link:https://github.com/miyakogi/pyppeteer[repository], link:https://miyakogi.github.io/pyppeteer/[website-documentation], 
+|===
+
+.features
+|===
+| supported methods | 
+| additional features | 
+|===

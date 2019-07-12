@@ -1,8 +1,8 @@
 ﻿.general data
 |===
-| name | Newspaper3k
+| name | newspaper3k
 | short description | Newspaper delivers Instapaper style article extraction.
-| software category | data wrangling
+| software category | scraping websites
 | developer | Lucas Ou-Yang
 | maintainer | Lucas Ou-Yang
 | current version | None

@@ -2,7 +2,7 @@
 |===
 | name | Robobrowser
 | short description | 
-| software category | scraping
+| software category | general crawling/scraping
 | developer | Joshua Carp
 | maintainer | Joshua Carp
 | current version | None

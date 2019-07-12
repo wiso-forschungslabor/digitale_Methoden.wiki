@@ -1,0 +1,23 @@
+﻿.general data
+|===
+| name | LexisNexisTools
+| short description | This package provides functions to read files manually downloaded from ‘LexisNexis’ and comes with a few other features I think come in handy while working with data from the popular newspaper archive.
+| software category | scraping documents
+| developer | Johannes Gruber
+| maintainer | Johannes Gruber
+| current version | None
+| last changed | None
+| programming lanuage(s) | R
+| operating system(s)| 
+| license | GPL-3.0
+| costs | 0
+| language | 
+| architecture | library
+| web-links | link:https://cran.r-project.org/web/packages/LexisNexisTools/index.html[website-cran], link:https://github.com/JBGruber/LexisNexisTools[repository], 
+|===
+
+.features
+|===
+| supported methods | 
+| additional features | 
+|===

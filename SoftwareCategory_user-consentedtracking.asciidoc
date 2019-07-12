@@ -1,0 +1,29 @@
+:toc:
+:toclevels: 8
+:toc-title: Software category user-consented tracking (work in progress: this list is preliminary and will be updated continuously)
+:sectnums:
+:sectnumlevels: 8
+
+== user-consented tracking
+_Collection of sensor data on (mobile) devices in accordance with data protection laws._
+
+=== stand-alone applications
+
+
+=== server applications
+
+
+=== programming-frameworks/libraries etc.
+==== R
+
+==== Python
+
+link:Tool_PassiveDataKit[Passive Data Kit] (link:https://passivedatakit.org/[website] link:https://github.com/audaciouscode/PassiveDataKit-Django[repository-djangoserver] link:https://github.com/audaciouscode/PassiveDataKit-Android[repository-android] link:https://github.com/audaciouscode/PassiveDataKit-iOS[repository-iOS] )::  <  | Apache-2.0 | framework | Python, Java | english>
+
+==== Others
+
+link:Tool_AWARE[AWARE] (link:http://www.awareframework.com/[website] link:https://github.com/denzilferreira/aware-client[repository-android] link:https://github.com/tetujin/aware-client-ios[repository-iOS] link:https://github.com/tetujin/aware-client-osx[repository-OSX] link:https://github.com/denzilferreira/aware-server[repository-server] ):: 'AWARE is an Android framework dedicated to instrument, infer, log and share mobile context information, for application developers, researchers and smartphone users. AWARE captures hardware-, software-, and human-based data. The data is then analyzed using AWARE plugins. They transform data into information you can understand.' link:http://www.awareframework.com/what-is-aware/[Source, visited: 27.02.2019] <  | Apache-2.0 | framework | Java | >
+
+link:Tool_MEILI[MEILI] (link:http://adrianprelipcean.github.io/[website-dev] link:https://github.com/Badger-MEILI[repository-group] )::  <  | GPL-3.0 | framework | Java | >
+
+link:Tool_WebHistorian(CE)[Web Historian(CE)] (link:https://doi.org/10.5281/zenodo.1322782[website-doi] link:http://www.webhistorian.org[website] link:https://github.com/WebHistorian/community[repository] ):: Chrome browser extension designed to integrate web browsing history data collection into research projects collecting other types of data from participants (e.g. surveys, in-depth interviews, experiments). It uses client-side D3 visualizations to inform participants about the data being collected during the informed consent process. It allows participants to delete specific browsing data or opt-out of browsing data collection. It directs participants to an online survey once they have reviewed their data and made a choice of whether to participate. It has been used with Qualtrics surveys, but any survey that accepts data from a URL will work. It works with the open source Passive Data Kit (PDK) as the backend for data collection. To successfully upload, you need to fill in the address of your PDK server in the js/app/config.js file. < e06b3e174f9668f5c62f30a9bedde223023e0bca | GPL-3.0 | plugin | Javascript | english>

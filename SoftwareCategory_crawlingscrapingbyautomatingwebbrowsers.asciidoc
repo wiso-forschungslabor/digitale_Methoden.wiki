@@ -1,0 +1,31 @@
+:toc:
+:toclevels: 8
+:toc-title: Software category crawling/scraping by automating web browsers (work in progress: this list is preliminary and will be updated continuously)
+:sectnums:
+:sectnumlevels: 8
+
+== crawling/scraping by automating web browsers
+_Scraping with remote controlled browser-engines._
+
+=== stand-alone applications
+
+
+=== server applications
+
+
+=== programming-frameworks/libraries etc.
+==== R
+
+link:Tool_RSelenium[RSelenium] (link:https://github.com/ropensci/RSelenium[repository] )::  <  | AGPL-3.0 | library | R | >
+
+==== Python
+
+link:Tool_Pyppeteer[Pyppeteer] (link:https://github.com/miyakogi/pyppeteer[repository] link:https://miyakogi.github.io/pyppeteer/[website-documentation] ):: Unofficial Python port of puppeteer JavaScript (headless) chrome/chromium browser automation library. <  | MIT | library | Python | >
+
+link:Tool_splash[splash] (link:https://splash.readthedocs.io/en/stable/[website-documentation] link:https://github.com/scrapinghub/splash[repository] ):: Splash is a javascript rendering service with an HTTP API. It's a lightweight browser with an HTTP API, implemented in Python 3 using Twisted and QT5. <  | BSD | library | Python | >
+
+==== Others
+
+link:Tool_Puppeteer[Puppeteer] (link:https://pptr.dev/[website] link:https://github.com/GoogleChrome/puppeteer[repository] ):: Puppeteer is a Node library which provides a high-level API to control Chrome or Chromium over the DevTools Protocol. Puppeteer runs headless by default, but can be configured to run full (non-headless) Chrome or Chromium. <  | Apache-2.0 | library | Javascript | >
+
+link:Tool_Selenium[Selenium] (link:https://docs.seleniumhq.org[website] link:https://github.com/SeleniumHQ/selenium[repository] ):: Selenium is an umbrella project encapsulating a variety of tools and libraries enabling web browser automation. Selenium specifically provides infrastructure for the W3C WebDriver specification — a platform and language-neutral coding interface compatible with all major web browsers. <  | Apache-2.0 | library | Java | >

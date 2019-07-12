@@ -1,0 +1,23 @@
+﻿.general data
+|===
+| name | readtext
+| short description | readtext is a one-function package that does exactly what it says on the tin: It reads files containing text, along with any associated document-level metadata, which we call “docvars”, for document variables. Plain text files do not have docvars, but other forms such as .csv, .tab, .xml, and .json files usually do.
+| software category | scraping documents
+| developer | Kenneth Benoit [aut, cre, cph], Adam Obeng [aut], Kohei Watanabe [ctb], Akitaka Matsuo [ctb], Paul Nulty [ctb], Stefan Müller [ctb]
+| maintainer | Kenneth Benoit
+| current version | None
+| last changed | None
+| programming lanuage(s) | R
+| operating system(s)| 
+| license | GPL-3.0
+| costs | 0
+| language | 
+| architecture | library
+| web-links | link:https://readtext.quanteda.io/reference/readtext.html[website], link:https://cran.r-project.org/package=readtext[website-cran], link:https://github.com/quanteda/readtext[repository], 
+|===
+
+.features
+|===
+| supported methods | 
+| additional features | 
+|===

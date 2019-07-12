@@ -1,0 +1,23 @@
+﻿.general data
+|===
+| name | poppler
+| short description | A library for rendering PDF files, and examining or modifying their structure.
+| software category | scraping documents
+| developer | Derek Noonburg and others
+| maintainer | 
+| current version | None
+| last changed | None
+| programming lanuage(s) | C
+| operating system(s)| 
+| license | GPL-3.0
+| costs | 0
+| language | 
+| architecture | library
+| web-links | link:https://poppler.freedesktop.org/[website], link:https://gitlab.freedesktop.org/poppler/poppler[repository], 
+|===
+
+.features
+|===
+| supported methods | 
+| additional features | 
+|===

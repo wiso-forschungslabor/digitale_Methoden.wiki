@@ -1,0 +1,25 @@
+:toc:
+:toclevels: 8
+:toc-title: Software category miscellaneous (work in progress: this list is preliminary and will be updated continuously)
+:sectnums:
+:sectnumlevels: 8
+
+== miscellaneous
+__
+
+=== stand-alone applications
+
+
+=== server applications
+
+
+=== programming-frameworks/libraries etc.
+==== R
+
+link:Tool_spades[spades] (link:http://spades.predictiveecology.org/[website] link:[repository] )::  <  | None | library | R | >
+
+==== Python
+
+link:Tool_scikit-learn[scikit-learn] (link:https://scikit-learn.org/stable/index.html[website] link:https://github.com/scikit-learn/scikit-learn[repository] ):: 'Scikit-learn is a free software machine learning library for the Python programming language. It features various classification, regression and clustering algorithms including support vector machines, random forests, gradient boosting, k-means and DBSCAN, and is designed to interoperate with the Python numerical and scientific libraries NumPy and SciPy.' <  | BSD | library | Python | >
+
+==== Others

@@ -1,0 +1,43 @@
+:toc:
+:toclevels: 8
+:toc-title: Software category scraping documents (work in progress: this list is preliminary and will be updated continuously)
+:sectnums:
+:sectnumlevels: 8
+
+== scraping documents
+_Tools for extracting semantic content out of documents (e.g pdfs, ...)_
+
+=== stand-alone applications
+
+
+=== server applications
+
+
+=== programming-frameworks/libraries etc.
+==== R
+
+link:Tool_LexisNexisTools[LexisNexisTools] (link:https://cran.r-project.org/web/packages/LexisNexisTools/index.html[website-cran] link:https://github.com/JBGruber/LexisNexisTools[repository] ):: This package provides functions to read files manually downloaded from ‘LexisNexis’ and comes with a few other features I think come in handy while working with data from the popular newspaper archive. <  | GPL-3.0 | library | R | >
+
+link:Tool_readtext[readtext] (link:https://readtext.quanteda.io/reference/readtext.html[website] link:https://cran.r-project.org/package=readtext[website-cran] link:https://github.com/quanteda/readtext[repository] ):: readtext is a one-function package that does exactly what it says on the tin: It reads files containing text, along with any associated document-level metadata, which we call “docvars”, for document variables. Plain text files do not have docvars, but other forms such as .csv, .tab, .xml, and .json files usually do. <  | GPL-3.0 | library | R | >
+
+==== Python
+
+link:Tool_news_extract[news_extract] (link:https://github.com/dfreelon/news_extract[repository] ):: news_extract allows the output of the NexisUni and Factiva databases to be imported into Python. Note, you must export your documents manually first! This module does not scrape the databases directly; rather, it extracts articles and associated metadata from pre-exported output files. <  | BSD | library | Python | >
+
+==== Others
+
+link:Tool_Grobid[Grobid] (link:http://cloud.science-miner.com/grobid/[website-demo] link:https://grobid.readthedocs.io/en/latest/[website-documentation] link:https://github.com/kermitt2/grobid[repository] ):: GROBID is a machine learning library for extracting, parsing and re-structuring raw documents such as PDF into structured XML/TEI encoded documents with a particular focus on technical and scientific publications. <  | Apache-2.0 | library | Java | >
+
+link:Tool_pdf2xml[pdf2xml] (link:https://bitbucket.org/tiedemann/pdf2xml/src/master/[repository] ):: convert PDF files to XML. This script heavily relies on Apache Tika and pdftotext for the extraction of text and the conversion to XML. It tries to combine information from both tools and different conversion modes: <  | GPL-3.0 | library | Perl, Java | >
+
+link:Tool_PdfAct[PdfAct] (link:https://github.com/ad-freiburg/pdfact[repository] ):: A basic tool that extracts the structure from the PDF files of scientific articles. <  | Apache-2.0 | library | Java | >
+
+link:Tool_pdfalto[pdfalto] (link:https://github.com/kermitt2/pdfalto[repository] ):: pdfalto is a command line executable for parsing PDF files and producing structured XML representations of the PDF content in ALTO format. <  | GPL-2.0 | library | C | >
+
+link:Tool_PDFBox[PDFBox] (link:https://pdfbox.apache.org/[website] link:https://svn.apache.org/viewvc/pdfbox/[repository] ):: The Apache PDFBox® library is an open source Java tool for working with PDF documents. This project allows creation of new PDF documents, manipulation of existing documents and the ability to extract content from documents. <  | Apache-2.0 | library | Java | >
+
+link:Tool_PDFMiner.six[PDFMiner.six] (link:https://github.com/pdfminer/pdfminer.six[repository] )::  <  | None | library |  | >
+
+link:Tool_poppler[poppler] (link:https://poppler.freedesktop.org/[website] link:https://gitlab.freedesktop.org/poppler/poppler[repository] ):: A library for rendering PDF files, and examining or modifying their structure. <  | GPL-3.0 | library | C | >
+
+link:Tool_xpdf[xpdf] (link:http://www.xpdfreader.com/about.html[repository] ):: Xpdf is a free PDF viewer and toolkit, including a text extractor, image converter, HTML converter, and more. Most of the tools are available as open source. <  | GPL-3.0 | library | C | >

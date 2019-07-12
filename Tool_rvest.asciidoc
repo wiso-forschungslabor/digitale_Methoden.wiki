@@ -2,7 +2,7 @@
 |===
 | name | rvest
 | short description | 
-| software category | scraping
+| software category | general crawling/scraping
 | developer | Hadley Wickham
 | maintainer | Hadley Wickham
 | current version | None

@@ -1,0 +1,23 @@
+﻿.general data
+|===
+| name | news_extract
+| short description | news_extract allows the output of the NexisUni and Factiva databases to be imported into Python. Note, you must export your documents manually first! This module does not scrape the databases directly; rather, it extracts articles and associated metadata from pre-exported output files.
+| software category | scraping documents
+| developer | Deen Freelon
+| maintainer | Deen Freelon
+| current version | None
+| last changed | None
+| programming lanuage(s) | Python
+| operating system(s)| 
+| license | BSD
+| costs | 0
+| language | 
+| architecture | library
+| web-links | link:https://github.com/dfreelon/news_extract[repository], 
+|===
+
+.features
+|===
+| supported methods | 
+| additional features | 
+|===

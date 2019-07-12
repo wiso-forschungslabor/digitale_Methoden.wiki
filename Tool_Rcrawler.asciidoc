@@ -2,7 +2,7 @@
 |===
 | name | Rcrawler
 | short description | 'RCrawler is a contributed R package for domain-based web crawling and content scraping. As the first implementation of a parallel web crawler in the R environment, RCrawler can crawl, parse, store pages, extract contents, and produce data that can be directly employed for web content mining applications.' link:https://www.sciencedirect.com/science/article/pii/S2352711017300110[Retrieved 22.03.2019]
-| software category | scraping
+| software category | general crawling/scraping
 | developer | Salim Khalil
 | maintainer | Salim Khalil
 | current version | None

@@ -1,0 +1,23 @@
+:toc:
+:toclevels: 8
+:toc-title: Software category search (work in progress: this list is preliminary and will be updated continuously)
+:sectnums:
+:sectnumlevels: 8
+
+== search
+_information retrieval in large datasets._
+
+=== stand-alone applications
+
+
+=== server applications
+
+
+=== programming-frameworks/libraries etc.
+==== R
+
+==== Python
+
+==== Others
+
+link:Tool_LuceneSolr[LuceneSolr] (link:http://lucene.apache.org/solr/[website] link:[repository] )::  <  | Apache-2.0 | library |  | >

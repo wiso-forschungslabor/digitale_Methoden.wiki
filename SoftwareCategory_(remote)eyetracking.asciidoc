@@ -1,0 +1,23 @@
+:toc:
+:toclevels: 8
+:toc-title: Software category (remote) eye tracking (work in progress: this list is preliminary and will be updated continuously)
+:sectnums:
+:sectnumlevels: 8
+
+== (remote) eye tracking
+_None_
+
+=== stand-alone applications
+
+
+=== server applications
+
+
+=== programming-frameworks/libraries etc.
+==== R
+
+==== Python
+
+==== Others
+
+link:Tool_SearchGazer[SearchGazer] (link:https://nodegame.org/[website] link:https://github.com/nodeGame[repository] ):: SearchGazer: Webcam Eye Tracking for Remote Studies of Web Search <  | MIT | framework | Javascript | >

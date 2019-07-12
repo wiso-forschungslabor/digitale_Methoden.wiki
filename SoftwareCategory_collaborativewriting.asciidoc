@@ -1,0 +1,23 @@
+:toc:
+:toclevels: 8
+:toc-title: Software category collaborative writing (work in progress: this list is preliminary and will be updated continuously)
+:sectnums:
+:sectnumlevels: 8
+
+== collaborative writing
+__
+
+=== stand-alone applications
+
+
+=== server applications
+
+link:Tool_FidusWriter[FidusWriter] (link:https://fiduswriter.org[website] link:https://github.com/fiduswriter/fiduswriter[repository] )::  <  | AGPL-3.0 | server application | Python, Javascript | >
+
+
+=== programming-frameworks/libraries etc.
+==== R
+
+==== Python
+
+==== Others

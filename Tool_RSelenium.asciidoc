@@ -2,7 +2,7 @@
 |===
 | name | RSelenium
 | short description | 
-| software category | scraping
+| software category | crawling/scraping by automating web browsers
 | developer | John Harrison
 | maintainer | Ju Yeong Kim
 | current version | None

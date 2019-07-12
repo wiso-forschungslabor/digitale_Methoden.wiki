@@ -2,7 +2,7 @@
 |===
 | name | python-boilerpipe
 | short description | A python wrapper for Boilerpipe, an excellent Java library for boilerplate removal and fulltext extraction from HTML pages.
-| software category | data wrangling
+| software category | scraping websites
 | developer | 
 | maintainer | 
 | current version | None

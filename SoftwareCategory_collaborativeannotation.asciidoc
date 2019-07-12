@@ -1,0 +1,25 @@
+:toc:
+:toclevels: 8
+:toc-title: Software category collaborative annotation (work in progress: this list is preliminary and will be updated continuously)
+:sectnums:
+:sectnumlevels: 8
+
+== collaborative annotation
+__
+
+=== stand-alone applications
+
+
+=== server applications
+
+link:Tool_CATMA[CATMA] (link:http://catma.de/[website] link:https://www.slm.uni-hamburg.de/germanistik/forschung/forschungsprojekte/catma.html[website-uhh] link:https://github.com/mpetris/catma[repository] ):: 'CATMA (Computer Assisted Text Markup and Analysis) is a practical and intuitive tool for text researchers. In CATMA users can combine the hermeneutic, ‘undogmatic’ and the digital, taxonomy based approach to text and corpora—as a single researcher, or in real-time collaboration with other team members.' <  | Apache-2.0 | server application | Python | >
+
+link:Tool_WebAnno[WebAnno] (link:https://webanno.github.io/webanno/[website] link:https://github.com/webanno/webanno[repository] ):: WebAnno is a multi-user tool supporting different roles such as annotator, curator, and project manager. The progress and quality of annotation projects can be monitored and measuered in terms of inter-annotator agreement. Multiple annotation projects can be conducted in parallel. <  | Apache-2.0 | server application | Python | >
+
+
+=== programming-frameworks/libraries etc.
+==== R
+
+==== Python
+
+==== Others

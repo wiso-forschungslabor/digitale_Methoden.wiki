@@ -2,7 +2,7 @@
 |===
 | name | facepager
 | short description | 
-| software category | scraping
+| software category | scraping social platforms
 | developer | Jakob Jünger and Till Keyling
 | maintainer | Jakob Jünger
 | current version | None

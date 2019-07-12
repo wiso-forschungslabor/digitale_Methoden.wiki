@@ -1,0 +1,31 @@
+:toc:
+:toclevels: 8
+:toc-title: Software category scraping websites (work in progress: this list is preliminary and will be updated continuously)
+:sectnums:
+:sectnumlevels: 8
+
+== scraping websites
+_Tools for extraction of text body in html websites._
+
+=== stand-alone applications
+
+
+=== server applications
+
+
+=== programming-frameworks/libraries etc.
+==== R
+
+link:Tool_boilerpipeR[boilerpipeR] (link:https://cran.r-project.org/web/packages/boilerpipeR/index.html[website-cran] ):: Generic Extraction of main text content from HTML files; removal of ads, sidebars and headers using the boilerpipe (http://code.google.com/p/boilerpipe/) Java library. The extraction heuristics from boilerpipe show a robust performance for a wide range of web site templates. <  | GPL-3.0 | library | R | >
+
+==== Python
+
+link:Tool_goose3[goose3] (link:https://github.com/goose3/goose3[repository] ):: 'Goose was originally an article extractor written in Java that has most recently (Aug2011) been converted to a scala project. This is a complete rewrite in Python. The aim of the software is to take any news article or article-type web page and not only extract what is the main body of the article but also all meta data and most probable image candidate.' <  | Apache-2.0 | library | Python | >
+
+link:Tool_jusText[jusText] (link:http://corpus.tools/wiki/Justext[website] ):: 'jusText is a tool for removing boilerplate content, such as navigation links, headers, and footers from HTML pages. It is designed to preserve mainly text containing full sentences and it is therefore well suited for creating linguistic resources such as Web corpora.' <  | BSD | library | Python | >
+
+link:Tool_newspaper3k[newspaper3k] (link:https://newspaper.readthedocs.io/en/latest/[website] link:https://github.com/codelucas/newspaper[repository] ):: Newspaper delivers Instapaper style article extraction. <  | MIT | library | Python | >
+
+link:Tool_python-boilerpipe[python-boilerpipe] (link:https://github.com/misja/python-boilerpipe[repository] ):: A python wrapper for Boilerpipe, an excellent Java library for boilerplate removal and fulltext extraction from HTML pages. <  | Apache-2.0 | library | Python | >
+
+==== Others

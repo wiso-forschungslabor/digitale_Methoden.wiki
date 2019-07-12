@@ -1,0 +1,31 @@
+:toc:
+:toclevels: 8
+:toc-title: Software category general crawling/scraping (work in progress: this list is preliminary and will be updated continuously)
+:sectnums:
+:sectnumlevels: 8
+
+== general crawling/scraping
+_Tools in the area of web-crawling and scraping._
+
+=== stand-alone applications
+
+
+=== server applications
+
+
+=== programming-frameworks/libraries etc.
+==== R
+
+link:Tool_Rcrawler[Rcrawler] (link:https://www.sciencedirect.com/science/article/pii/S2352711017300110[website] link:https://github.com/salimk/Rcrawler[repository] ):: 'RCrawler is a contributed R package for domain-based web crawling and content scraping. As the first implementation of a parallel web crawler in the R environment, RCrawler can crawl, parse, store pages, extract contents, and produce data that can be directly employed for web content mining applications.' link:https://www.sciencedirect.com/science/article/pii/S2352711017300110[Retrieved 22.03.2019] <  | GPL-3.0 | library | R | >
+
+link:Tool_rvest[rvest] (link:https://cran.r-project.org/web/packages/rvest/index.html[website-cran] link:https://github.com/tidyverse/rvest[repository] )::  <  | GPL-3.0 | library | R | >
+
+==== Python
+
+link:Tool_Scrapy[Scrapy] (link:https://scrapy.org/[website] link:https://github.com/scrapy/scrapy[repository] )::  <  | BSD | framework | Python | >
+
+link:Tool_BeautifulSoup[Beautiful Soup] (link:https://www.crummy.com/software/BeautifulSoup/[website] link:https://github.com/scrapy/scrapy[repository] ):: 'Beautiful Soup is a Python library designed for quick turnaround projects like screen-scraping. Three features make it powerful: Beautiful Soup provides a few simple methods and Pythonic idioms for navigating, searching, and modifying a parse tree: a toolkit for dissecting a document and extracting what you need. It doesn't take much code to write an application;Beautiful Soup automatically converts incoming documents to Unicode and outgoing documents to UTF-8. You don't have to think about encodings, unless the document doesn't specify an encoding and Beautiful Soup can't detect one. Then you just have to specify the original encoding.;Beautiful Soup sits on top of popular Python parsers like lxml and html5lib, allowing you to try out different parsing strategies or trade speed for flexibility.'link:https://www.crummy.com/software/BeautifulSoup/[Retrieved 22.03.2019] <  | MIT | library | Python | >
+
+link:Tool_Robobrowser[Robobrowser] (link:https://robobrowser.readthedocs.io/en/latest/readme.html[website] link:https://github.com/jmcarp/robobrowser[repository] )::  <  | MIT | library | Python | >
+
+==== Others

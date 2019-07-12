@@ -1,0 +1,23 @@
+﻿.general data
+|===
+| name | Selenium
+| short description | Selenium is an umbrella project encapsulating a variety of tools and libraries enabling web browser automation. Selenium specifically provides infrastructure for the W3C WebDriver specification — a platform and language-neutral coding interface compatible with all major web browsers.
+| software category | crawling/scraping by automating web browsers
+| developer | Jason Huggins
+| maintainer | 
+| current version | None
+| last changed | None
+| programming lanuage(s) | Java
+| operating system(s)| 
+| license | Apache-2.0
+| costs | 0
+| language | 
+| architecture | library
+| web-links | link:https://docs.seleniumhq.org[website], link:https://github.com/SeleniumHQ/selenium[repository], 
+|===
+
+.features
+|===
+| supported methods | 
+| additional features | 
+|===

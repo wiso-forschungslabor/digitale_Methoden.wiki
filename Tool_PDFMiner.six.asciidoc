@@ -1,0 +1,23 @@
+﻿.general data
+|===
+| name | PDFMiner.six
+| short description | 
+| software category | scraping documents
+| developer | 
+| maintainer | 
+| current version | None
+| last changed | None
+| programming lanuage(s) | 
+| operating system(s)| 
+| license | None
+| costs | 0
+| language | 
+| architecture | library
+| web-links | link:https://github.com/pdfminer/pdfminer.six[repository], 
+|===
+
+.features
+|===
+| supported methods | 
+| additional features | 
+|===

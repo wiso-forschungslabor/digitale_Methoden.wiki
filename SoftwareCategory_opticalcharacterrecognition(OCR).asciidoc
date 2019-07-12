@@ -1,0 +1,23 @@
+:toc:
+:toclevels: 8
+:toc-title: Software category optical character recognition (OCR) (work in progress: this list is preliminary and will be updated continuously)
+:sectnums:
+:sectnumlevels: 8
+
+== optical character recognition (OCR)
+_OCR is the mechanical or electronic conversion of images of typed, handwritten or printed text into machine-encoded text._
+
+=== stand-alone applications
+
+
+=== server applications
+
+
+=== programming-frameworks/libraries etc.
+==== R
+
+==== Python
+
+link:Tool_tesseract[tesseract] (link:https://github.com/tesseract-ocr/tesseract[repository] ):: 'Tesseract is an open source text recognizer (OCR) Engine, available under the Apache 2.0 license. It can be used directly, or (for programmers) using an API to extract printed text from images. It supports a wide variety of languages.' <  | Apache-2.0 | library | Python | >
+
+==== Others

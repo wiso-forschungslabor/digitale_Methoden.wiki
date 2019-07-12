@@ -1,0 +1,23 @@
+﻿.general data
+|===
+| name | Puppeteer
+| short description | Puppeteer is a Node library which provides a high-level API to control Chrome or Chromium over the DevTools Protocol. Puppeteer runs headless by default, but can be configured to run full (non-headless) Chrome or Chromium.
+| software category | crawling/scraping by automating web browsers
+| developer | Chrome DevTools team
+| maintainer | Chrome DevTools team
+| current version | None
+| last changed | None
+| programming lanuage(s) | Javascript
+| operating system(s)| 
+| license | Apache-2.0
+| costs | 0
+| language | 
+| architecture | library
+| web-links | link:https://pptr.dev/[website], link:https://github.com/GoogleChrome/puppeteer[repository], 
+|===
+
+.features
+|===
+| supported methods | 
+| additional features | 
+|===
