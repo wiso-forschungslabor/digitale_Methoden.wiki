@@ -7,14 +7,11 @@
 == visualization
 __
 
-=== stand-alone applications
 
 
-=== server applications
 
 
 === programming-frameworks/libraries etc.
-==== R
 
 ==== Python
 

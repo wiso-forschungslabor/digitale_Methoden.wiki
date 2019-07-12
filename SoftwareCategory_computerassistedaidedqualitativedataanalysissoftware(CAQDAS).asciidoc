@@ -26,7 +26,6 @@ link:Tool_Quirkos[Quirkos] (link:https://www.quirkos.com/[website] link:[reposit
 link:Tool_TAMS[TAMS] (link:https://sourceforge.net/projects/tamsys[website] ):: 'Text Analysis Markup System (TAMS) is both a system of marking documents for qualitative analysis and a series of tools for mining information based on that syntax.' <  | GPL-2.0 | stand-alone application |  | >
 
 
-=== server applications
 
 
 === programming-frameworks/libraries etc.
@@ -34,6 +33,4 @@ link:Tool_TAMS[TAMS] (link:https://sourceforge.net/projects/tamsys[website] ):: 
 
 link:Tool_RQDA[RQDA] (link:http://rqda.r-forge.r-project.org/[website] link:https://github.com/Ronggui/RQDA[repository] ):: 'It includes a number of standard Computer-Aided Qualitative Data Analysis features. In addition it seamlessly integrates with R, which means that a) statistical analysis on the coding is possible, and b) functions for data manipulation and analysis can be easily extended by writing R functions. To some extent, RQDA and R make an integrated platform for both quantitative and qualitative data analysis.' <  | BSD | library | R | >
 
-==== Python
 
-==== Others

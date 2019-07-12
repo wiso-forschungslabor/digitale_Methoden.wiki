@@ -7,10 +7,8 @@
 == crawling/scraping by automating web browsers
 _Scraping with remote controlled browser-engines._
 
-=== stand-alone applications
 
 
-=== server applications
 
 
 === programming-frameworks/libraries etc.

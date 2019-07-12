@@ -7,16 +7,12 @@
 == search
 _information retrieval in large datasets._
 
-=== stand-alone applications
 
 
-=== server applications
 
 
 === programming-frameworks/libraries etc.
-==== R
 
-==== Python
 
 ==== Others
 

@@ -7,10 +7,8 @@
 == general crawling/scraping
 _Tools in the area of web-crawling and scraping._
 
-=== stand-alone applications
 
 
-=== server applications
 
 
 === programming-frameworks/libraries etc.
@@ -28,4 +26,3 @@ link:Tool_BeautifulSoup[Beautiful Soup] (link:https://www.crummy.com/software/Be
 
 link:Tool_Robobrowser[Robobrowser] (link:https://robobrowser.readthedocs.io/en/latest/readme.html[website] link:https://github.com/jmcarp/robobrowser[repository] )::  <  | MIT | library | Python | >
 
-==== Others

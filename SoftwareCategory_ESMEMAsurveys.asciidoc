@@ -7,16 +7,12 @@
 == ESM/EMA surveys
 _Datenerhebung in 'natürlicher' Umgebung._
 
-=== stand-alone applications
 
 
-=== server applications
 
 
 === programming-frameworks/libraries etc.
-==== R
 
-==== Python
 
 ==== Others
 

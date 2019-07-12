@@ -7,16 +7,12 @@
 == (remote) eye tracking
 _None_
 
-=== stand-alone applications
 
 
-=== server applications
 
 
 === programming-frameworks/libraries etc.
-==== R
 
-==== Python
 
 ==== Others
 

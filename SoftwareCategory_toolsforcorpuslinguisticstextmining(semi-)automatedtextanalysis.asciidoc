@@ -28,6 +28,4 @@ link:Tool_iLCM[iLCM] (link:https://ilcm.informatik.uni-leipzig.de/[website] link
 
 link:Tool_LCM[LCM] (link:http://lcm.informatik.uni-leipzig.de/generic.html[website] ):: Leipzig Corpus Miner a decentralized SaaS application for the analysis of very large amounts of news texts  <  | LGPL | framework | Java, R | >
 
-==== Python
 
-==== Others

@@ -7,10 +7,8 @@
 == scraping websites
 _Tools for extraction of text body in html websites._
 
-=== stand-alone applications
 
 
-=== server applications
 
 
 === programming-frameworks/libraries etc.
@@ -28,4 +26,3 @@ link:Tool_newspaper3k[newspaper3k] (link:https://newspaper.readthedocs.io/en/lat
 
 link:Tool_python-boilerpipe[python-boilerpipe] (link:https://github.com/misja/python-boilerpipe[repository] ):: A python wrapper for Boilerpipe, an excellent Java library for boilerplate removal and fulltext extraction from HTML pages. <  | Apache-2.0 | library | Python | >
 
-==== Others

@@ -12,7 +12,6 @@ _Tools for specific social (media) platforms._
 link:Tool_facepager[facepager] (link:https://github.com/strohne/Facepager[wiki] link:https://github.com/strohne/Facepager[repository] )::  <  | MIT | stand-alone application | Python | >
 
 
-=== server applications
 
 
 === programming-frameworks/libraries etc.
@@ -26,4 +25,3 @@ link:Tool_TWINT[TWINT] (link:https://twint.io/[website] link:https://github.com/
 
 link:Tool_youtube-transcript-scraper[youtube-transcript-scraper] (link:https://github.com/bernorieder/youtube-transcript-scraper[repository] ):: Since YouTube does not provide automatically generated transcripts via its API and normal scraping does not work with YT's ajaxy interface, this script uses browser automation to click through the YouTube web interface and download the transcript file. <  | Unknown | library | Python | >
 
-==== Others

@@ -12,7 +12,6 @@ __
 link:Tool_OpinionFinder[OpinionFinder] (link:https://mpqa.cs.pitt.edu/opinionfinder/[website] link:[repository] ):: 'OpinionFinder is a system that processes documents and automatically identifies subjective sentences as well as various aspects of subjectivity within sentences, including agents who are sources of opinion, direct subjective expressions and speech events, and sentiment expressions. OpinionFinder was developed by researchers at the University of Pittsburgh, Cornell University, and the University of Utah. In addition to OpinionFinder, we are also releasing the automatic annotations produced by running OpinionFinder on a subset of the Penn Treebank.' <  | Unknown | stand-alone application | Java | >
 
 
-=== server applications
 
 
 === programming-frameworks/libraries etc.
@@ -20,7 +19,6 @@ link:Tool_OpinionFinder[OpinionFinder] (link:https://mpqa.cs.pitt.edu/opinionfin
 
 link:Tool_Readme[Readme] (link:https://gking.harvard.edu/readme[website] ):: 'The ReadMe software package for R takes as input a set of text documents (such as speeches, blog posts, newspaper articles, judicial opinions, movie reviews, etc.), a categorization scheme chosen by the user (e.g., ordered positive to negative sentiment ratings, unordered policy topics, or any other mutually exclusive and exhaustive set of categories), and a small subset of text documents hand classified into the given categories.' <  | CC BY-NC-ND-3.0 | library | R | >
 
-==== Python
 
 ==== Others
 

@@ -7,10 +7,8 @@
 == nowcasting
 __
 
-=== stand-alone applications
 
 
-=== server applications
 
 
 === programming-frameworks/libraries etc.
@@ -18,6 +16,4 @@ __
 
 link:Tool_Nowcasting[Nowcasting] (link:https://cran.r-project.org/package=nowcasting[website-cran] link:https://github.com/nmecsys/nowcasting[repository] )::  <  | GPL-3.0 | library | R | >
 
-==== Python
 
-==== Others

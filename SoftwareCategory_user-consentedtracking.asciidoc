@@ -7,14 +7,11 @@
 == user-consented tracking
 _Collection of sensor data on (mobile) devices in accordance with data protection laws._
 
-=== stand-alone applications
 
 
-=== server applications
 
 
 === programming-frameworks/libraries etc.
-==== R
 
 ==== Python
 

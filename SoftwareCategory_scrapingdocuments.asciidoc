@@ -7,10 +7,8 @@
 == scraping documents
 _Tools for extracting semantic content out of documents (e.g pdfs, ...)_
 
-=== stand-alone applications
 
 
-=== server applications
 
 
 === programming-frameworks/libraries etc.

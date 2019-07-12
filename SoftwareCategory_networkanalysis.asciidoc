@@ -22,12 +22,8 @@ link:Tool_NetworkX[NetworkX] (link:[website] link:[repository] ):: 'Data structu
 link:Tool_UCINET[UCINET] (link:https://sites.google.com/site/ucinetsoftware/home[website] ):: 'UCINET 6 for Windows is a software package for the analysis of social network data. It was developed by Lin Freeman, Martin Everett and Steve Borgatti. It comes with the NetDraw network visualization tool.' <  | Proprietary | stand-alone application |  | >
 
 
-=== server applications
 
 
 === programming-frameworks/libraries etc.
-==== R
 
-==== Python
 
-==== Others

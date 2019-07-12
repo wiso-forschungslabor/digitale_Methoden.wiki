@@ -7,7 +7,6 @@
 == online experiments
 __
 
-=== stand-alone applications
 
 
 === server applications
@@ -22,8 +21,5 @@ link:Tool_Empirica(beta)[Empirica(beta)] (link:https://empirica.ly/[website] lin
 
 
 === programming-frameworks/libraries etc.
-==== R
 
-==== Python
 
-==== Others

@@ -7,7 +7,6 @@
 == research data archiving
 __
 
-=== stand-alone applications
 
 
 === server applications
@@ -16,8 +15,5 @@ link:Tool_dataverse[dataverse] (link:http://dataverse.org/[website] link:https:/
 
 
 === programming-frameworks/libraries etc.
-==== R
 
-==== Python
 
-==== Others

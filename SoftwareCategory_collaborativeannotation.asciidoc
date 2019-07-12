@@ -7,7 +7,6 @@
 == collaborative annotation
 __
 
-=== stand-alone applications
 
 
 === server applications
@@ -18,8 +17,5 @@ link:Tool_WebAnno[WebAnno] (link:https://webanno.github.io/webanno/[website] lin
 
 
 === programming-frameworks/libraries etc.
-==== R
 
-==== Python
 
-==== Others

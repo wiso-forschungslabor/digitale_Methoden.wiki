@@ -12,7 +12,6 @@ __
 link:Tool_RapidMiner[RapidMiner] (link:https://rapidminer.com/[website] link:https://github.com/rapidminer/rapidminer-studio[repository] )::  <  | AGPL-3.0 | stand-alone application | Java | >
 
 
-=== server applications
 
 
 === programming-frameworks/libraries etc.

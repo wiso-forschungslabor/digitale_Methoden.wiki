@@ -16,13 +16,10 @@ link:Tool_SPSS[SPSS] (link:https://www.rrz.uni-hamburg.de/services/software/soft
 link:Tool_STATA[STATA] (link:https://www.rrz.uni-hamburg.de/services/software/software-thematisch/statistik/stata.html[website-uhh] )::  <  | Proprietary | stand-alone application |  | >
 
 
-=== server applications
 
 
 === programming-frameworks/libraries etc.
-==== R
 
-==== Python
 
 ==== Others
 

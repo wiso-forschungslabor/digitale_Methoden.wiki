@@ -7,7 +7,6 @@
 == investigative journalism
 __
 
-=== stand-alone applications
 
 
 === server applications
@@ -18,8 +17,5 @@ link:Tool_NEWSLEAK[NEW/S/LEAK] (link:https://www.documentcloud.org/[website] lin
 
 
 === programming-frameworks/libraries etc.
-==== R
 
-==== Python
 
-==== Others
