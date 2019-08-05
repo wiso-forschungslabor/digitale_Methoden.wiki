@@ -11,7 +11,7 @@ _software that converts speech into electronic text document._
 
 link:Tool_f4analyse[f4analyse] (link:https://www.audiotranskription.de/f4-analyse[website] )::  <  | Proprietary | stand-alone application |  | >
 
-link:Tool_EXMARaLDA[EXMARaLDA] (link:[website] link:https://github.com/EXMARaLDA/exmaralda[repository] ):: 'EXMARaLDA ist ein System für das computergestützte Arbeiten mit (vor allem) mündlichen Korpora. Es besteht aus einem Transkriptions- und Annotationseditor (Partitur-Editor), einem Tool zum Verwalten von Korpora (Corpus-Manager) und einem Such- und Analysewerkzeug (EXAKT).' <  | Unknown | stand-alone application | Java | >
+link:Tool_EXMARaLDA[EXMARaLDA] (link:https://exmaralda.org/de/[website] link:https://github.com/EXMARaLDA/exmaralda[repository] ):: 'EXMARaLDA ist ein System für das computergestützte Arbeiten mit (vor allem) mündlichen Korpora. Es besteht aus einem Transkriptions- und Annotationseditor (Partitur-Editor), einem Tool zum Verwalten von Korpora (Corpus-Manager) und einem Such- und Analysewerkzeug (EXAKT).' <  | Unknown | stand-alone application | Java | >
 
 
 

@@ -13,7 +13,7 @@
 | costs | None
 | language | 
 | architecture | stand-alone application
-| web-links | link:[website], link:https://github.com/EXMARaLDA/exmaralda[repository], 
+| web-links | link:https://exmaralda.org/de/[website], link:https://github.com/EXMARaLDA/exmaralda[repository], 
 |===
 
 .features
