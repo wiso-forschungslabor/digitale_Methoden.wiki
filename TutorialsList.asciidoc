@@ -40,13 +40,14 @@
 === Cheatsheets 
 * link:https://www.rstudio.com/resources/cheatsheets/[Collection of Cheatsheets for multiple packages]
 
-=== Free corpora collections
+=== (Free) corpora collections
 
 * link:https://notes.jan-oliver-ruediger.de/korpora/[Collection from Jan Oliver Rüdiger]
 * https://polmine.github.io/corpora/[Collection of PolMine]
+* link:https://www.wiso.uni-hamburg.de/bibliothek/recherche/datenbanken/data-mining.html[list of fulltext-database-accesses of the WiSo-library at University Hamburg]
 
 === Literature/Tutorials collections
-* link:https://www.wiso.uni-hamburg.de/bibliothek/recherche/datenbanken/data-mining.html[list of fulltext-database-accesses of the WiSo-library at University Hamburg]
+
 * link:https://github.com/ccs-amsterdam/r-course-material[Collection of tutorials at _Computational Communication Science Amsterdam_]
 * link:MethodsList#references[See page MethodsList]
 * link:https://training.gesis.org/?site=pDetails&pID=0xD9F2C2F5FFFF41EA8FE58E63CAAF6778&lang=de_DE[created by Andreas Niekler and Gregor Wiedemann (after click on "Literaturempfehlungen")]
