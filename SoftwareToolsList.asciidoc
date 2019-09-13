@@ -53,11 +53,7 @@ __
 __
 
 
-=== link:SoftwareCategory_collaborativeannotation[collaborative annotation]
-__
-
-
-=== link:SoftwareCategory_collaborativewriting[collaborative writing]
+=== link:SoftwareCategory_collaborativeannotationwriting[collaborative annotation/writing]
 __
 
 

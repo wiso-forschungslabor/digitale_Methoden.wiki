@@ -2,7 +2,7 @@
 |===
 | name | FidusWriter
 | short description | 
-| software category | collaborative writing
+| software category | collaborative annotation/writing
 | developer | 
 | maintainer | 
 | current version | None

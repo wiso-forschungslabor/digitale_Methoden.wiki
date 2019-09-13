@@ -7,7 +7,7 @@
 | maintainer | Ericka Menchen-Trevino and Chris Karr
 | current version | e06b3e174f9668f5c62f30a9bedde223023e0bca
 | last changed | 2019-02-18
-| programming lanuage(s) | Javascript
+| programming lanuage(s) | Python, Javascript
 | operating system(s)| browser
 | license | GPL-3.0
 | costs | 0

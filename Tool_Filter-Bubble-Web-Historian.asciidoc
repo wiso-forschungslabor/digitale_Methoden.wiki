@@ -1,0 +1,23 @@
+﻿.general data
+|===
+| name | Filter-Bubble-Web-Historian
+| short description | Part of this project makes use of the Web Historian browser extension, developed by Ericka Menchen-Trevino. To configure this extension, the files contained in this repository can be combined with the Web Historian repository, which is added as a submodule.
+| software category | user-consented tracking
+| developer | Ericka Menchen-Trevino and Chris Karr
+| maintainer | Laurens Bogaardt
+| current version | 1.0
+| last changed | 2019-09-13
+| programming lanuage(s) | Python, Javascript
+| operating system(s)| browser
+| license | GPL-3.0
+| costs | 0
+| language | english
+| architecture | plugin
+| web-links | link:http://ccs.amsterdam/projects/jeds/[website], link:https://github.com/Filter-Bubble[repository-all], link:https://github.com/WebHistorian/community[repository], 
+|===
+
+.features
+|===
+| supported methods | link:MethodsList#ecological-momentary-assessments-EMA-Experience-Sampling-Method-ESM[<ecological momentary assessments (EMA)/Experience Sampling Method (ESM)>] 
+| additional features | 
+|===

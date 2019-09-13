@@ -2,7 +2,7 @@
 |===
 | name | WebAnno
 | short description | WebAnno is a multi-user tool supporting different roles such as annotator, curator, and project manager. The progress and quality of annotation projects can be monitored and measuered in terms of inter-annotator agreement. Multiple annotation projects can be conducted in parallel.
-| software category | collaborative annotation
+| software category | collaborative annotation/writing
 | developer | 
 | maintainer | 
 | current version | None
