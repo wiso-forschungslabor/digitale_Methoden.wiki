@@ -19,10 +19,6 @@
 
 * link:https://blog.scrapinghub.com/architecting-a-web-scraping-solution[Series on Planing web scraping projects from private company scrapinghub]
 
-=== compliance
-
-* link:https://blog.scrapinghub.com/web-scraping-gdpr-compliance-guide[Recommendations on GDPR compliance from private company scrapinghub]
-
 == Text-Mining
 
 * link:http://inhaltsanalyse-mit-r.de/einleitung.html[Introdution into automatic content analysis with R by Cornelius Puschmann]
@@ -44,13 +40,34 @@
 === Cheatsheets 
 * link:https://www.rstudio.com/resources/cheatsheets/[Collection of Cheatsheets for multiple packages]
 
-=== Free corpora collections
+=== (Free) corpora collections
 
 * link:https://notes.jan-oliver-ruediger.de/korpora/[Collection from Jan Oliver Rüdiger]
 * https://polmine.github.io/corpora/[Collection of PolMine]
+* link:https://www.wiso.uni-hamburg.de/bibliothek/recherche/datenbanken/data-mining.html[list of fulltext-database-accesses of the WiSo-library at University Hamburg]
 
 === Literature/Tutorials collections
+
 * link:https://github.com/ccs-amsterdam/r-course-material[Collection of tutorials at _Computational Communication Science Amsterdam_]
 * link:MethodsList#references[See page MethodsList]
 * link:https://training.gesis.org/?site=pDetails&pID=0xD9F2C2F5FFFF41EA8FE58E63CAAF6778&lang=de_DE[created by Andreas Niekler and Gregor Wiedemann (after click on "Literaturempfehlungen")]
 * link:http://vanatteveldt.com/vienna-r-text-analysis/[Collection of literature from Wouter van Atteveldt]
+
+== Discussions and legal areas
+
+=== Data access in social media research
+* Recent discussions in the context of furthur api- and app-restrictions on facebook and instagram (<<Bruns2019>>,<<Puschmann2019>>, <<Halavais2019>>, <<Walker_etal2019>> <<Venturini2019>>)
+* link:https://socialscience.one/[Social Science One-project]
+
+=== Legal considerations
+
+* link:https://blog.scrapinghub.com/web-scraping-gdpr-compliance-guide[Recommendations on GDPR compliance of crawling-projects from private company scrapinghub]
+
+
+[bibliography]
+== References
+- [[[Bruns2019]]] Axel Bruns (2019) After the ‘APIcalypse’: social media platforms and their fight against critical scholarly research, Information, Communication & Society, 22:11, 1544-1566, DOI: link:https://doi.org/10.1080/1369118X.2019.1637447[10.1080/1369118X.2019.1637447]
+- [[[Halavais2019]]]  Alexander Halavais (2019) Overcoming terms of service: a proposal for ethical distributed research, Information, Communication & Society, 22:11, 1567-1581, DOI: link:https://doi.org/10.1080/1369118X.2019.1627386[10.1080/1369118X.2019.1627386]
+- [[[Puschmann2019]]] Cornelius Puschmann (2019) An end to the wild west of social media research: a response to Axel Bruns, Information, Communication & Society, 22:11, 1582-1589, DOI: link:https://doi.org/10.1080/1369118X.2019.1646300[10.1080/1369118X.2019.1646300]
+- [[[Walker_etal2019]]] Shawn Walker, Dan Mercea & Marco Bastos (2019) The disinformation landscape and the lockdown of social platforms, Information, Communication & Society, 22:11, 1531-1543, DOI: link:https://doi.org/10.1080/1369118X.2019.1648536[10.1080/1369118X.2019.1648536]
+- [[[Venturini2019]]]  Tommaso Venturini & Richard Rogers (2019) “API-Based Research” or How can Digital Sociology and Journalism Studies Learn from the Facebook and Cambridge Analytica Data Breach, Digital Journalism, 7:4, 532-540, DOI: link:https://doi.org/10.1080/21670811.2019.1591927[10.1080/21670811.2019.1591927]
