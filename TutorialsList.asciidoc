@@ -57,7 +57,7 @@
 
 === Data access in social media research
 * Recent discussions in the context of furthur api- and app-restrictions on facebook and instagram (<<Bruns2019>>,<<Puschmann2019>>, <<Halavais2019>>, <<Walker_etal2019>> <<Venturini2019>>)
-* link:https://socialscience.one/[Social Science One-project]
+* link:https://socialscience.one/[Social Science One-project] (link:https://socialscience.one/rfp-crowdtangle[RFP for CrowdTangle])
 
 === Legal considerations
 
